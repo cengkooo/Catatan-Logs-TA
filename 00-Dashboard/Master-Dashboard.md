@@ -4,29 +4,34 @@ tags:
   - dashboard
   - overview
   - tugas-akhir
+updated: 2026-12-11
 ---
 
 # 🎯 Master Dashboard Tugas Akhir
 
-> **Topik TA (LOCKED 16 Nov):** *Mood-Arc Playlist Generation Berbasis Dynamic Mood Trajectory (Dataset DEAM, KNN & Trajectory Alignment)*  
-> **Target Utama:** Seminar Proposal (Sempro) & Ujian TA IF ITERA  
+> **Topik TA (LOCKED):** *Mood-Arc Playlist Generation Berbasis Dynamic Mood Trajectory Menggunakan K-Nearest Neighbors dan Trajectory Alignment*  
+> **Mahasiswa:** Andryano Shevchenko Limbong (NIM: 123140205)  
+> **Dosen Pembimbing:** Hafiz Budi Firmansyah, S.Kom., M.Sc., Ph.D.  
 > **Spreadsheet Rujukan:** [Master Dashboard Sempro (Google Sheets)](https://docs.google.com/spreadsheets/d/1Iu5A5hGb0ZI4K9G48n8dv2W-SpkjMajS5go47I5D1cI)
 
-> [!danger] 🚨 STATUS 16 NOV 2026 — EMERGENCY RECOVERY
-> Progres riil: **0 dari 17 task (0.0%)**, 15 hari terpakai tanpa output naskah. Sprint 1 & 2 sudah overdue.
-> Batas pendaftaran sempro: **25 Nov** → submit berkas **24 Nov 13:00** · naskah utuh v1 ke pembimbing **20 Nov 21:45** · ACC/TTD **23 Nov**.
-> **Baca dan patuhi: [[EMERGENCY-SEMPRO]]** (satu-satunya sumber jadwal yang berlaku).
+> [!info] 📌 STATUS AKTIF (RE-BASELINE 11 DESEMBER 2026 — SEMESTER 8 FULL FOCUS)
+> - **Konteks Semester 8:** Tidak ada mata kuliah lain selain **TA 1 (Sempro)** dan **TA 2 (Semhas)**; izin pengambilan keduanya dalam satu semester sudah dikonfirmasi.
+> - **Target Fase A (Sempro / TA 1):** Daftar paling lambat **Senin, 25 Januari 2027** (target submit aman: **Jumat, 22 Jan**) · Sidang **Februari 2027**.
+> - **Target Fase B (Riset & Semhas / TA 2):** Penelitian & eksperimen selesai paling lambat **Mei 2027** · Daftar Semhas **Selasa, 25 Mei 2027** · Sidang **Juni 2027**.
+> - **Status Prasyarat Sempro:** Hadir Sempro mahasiswa lain **1/2** (sisa 1x) · Bimbingan TASYS **0/4** (jadwal Desember–Januari sedang dinegosiasikan).
+> - **Peta Induk Aktif:** [[Roadmap-Sempro]] (rencana darurat lama [[EMERGENCY-SEMPRO]] sudah diarsipkan).
 
 ---
 
-## ⚡ Navigasi Cepat Sprints
+## ⚡ Navigasi Cepat Sprints (Semester 8)
 
-| Sprint | Fokus Utama | Target Luaran | Window | Status Dokumen |
-| :--- | :--- | :--- | :--- | :--- |
-| **[[Sprint-1-Bab1-EDA]]** | Bab 1 & Eksplorasi Data | Latar belakang + EDA DEAM | 16–18 Nov | `IN PROGRESS` (overdue) |
-| **[[Sprint-2-Bab2-Baseline]]** | Bab 2 & Baseline PoC | Matriks 15 paper + baseline 1 run | 18–23 Nov | `IN PROGRESS` (overdue) |
-| **[[Sprint-3-Bab3-Metodologi]]** | Bab 3 & Desain Pipeline | Diagram + metrik + PoC GPU | 19–22 Nov | `IN PROGRESS` |
-| **[[Sprint-4-Final-Sidang]]** | Integrasi, Slide & Sidang | Naskah utuh + slide + berkas daftar | 20–27 Nov | `IN PROGRESS` |
+| Sprint | Fase | Fokus Utama | Target Luaran | Window | Status |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **[[Sprint-1-Bab1-EDA]]** | A (S1) | Audit Bab I, Sinkron Bab III-Kode, Bimbingan #1 | Bab I terkunci + Bab III & `trajectory_extractor.py` sinkron + Bimbingan #1 | 12–21 Des 2026 | `IN PROGRESS` |
+| **[[Sprint-2-Bab2-Baseline]]** | A (S2) | Pendalaman Bab II, Bimbingan #2, Draf Slide Sempro | Bab II (15+ primer, ≥70% 2024–2027) + `metadata.tex` + Slide v1 | 22 Des 2026–4 Jan 2027 | `TODO` |
+| **[[Sprint-3-Bab3-Metodologi]]** | A (S3) | Bimbingan #3 & #4, Hadir Sempro 2/2, Uji Turnitin | Revisi Bab I–III tuntas + Turnitin ≤25% + 2x Hadir Sempro | 5–18 Jan 2027 | `TODO` |
+| **[[Sprint-4-Final-Sidang]]** | A (S4–S5) | ACC Final, Daftar Sempro, & Sidang Sempro | Bimbingan #5 ACC (20 Jan) + Submit Sempro (max 25 Jan) + Sidang (Feb) | 19 Jan–28 Feb 2027 | `TODO` |
+| **[[Sprint-5-Riset-Semhas]]** | B (T1–T5) | Riset Penuh, Blind A/B, Bab IV–V, & Semhas | 540 run + Ablasi + Blind A/B ($N\ge 30$) + Daftar 25 Mei + Semhas Juni | 1 Mar–30 Jun 2027 | `TODO` |
 
 ---
 
@@ -52,16 +57,16 @@ LIMIT 5
 ---
 
 ## 🔗 Pusat Kendali & Folder Penting
-- 🚨 **Rencana Aktif:** [[EMERGENCY-SEMPRO]] ← **baca ini dulu**
+- 📊 **Roadmap Master Semester 8:** [[Roadmap-Sempro]]
+- 📦 **Arsip Jadwal Lama:** [[EMERGENCY-SEMPRO]] *(arsip November 2026, tidak berlaku)*
 - 📋 **Sistem Eksekusi Modular:** [[00-Index-Todolist|09-Todolist (Panduan 5 Fase)]]
 - 🌐 **Arsitektur Cloud Drive:** [[08-Task-Setup-GDrive-dan-Backup|SOP & Struktur Google Drive]]
-- 📊 **Roadmap:** [[Roadmap-Sempro]]
-- 💬 **Bimbingan Dosen:** [[01-Notulensi-Bimbingan|Notulensi-Bimbingan]] | [[02-Bank-Pertanyaan-Dosen|Bank-Pertanyaan-Dosen]] | [[03-Tracker-Prasyarat-Sempro|Tracker Prasyarat Sempro & TASYS]]
+- 💬 **Bimbingan Dosen:** [[01-Notulensi-Bimbingan|Notulensi-Bimbingan]] | [[02-Bank-Pertanyaan-Dosen|Bank-Pertanyaan-Dosen]] | [[03-Tracker-Prasyarat-Sempro|Tracker Prasyarat Sempro & TASYS]] | [[05-Mekanisme-dan-Persiapan-Email-Asistensi|Mekanisme & Email Asistensi]]
 - 📖 **Literatur:** [[Matriks-Sintesis]] | [[Spreadsheet-Studi-Literatur]] | [[Spreadsheet-Penjelasan-Dataset]] | [[Kamus-Notasi-Glosarium]]
 - 💡 **Catatan Belajar & Tech Stack:** [[00-Index-Catatan|11-Catatan-Belajar (Konsep, Tools, & Sintesis)]]
 - 🔬 **Eksperimen:** [[01-Dataset-DEAM-dan-Eksplorasi|Dataset-DEAM]] | [[02-Formulasi-Ekstraksi-Trajectory|Ekstraksi-Trajectory]] | [[03-Replikasi-Baseline-KNN-Gaur|Replikasi-Baseline-KNN]] | [[06-Log-Training-Baseline-Gaur|Analisis Baseline Gaur]] | [[08-Blueprint-Arah-Penelitian-TA|Blueprint Arah TA]] | [[09-Peta-Kode-Code-Walkthrough|Peta Kode Walkthrough (Lampiran 4)]]
 - ✍️ **Draf Naskah:** [[Bab-1-Pendahuluan]] | [[Bab-2-Tinjauan-Pustaka]] | [[Bab-3-Metodologi]] | [[Turnitin-Similarity-Ledger|Turnitin Similarity & Parafrase]]
-- 💬 **Riwayat Prompt AI:** [[README|08-Prompt-History]] | [[Prompt-2026-11-28]]
+- 💬 **Riwayat Prompt AI:** [[README|08-Prompt-History]] | [[Prompt-2026-12-11]] | [[Prompt-2026-12-04]] | [[Prompt-2026-12-01]]
 - 📜 **Pedoman Resmi IF ITERA:** [[09-pedoman-ta-itera-lengkap|Buku Pedoman Lengkap]] | [[07-format-isi-naskah-ta|format-isi-ta]] | [[04b-cheatsheet-format-unesco|format-penulisan-unesco]] | [[08-checklist-dokumen-wajib|dokumen-wajib]]
 - 📖 **Pusat Panduan & Tutorial:** [[00-Index-Tutorial|12-Tutorial-Catatan (Indeks Master Tutorial Vault)]]
 - 🛠️ **Panduan Sistem & Tooling:** [[tutorial-catatan|Panduan Vault & Hotkeys]] | [[obsidian-connect-google|Integrasi Google Workspace]]

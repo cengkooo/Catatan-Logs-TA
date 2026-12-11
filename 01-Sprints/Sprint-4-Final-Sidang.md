@@ -1,56 +1,63 @@
 ---
-title: "Sprint 4: Finalisasi & Sempro (RE-BASELINE 16 NOV)"
-status: "IN PROGRESS"
+title: "Sprint S4 & S5 (Fase A): ACC, Pendaftaran Max 25 Jan, & Sidang Sempro Februari 2027"
+status: "TODO"
 tags:
   - sprint
-  - final
+  - fase-a
   - sempro
-window: "2026-11-22 → 2026-11-27"
-deadline: 2026-11-24
+  - pendaftaran
+  - sidang
+window: "2027-01-19 → 2027-02-28"
+deadline: 2027-01-25
+updated: 2026-12-11
 ---
 
-# 🎓 Sprint 4: Finalisasi & Persiapan Sempro
+# 🎓 Sprint S4 & S5 (Fase A): ACC, Daftar Sempro (Max 25 Jan), & Sidang Februari 2027
 
-> [!danger] Timeline dimajukan 2 hari
-> Deadline **pendaftaran sebelum 25 Nov** memaksa submit berkas pada **24 Nov 13:00**, bukan 26 Nov seperti jadwal lama.
-> Rencana induk: [[EMERGENCY-SEMPRO]] · Sheet: tab **🚨 EMERGENCY 16-25 NOV**
+> [!important] Tenggat Kritis Pendaftaran & Kelulusan TA 1
+> - **Hard Deadline Pendaftaran Sempro:** Senin, 25 Januari 2027 (target submit aman: **Jumat, 22 Januari 2027**).
+> - **Target Jadwal Sidang Sempro:** **Februari 2027** (standar lulus minimal Grade **B**, $\ge 65$).
+> - **Rencana Induk:** [[Roadmap-Sempro]] · [[Master-Dashboard]]
 
-- **Status:** `IN PROGRESS`
-- **Window:** 22 – 27 Nov 2026
-- **Output:** Naskah lengkap (`thesis.pdf`) + slide + berkas pendaftaran
-- **Dashboard:** [[Master-Dashboard]] | [[Roadmap-Sempro]]
-
----
-
-## 🎯 Target & Checklist Kerja
-
-- [ ] **T-13** Integrasi naskah & revisi v2 → *Jum 20 Nov 13:00–21:45, Min 22 Nov 13:00–15:30*
-  - Output: Bab 1–3 utuh, nomor gambar/tabel rapi, changelog revisi
-- [ ] **T-14** Turnitin & proofreading (< 15%) → *Min 22 Nov 16:30–18:30 + 19:30–21:45*
-  - Output: similarity report < 15% + bebas typo
-- [ ] **T-15** Slide sempro (15 halaman) → *Sen 23 Nov 08:00–10:30 & Sel 24 Nov 16:30–18:30*
-  - Output: 15 slide + animasi diagram arsitektur
-- [ ] **T-16** Berkas administrasi → *Sen 23 Nov 16:30–18:30 (siapkan)*
-  - [ ] **Sel 24 Nov 13:00–15:30 — SUBMIT ke TU/Koordinator** 🚨
-  - Output: bukti submit + nama terdaftar
-- [ ] **T-17** Bank Q&A & dry-run → *Sel 24 Nov 19:30–21:45, Rab 25 Nov 16:30–18:30, Kam 26 Nov*
-  - Output: 10 Q&A + script 15 menit + 2× run penuh
+- **Status:** `TODO`
+- **Window:** Selasa, 19 Januari sampai Minggu, 28 Februari 2027
+- **Target Luaran:** Bukti terdaftar Sempro $\le$ 25 Jan 2027, presentasi 10 menit teruji, lulus Sempro Februari 2027, dan revisi proposal tuntas sebelum 1 Maret 2027.
 
 ---
 
-## 🗓️ Milestone Kritis
+## 🎯 Sprint S4 (19–25 Januari 2027): ACC Final & Submit Pendaftaran
 
-| Tanggal | Milestone | Verifikasi |
-| :--- | :--- | :--- |
-| Jum 20 Nov 21:45 | Naskah utuh v1 terkirim | PDF + link Docs |
-| **Sen 23 Nov 19:30** | **ACC + TTD lembar pengesahan** | TTD fisik/digital |
-| **Sel 24 Nov 13:00** | **Berkas pendaftaran disubmit** | Bukti submit |
-| Rab 25 Nov 10:15 | Status terdaftar dikonfirmasi | Nama di sistem |
-| **Jum 27 Nov** | **SEMPRO** | — |
+- [ ] **S4-01** Verifikasi akhir bundel PDF administrasi (`administrasi-ta/out/*.pdf`) & transkrip *(Sel, 19 Jan)*
+  - Pastikan judul di seluruh form pendaftaran 100% identik dengan `config/informations.tex` dan `thesis.pdf`.
+- [ ] **S4-02** **Bimbingan #5 (Buffer & Final ACC / TTD)** bersama Pak Hafiz *(Rab, 20 Jan, 14.00–15.30 WIB)*
+  - Pengambilan tanda tangan Surat Persetujuan Sempro dan validasi akhir Kartu Kendali di TASYS.
+- [ ] **S4-03** **SUBMIT Berkas Pendaftaran Sempro** ke TASYS / Prodi IF *(Kam–Jum, 21–22 Jan — target aman H-3)*
+  - Unggah seluruh dokumen wajib: `thesis.pdf` (Bab I–III UNESCO), Surat Persetujuan Sempro, Kartu Kendali ($\ge 4$ bimbingan), Bukti Hadir 2x Sempro, Laporan Turnitin ($\le 25\%$), Pernyataan AI, dan Transkrip Akademik.
+- [ ] **S4-04** Checkpoint konfirmasi status **"Terdaftar / Siap Dijadwalkan"** *(Sen, 25 Jan — HARD DEADLINE)*
+  - Pastikan tidak ada berkas ditolak atau kurang di sistem Prodi sebelum batas 25 Januari tutup.
 
 ---
 
-## 📝 Catatan Perkembangan Sprint
-- Format naskah: **Pedoman TA IF ITERA** (Format UNESCO Perpustakaan) + Mendeley.
-- Bimbingan: [[01-Notulensi-Bimbingan|Notulensi-Bimbingan]] · Q&A: [[02-Bank-Pertanyaan-Dosen|Bank-Pertanyaan-Dosen]]
-- **Plan B:** jika Go/No-Go Jumat 20 Nov gagal → tunda sempro ke Desember (lihat [[EMERGENCY-SEMPRO]] §7).
+## 🎯 Sprint S5 (26 Januari sampai 28 Februari 2027): Persiapan, Sidang Sempro, & Revisi
+
+### Blok 1: Latihan Presentasi 10 Menit & Simulasi Tanya Jawab 30 Menit (26 Jan – H-1 Sempro)
+- [ ] **S5-01** Finalisasi visual & alur `Slides/01-Sempro/sempro_slides.typ` -> `sempro_slides.pdf` *(26–29 Jan)*
+  - Pastikan setiap grafik (plot traversal DEAM, kerangka pemikiran, alur 2-tahap, hasil PoC) terbaca tajam di layar proyektor.
+- [ ] **S5-02** Latihan Timer Presentasi Mandiri *(Min 3 kali run penuh dengan stopwatch)*
+  - Alokasi waktu resmi Sempro IF ITERA (total 60 menit): **Presentasi tepat 10 menit** (target latihan: **9 menit 20 detik sampai 9 menit 45 detik** agar aman tidak dipotong moderator) dan **Tanya Jawab 30 menit**.
+- [ ] **S5-03** Penguatan Bank Q&A di [[02-Bank-Pertanyaan-Dosen]]
+  - Siapkan jawaban berbasis data & rumus untuk pertanyaan krusial penguji: alasan pakai DEAM vs DMDD, justifikasi moving average 1,5 detik, pembuktian mengapa `composite_rerank_score` menjaga fitur akustik Gaur, desain Uji Ablasi ON vs OFF, serta kesiapan *Blind A/B Test* 30 detik.
+- [ ] **S5-04** Pengingat sopan ke Pembimbing & 2 Dosen Penguji pada **H-3** dan **H-1** jadwal sidang resmi.
+
+### Blok 2: Pelaksanaan Sidang & Revisi Pasca-Sempro (Februari 2027)
+- [ ] **S5-05** **Pelaksanaan Seminar Proposal (Februari 2027)**
+  - Catat seluruh kritik, pertanyaan, dan saran revisi dari 2 Penguji & Pembimbing langsung setelah sidang ke [[01-Notulensi-Bimbingan]].
+- [ ] **S5-06** Eksekusi Revisi Pasca-Sempro & Pengesahan *(Maksimal s.d. 28 Feb 2027)*
+  - Perbarui `chapter-1.tex`, `chapter-2.tex`, `chapter-3.tex` (dan penyesuaian kode bila ada) sesuai berita acara Sempro, lalu mintakan persetujuan revisi agar pintu eksperimen Maret (Fase B) terbuka bersih.
+
+---
+
+## 🏁 Definition of Done (DoD) Sprint S4 & S5
+1. Bukti pendaftaran Sempro tersimpan paling lambat **25 Januari 2027**.
+2. Lulus Sempro di **Februari 2027** dengan nilai minimal Grade **B** ($\ge 65$).
+3. Revisi proposal tuntas sebelum **1 Maret 2027** sehingga seluruh bulan Maret–Mei fokus penuh pada penelitian dan penulisan Bab IV–V.

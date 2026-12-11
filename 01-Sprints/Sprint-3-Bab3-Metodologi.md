@@ -1,55 +1,61 @@
 ---
-title: "Sprint 3: Bab 3 & Metodologi (RE-BASELINE 16 NOV)"
-status: "IN PROGRESS"
+title: "Sprint S3 (Fase A): Review Intensif Bimbingan #3 & #4, Turnitin, & Hadir Sempro 2/2"
+status: "TODO"
 tags:
   - sprint
-  - bab3
-  - metodologi
-window: "2026-11-19 → 2026-11-22"
-deadline: 2026-11-22
+  - fase-a
+  - sempro
+  - bimbingan
+  - turnitin
+window: "2027-01-05 → 2027-01-18"
+deadline: 2027-01-18
+updated: 2026-12-11
 ---
 
-# 🛠️ Sprint 3: Bab 3 & Desain Metodologi
+# 🛠️ Sprint S3 (Fase A): Siklus Review Intensif, Turnitin, & Prasyarat Hadir Sempro
 
-> [!danger] Re-baseline 16 Nov 2026 — task lama tidak realistis
-> Kalender lama menaruh T-10 (metrik) pada 16 Nov, padahal Bab 1–2 belum ada. Sekarang urutannya benar: diagram → metrik → PoC.
-> Rencana induk: [[EMERGENCY-SEMPRO]] · Sheet: tab **🚨 EMERGENCY 16-25 NOV**
+> [!info] Fase Pengujian Kelayakan & Pemenuhan Syarat Administratif (5–18 Januari 2027)
+> Dua minggu sebelum tenggat pendaftaran Sempro (`25 Jan 2027`), seluruh revisi substansi Bab I–III harus ditutup lewat **Bimbingan #3 & #4**, skor Turnitin harus lolos $\le 25\%$, dan **kehadiran ke-2 Sempro mahasiswa lain** wajib tuntas.
+> - **Rencana Induk:** [[Roadmap-Sempro]] · [[Master-Dashboard]]
 
-- **Status:** `IN PROGRESS`
-- **Window:** 19 – 22 Nov 2026
-- **Output:** Draf Bab 3 (`chapters/bab3.tex`) + Bukti PoC pipeline
-- **Dashboard:** [[Master-Dashboard]] | [[Roadmap-Sempro]]
-
----
-
-## 🎯 Target & Checklist Kerja
-
-- [ ] **T-09** Diagram alir pipeline Mood-Arc Playlist → *Kam 19 Nov 17:30–19:30 + 19:30–21:45*
-  - Output: diagram 2-tahap (ekstraksi trajectory → filtering alignment) + caption
-- [ ] **T-10** Metrik evaluasi (Smoothness, Evenness, RMSE, Pearson) → *Jum 20 Nov 10:00–11:00*
-  - Output: rumus smoothness & evenness playlist + RMSE/Pearson trajectory + justifikasi
-- [ ] **T-11** Validasi pipeline ekstraksi trajectory & smoke test inference → *Sab 21 Nov 16:30–18:30, 19:30–21:45 & Min 22 Nov 07:00–11:00*
-  - Output: log eksekusi tanpa error + screenshot + tabel validasi shape vektor trajectory
-- [ ] **T-12** Kirim naskah utuh v1 & minta izin sempro → *Jum 20 Nov 19:30–21:45* 🚨 **HARD DEADLINE 22:00**
-  - Output: PDF naskah v1 terkirim ke Pak Hafiz
+- **Status:** `TODO`
+- **Window:** Selasa, 5 Januari sampai Senin, 18 Januari 2027
+- **Kapasitas Kerja:** 4–5 jam/hari
+- **Target Luaran:** Naskah Bab I–III v2 tervalidasi pembimbing, laporan Turnitin $\le 25\%$ (target aman $\le 18\%$), `ai-statement.tex` terisi, minimal 4 bimbingan TASYS tercapai, dan bukti hadir Sempro 2/2.
 
 ---
 
-## ⏱️ Alokasi Waktu (dari Google Calendar)
+## 🎯 Checklist Eksekusi Detail Sprint S3
 
-| Blok | Agenda | Output |
-| :--- | :--- | :--- |
-| Kam 17:30–19:30 | T-09 draft diagram | draft draw.io |
-| Kam 19:30–21:45 | T-09 finalisasi | diagram v1 + caption |
-| Jum 10:00–11:00 | T-10 metrik | rumus + justifikasi |
-| Jum 19:30–21:45 | **T-12 KIRIM v1** | PDF terkirim ≤ 22:00 |
-| Sab 16:30–18:30 | T-11 cluster | log tanpa error |
-| Sab 19:30–21:45 | T-11 dummy inference | screenshot + log |
-| Min 07:00–11:00 | T-11 dokumentasi PoC | tabel shape + narasi |
+### Blok 1: Bimbingan #3 & Review Naskah Utuh Bab I–III (5–6 Jan 2027)
+- [ ] **S3-01** Kirim Draf Utuh Bab I–III v1 + Bukti PoC *(Sel, 5 Jan — H-1)*
+  - Unggah `thesis.pdf` v1 + log output `smoke_test.py` + Kartu Kendali ke Google Drive dan kirim email H-1 ke `hafiz.budi@if.itera.ac.id`.
+- [ ] **S3-02** **Bimbingan #3** bersama Pak Hafiz *(Rab, 6 Jan, 14.00–15.30 WIB)*
+  - Agenda: Review menyeluruh kelengkapan Bab II (sintesis gap + Tabel 2.1), Bab III (rumus, skenario 540 run, Uji Ablasi, Blind A/B), dan bukti PoC berjalan.
+  - Luaran: Catat detail revisi ke [[01-Notulensi-Bimbingan]] dan perbarui status TASYS.
+
+### Blok 2: Revisi Naskah, Parafrase, Turnitin, & Pernyataan AI (7–11 Jan 2027)
+- [ ] **S3-03** Eksekusi seluruh masukan Bimbingan #3 di `chapter-1.tex`, `chapter-2.tex`, dan `chapter-3.tex` *(Kam–Jum, 7–8 Jan)*
+- [ ] **S3-04** Uji Kemiripan Turnitin / iThenticate & Parafrase Kritis *(Sab–Sen, 9–11 Jan)*
+  - Jalankan pengecekan Turnitin (dengan eksklusi daftar pustaka).
+  - Target regulasi ITERA: **Similarity Index $\le 25\%$** (target kerja $\le 18\%$ agar aman) dan **kutipan langsung $\le 10\%$**.
+  - Lakukan parafrase mandiri pada kalimat/paragraf yang terdeteksi beririsan tinggi, lalu catat hasilnya di [[Turnitin-Similarity-Ledger]].
+- [ ] **S3-05** Lengkapi Halaman Pernyataan Penggunaan AI (`chapters/ai-statement.tex`) sesuai Lampiran 2 Pedoman TA ITERA (cantumkan nama tool, versi, bagian yang dibantu, dan langkah verifikasi mahasiswa) *(Sen, 11 Jan)*.
+
+### Blok 3: Bimbingan #4 & Verifikasi Slide + Syarat Hadir Sempro (12–18 Jan 2027)
+- [ ] **S3-06** Kirim Naskah v2 (Pasca-Turnitin) + `sempro_slides.pdf` *(Sel, 12 Jan — H-1)*
+- [ ] **S3-07** **Bimbingan #4** bersama Pak Hafiz *(Rab, 13 Jan, 14.00–15.30 WIB)*
+  - Agenda: Verifikasi final naskah Bab I–III pasca-revisi, review alur `sempro_slides.pdf`, dan pengesahan **bimbingan ke-4** di TASYS / Kartu Kendali.
+- [ ] **S3-08** **Tuntaskan Hadir Sempro ke-2 Mahasiswa Lain** *(Sepanjang Des 2026 s.d. paling lambat Sen, 18 Jan)*
+  - Pastikan status kehadiran di [[03-Tracker-Prasyarat-Sempro]] berubah dari **1/2 menjadi 2/2**, dengan bukti presensi TASYS atau tanda tangan lengkap.
+- [ ] **S3-09** Audit Tata Letak UNESCO & Checklist Berkas Pendaftaran *(Kam–Sen, 14–18 Jan)*
+  - Cek ukuran kertas `15,5 x 23 cm`, margin (atas/bawah/luar 2,0 cm, dalam 2,5 cm), font Times New Roman 11 pt, spasi 1,5, penomoran halaman (Romawi tengah bawah di front matter; Arab pojok luar atas di isi; tengah bawah di halaman awal bab), serta posisi judul tabel (atas) dan gambar (bawah).
+  - Siapkan transkrip akademik resmi ($\ge 100$ SKS, IPK $\ge 2{,}00$, tanpa nilai E, nilai D $< 10\%$).
 
 ---
 
-## 📝 Catatan Perkembangan Sprint
-- **PoC tetap penuh** (keputusan 16 Nov): T-07 dan T-11 tidak dipotong, digeser ke weekend 21–22 Nov.
-- Bila GPU tidak tersedia: jalankan CPU + subsample, tetap laporkan sebagai *proof of pipeline*, bukan hasil performa.
-- Diagram harus konsisten dengan notasi di [[Kamus-Notasi-Glosarium]].
+## 🏁 Definition of Done (DoD) Sprint S3
+1. Minimal **4 kali bimbingan** tercatat di TASYS / Kartu Kendali (`03-Tracker-Prasyarat-Sempro.md`).
+2. Syarat hadir Sempro mahasiswa lain tercapai **2/2**.
+3. Skor Turnitin $\le 25\%$ (kutipan langsung $\le 10\%$) dan `ai-statement.tex` terisi lengkap.
+4. Naskah dan slide sudah direview Pembimbing dan tinggal tanda tangan ACC di Sprint S4.

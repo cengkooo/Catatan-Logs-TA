@@ -1,56 +1,61 @@
 ---
-title: "Sprint 2: Bab 2 & Baseline (RE-BASELINE 16 NOV)"
-status: "IN PROGRESS"
+title: "Sprint S2 (Fase A): Pendalaman Bab II, Bimbingan #2, & Draf Slide Sempro"
+status: "TODO"
 tags:
   - sprint
+  - fase-a
+  - sempro
   - bab2
-  - baseline
-window: "2026-11-18 → 2026-11-23"
-deadline: 2026-11-23
+  - slides
+window: "2026-12-22 → 2027-01-04"
+deadline: 2027-01-04
+updated: 2026-12-11
 ---
 
-# 🔬 Sprint 2: Bab 2 & Baseline
+# 🔬 Sprint S2 (Fase A): Pendalaman Bab II, Bimbingan #2, & Draf Slide Sempro
 
-> [!danger] Re-baseline 16 Nov 2026 — overdue 9 hari
-> Sprint ini seharusnya selesai **14 Nov**. Per 16 Nov: **0 dari 4 task**. Dipadatkan ke 18–23 Nov.
-> Rencana induk: [[EMERGENCY-SEMPRO]] · Sheet: tab **🚨 EMERGENCY 16-25 NOV**
+> [!info] Strategi Jeda Libur Akhir Tahun (22 Des 2026 sampai 4 Jan 2027)
+> Sprint ini memanfaatkan waktu kerja mandiri di penghujung Desember untuk menyelesaikan **Bab II (`chapter-2.tex`) secara tuntas**, memperhalus **Bab III (`chapter-3.tex`)**, melengkapi **`administrasi-ta/metadata.tex`**, dan merakit **draf pertama Slide Sempro 10 menit** sebelum siklus review Januari dimulai.
+> - **Rencana Induk:** [[Roadmap-Sempro]] · [[Master-Dashboard]]
 
-- **Status:** `IN PROGRESS`
-- **Window:** 18 – 23 Nov 2026
-- **Output:** Draf Bab 2 (`chapters/bab2.tex`) + Skrip baseline PoC
-- **Dashboard:** [[Master-Dashboard]] | [[Roadmap-Sempro]]
-
----
-
-## 🎯 Target & Checklist Kerja
-
-- [ ] **T-05** Studi literatur → *Rab 18 Nov 10:00–11:00, 16:30–18:30 & Kam 19 Nov 07:00–09:00*
-  - Output: matriks **15 paper Q1/Q2 (2021–2026)** di [[Matriks-Sintesis]] + 2 hlm Bab 2
-- [ ] **T-06** Bedah Mood Trajectory & Trajectory Alignment (Gaur 2020) → *Rab 18 Nov 19:30–21:45*
-  - Output: diagram konsep vektor trajectory per segmen lagu + 1 hlm kajian model 2-tahap
-- [ ] **T-07** Baseline KNN Gaur & Donnelly (Replikasi 2-Tahap) → *Sab 21 Nov 07:00–11:00 + 13:00–15:30*
-  - Output: script KNN kandidat + kriteria akustik jalan, 1 run playlist vs random (subsample 20%), metrik awal
-- [ ] **T-08** ACC & Izin Sempro → *Sen 23 Nov 19:30–21:45*
-  - Output: ACC naskah utuh + **TTD lembar pengesahan**
-  - Fallback: slot bimbingan **Rab 25 Nov 14:00**
+- **Status:** `TODO`
+- **Window:** Selasa, 22 Desember 2026 sampai Senin, 4 Januari 2027
+- **Kapasitas Kerja:** 4–5 jam/hari (fleksibel di hari libur Natal/Tahun Baru)
+- **Target Luaran:** Naskah utuh Bab I–III v1 (`thesis.pdf`, 0 sitasi `[?]`), memenuhi syarat $\ge 15$ pustaka primer & $\ge 70\%$ referensi 3 tahun terakhir, form `administrasi-ta/out/*.pdf` siap pakai, dan `Slides/01-Sempro/sempro_slides.pdf` v1.
 
 ---
 
-## ⏱️ Alokasi Waktu (dari Google Calendar)
+## 🎯 Checklist Eksekusi Detail Sprint S2
 
-| Blok | Agenda | Output |
-| :--- | :--- | :--- |
-| Rab 10:00–11:00 | T-05 matriks (5 paper) | 5 baris matriks |
-| Rab 16:30–18:30 | T-05 literatur (10 paper) | sintesis 1 hlm |
-| Rab 19:30–21:45 | T-06 arsitektur & loss | diagram + 1 hlm |
-| Kam 07:00–09:00 | T-05 final + nulis Bab 2 | matriks 15 + 2 hlm |
-| Sab 07:00–11:00 | T-07 setup pipeline | script jalan |
-| Sab 13:00–15:30 | T-07 Benchmark Run Baseline | 1 run Q3->Q1 + metrik |
-| Sen 19:30–21:45 | **T-08 ACC & TTD** | ACC + TTD |
+### Blok 1: Bimbingan #2 (Opsional Negosiasi Akhir Desember) (22–23 Des 2026)
+- [ ] **S2-01** Kirim Draf H-1 & Laporan Kemajuan *(Sel, 22 Des)*
+  - Unggah revisi Bab I & Bab III + progres awal Bab II ke Google Drive; kirim email asistensi ke Pak Hafiz.
+- [ ] **S2-02** **Bimbingan #2** (jika disepakati dalam negosiasi jadwal Desember) *(Rab, 23 Des)*
+  - Jika Pak Hafiz membuka slot sebelum libur Nataru: lakukan asistensi revisi Bab I dan garis besar Bab II, catat di [[01-Notulensi-Bimbingan]] dan ajukan TASYS.
+  - Jika minggu tersebut sudah memasuki masa libur dosen: kirim ringkasan progres tertulis via email/E-Learning sebagai bukti konsistensi bimbingan dan langsung kunci jadwal **Rabu, 6 Januari 2027**.
+
+### Blok 2: Penulisan & Pendalaman Kritis Bab II (`chapter-2.tex`) (24–29 Des 2026)
+- [ ] **S2-03** Audit & hitung rasio kebaruan pustaka di `references.bib` *(Kam, 24 Des)*
+  - Pastikan minimal **15 sumber pustaka primer** (jurnal/prosiding bereputasi) dan **minimal 70% terbitan 3 tahun terakhir** (2024–2027) dari total referensi yang dikutip di naskah.
+  - Pastikan setiap entri yang dipakai di Bab I–III bebas typo penulis/tahun/judul dan menggunakan gaya sitasi IEEE yang valid.
+- [ ] **S2-04** Perdalam Subbab `2.1 Landasan Teori` *(Jum–Sab, 25–26 Des)*
+  - Tajamkan penjelasan matematis Model Sirkumpleks Russell (1980) + validasi modern Belaref (2024) & Kang (2025), sifat inersia temporal & jeda persepsi 1,5–3,0 detik (Eerola 2026, Wen 2025), representasi fitur akustik Librosa vs MERT/HuBERT, teori transisi halus REMAST (Wang 2024), serta dasar psikoakustik *Blind A/B Test* (Daikoku 2022, Schweiger 2025).
+- [ ] **S2-05** Perdalam Subbab `2.2 Penelitian Terdahulu` & `2.3 Kerangka Pemikiran` *(Min–Sel, 27–29 Des)*
+  - Pastikan narasi di bawah `Tabel 2.1` menyajikan **sintesis kritis komparatif** (mengelompokkan kelemahan metode per klaster masalah, bukan sekadar mengulang isi tabel baris per baris) menuju **3 Lapis Kesenjangan Riset**.
+  - Periksa diagram TikZ Kerangka Pemikiran (`fig:kerangka-pemikiran`) agar tidak terpotong di margin UNESCO `15,5 x 23 cm`.
+
+### Blok 3: Pemolesan Bab III & Persiapan Administrasi + Slide Sempro (30 Des 2026 – 4 Jan 2027)
+- [ ] **S2-06** Pemolesan menyeluruh `chapter-3.tex` *(Rab–Kam, 30–31 Des)*
+  - Periksa ulang seluruh diagram TikZ `fig:alur-penelitian`, kejelasan definisi variabel setiap persamaan `(3.1)` sampai `(3.12)`, deskripsi parameter $K=20$, skenario 540 *batch run*, protokol Uji Ablasi, dan subbab *Blind A/B Test* (3.6) serta *Threats to Validity* (3.7).
+- [ ] **S2-07** Pengisian metadata administrasi & build form Sempro *(Jum, 1 Jan atau Sab, 2 Jan)*
+  - Lengkapi `administrasi-ta/metadata.tex` dan jalankan `administrasi-ta/build.ps1` untuk mengecek seluruh PDF formulir `01-sempro/` di `administrasi-ta/out/`.
+- [ ] **S2-08** Penyusunan Draf v1 Slide Sempro (`Slides/01-Sempro/sempro_slides.typ`) *(Min–Sen, 3–4 Jan)*
+  - Isi 14 sampai 15 slide sesuai templat Bentuk 1 ITERA (1. Cover, 2. Urgensi & Industri, 3. Kelemahan Gaur / *Boundary Jump*, 4. Bukti DEAM 98,11%, 5. Research Gap, 6. Rumusan Masalah & Tujuan, 7. Batasan & 16 Pilar, 8. State of the Art, 9. Arsitektur 2-Tahap Usulan, 10. Formulasi Trajectory & BJC, 11. Skenario Uji & Ablasi, 12. Desain Blind A/B, 13. Hasil PoC Awal, 14. Rencana Jadwal TA 2, 15. Penutup).
+  - Kompilasi `sempro_slides.typ` menjadi `sempro_slides.pdf` dan pastikan tidak ada teks meluap (*overflow*).
 
 ---
 
-## 📝 Catatan Perkembangan Sprint
-- **Risiko R-02:** kuota GPU/Colab. Mitigasi: subsample 20%, checkpoint ke Drive, cukup 1 run untuk sempro.
-- **Jangan** mengejar hasil SOTA. Proposal butuh **pipeline terbukti jalan**, bukan akurasi tinggi.
-- Paper kunci: [[Gaur2020-Mood-Arc]] · [[DEAM-Dataset]]
+## 🏁 Definition of Done (DoD) Sprint S2
+1. `proposal-penelitian-andryano-123140205/thesis.pdf` v1 (Bab I–III utuh) terkompilasi bersih dengan 0 error, 0 sitasi `[?]`, dan proporsi referensi 3 tahun terakhir $\ge 70\%$.
+2. Seluruh PDF administrasi di `administrasi-ta/out/` terisi identitas asli dan siap cetak.
+3. `Slides/01-Sempro/sempro_slides.pdf` v1 selesai tersusun untuk presentasi 10 menit.
