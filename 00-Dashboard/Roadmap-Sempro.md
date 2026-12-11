@@ -21,19 +21,17 @@ updated: 2026-12-11
 
 ---
 
-## 🧭 Alur Sprint Terpadu (Desember 2026 sampai Juni 2027)
+## 🧭 Alur Sprint Terpadu (Sprint 1 ke Sprint 6: Sidang Seminar Hasil)
+
+![[alur-sprint-1-ke-6-semhas.png]]
 
 ```mermaid
 flowchart TD
-    S1["Sprint S1: 12-21 Des 2026\nAudit Bab I, Sinkron Bab III-Kode, Bimbingan #1"] --> S2["Sprint S2: 22 Des 2026-4 Jan 2027\nPendalaman Bab II, Bimbingan #2, Slide Sempro v1"]
-    S2 --> S3["Sprint S3: 5-18 Jan 2027\nBimbingan #3 & #4, Hadir Sempro 2/2, Turnitin <= 25%"]
-    S3 --> S4["Sprint S4: 19-25 Jan 2027\nBimbingan #5 ACC (20 Jan), Submit Sempro (Max 25 Jan)"]
-    S4 --> S5["Sprint S5: 26 Jan-28 Feb 2027\nDry-Run 10 Menit, Sidang Sempro (Feb), Revisi Proposal"]
-    S5 --> T1["Sprint T1: 1-28 Mar 2027\nHoldout Split, 540 Batch Run, Uji Ablasi, Unit Test"]
-    T1 --> T2["Sprint T2: 29 Mar-25 Apr 2027\nStimulus 30s, Blind A/B Test N>=30, Statistik Wilcoxon & Spearman"]
-    T2 --> T3["Sprint T3: 26 Apr-18 Mei 2027\nBab IV & V, Abstrak, Lampiran AI, Bimbingan TA 2"]
-    T3 --> T4["Sprint T4: 19-25 Mei 2027\nACC Semhas (19 Mei), Turnitin Final, Daftar Semhas (25 Mei)"]
-    T4 --> T5["Sprint T5: 26 Mei-30 Jun 2027\nCode Walkthrough Prep, Sidang Semhas (Jun), Revisi & Open Data"]
+    S1["Sprint 1: 12-21 Des 2026\nAudit Bab I, Sinkron Bab III-Kode, Bimbingan #1"] --> S2["Sprint 2: 22 Des 2026-4 Jan 2027\nPendalaman Bab II, Bimbingan #2, Slide Sempro v1"]
+    S2 --> S3["Sprint 3: 5-18 Jan 2027\nBimbingan #3 & #4, Hadir Sempro 2/2, Turnitin <= 25%"]
+    S3 --> S4["Sprint 4: 19 Jan-28 Feb 2027\nACC (20 Jan), Daftar Sempro (Max 25 Jan), Sidang (Feb), Revisi"]
+    S4 --> S5["Sprint 5: 1 Mar-25 Mei 2027\n540 Run, Uji Ablasi, Blind A/B (N>=30), Bab IV-V, Daftar Semhas (25 Mei)"]
+    S5 --> S6["Sprint 6: 26 Mei-Jul 2027\nSlide & Demo 15m, Code Walkthrough (10%), Sidang Semhas (Jun), Revisi & Open Data"]
 ```
 
 ---
@@ -83,5 +81,5 @@ flowchart TD
 ## 🔗 Navigasi Sprint Detail
 
 - **Fase A (Sempro):** [[Sprint-1-Bab1-EDA]] · [[Sprint-2-Bab2-Baseline]] · [[Sprint-3-Bab3-Metodologi]] · [[Sprint-4-Final-Sidang]]
-- **Fase B (Riset & Semhas):** [[Sprint-5-Riset-Semhas]]
+- **Fase B (Riset & Semhas):** [[Sprint-5-Riset-Semhas]] · [[Sprint-6-Sidang-Semhas]]
 - **Prasyarat & Log:** [[03-Tracker-Prasyarat-Sempro]] · [[01-Notulensi-Bimbingan]] · [[Master-Dashboard]]

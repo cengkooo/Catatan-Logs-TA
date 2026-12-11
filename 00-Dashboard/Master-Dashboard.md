@@ -31,7 +31,8 @@ updated: 2026-12-11
 | **[[Sprint-2-Bab2-Baseline]]** | A (S2) | Pendalaman Bab II, Bimbingan #2, Draf Slide Sempro | Bab II (15+ primer, ≥70% 2024–2027) + `metadata.tex` + Slide v1 | 22 Des 2026–4 Jan 2027 | `TODO` |
 | **[[Sprint-3-Bab3-Metodologi]]** | A (S3) | Bimbingan #3 & #4, Hadir Sempro 2/2, Uji Turnitin | Revisi Bab I–III tuntas + Turnitin ≤25% + 2x Hadir Sempro | 5–18 Jan 2027 | `TODO` |
 | **[[Sprint-4-Final-Sidang]]** | A (S4–S5) | ACC Final, Daftar Sempro, & Sidang Sempro | Bimbingan #5 ACC (20 Jan) + Submit Sempro (max 25 Jan) + Sidang (Feb) | 19 Jan–28 Feb 2027 | `TODO` |
-| **[[Sprint-5-Riset-Semhas]]** | B (T1–T5) | Riset Penuh, Blind A/B, Bab IV–V, & Semhas | 540 run + Ablasi + Blind A/B ($N\ge 30$) + Daftar 25 Mei + Semhas Juni | 1 Mar–30 Jun 2027 | `TODO` |
+| **[[Sprint-5-Riset-Semhas]]** | B (T1–T4) | Riset Penuh, Blind A/B, Bab IV–V, & Daftar Semhas | 540 run + Ablasi + Blind A/B ($N\ge 30$) + Bab IV–V + Daftar 25 Mei | 1 Mar–25 Mei 2027 | `TODO` |
+| **[[Sprint-6-Sidang-Semhas]]** | B (Sidang) | Sidang Semhas, Code Walkthrough, Revisi, & Open Data | Slide/Demo 15m + Code Walkthrough (10%) + Semhas Jun + Open Data | 26 Mei–Jul 2027 | `TODO` |
 
 ---
 

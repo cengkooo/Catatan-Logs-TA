@@ -24,7 +24,8 @@ topik: "Mood-Arc Playlist Generation Berbasis Dynamic Mood Trajectory Menggunaka
 >   - [[Sprint-2-Bab2-Baseline]] (Sprint S2: 22 Des 2026–4 Jan 2027)
 >   - [[Sprint-3-Bab3-Metodologi]] (Sprint S3: 5–18 Jan 2027)
 >   - [[Sprint-4-Final-Sidang]] (Sprint S4 & S5: 19 Jan–28 Feb 2027)
->   - [[Sprint-5-Riset-Semhas]] (Fase B / Sprint T1–T5: 1 Mar–30 Jun 2027)
+>   - [[Sprint-5-Riset-Semhas]] (Sprint 5 / Fase B: 1 Mar–25 Mei 2027)
+>   - [[Sprint-6-Sidang-Semhas]] (Sprint 6 / Sidang Semhas: 26 Mei–Jul 2027)
 
 ## Ringkasan Milestone Aktif Semester 8
 

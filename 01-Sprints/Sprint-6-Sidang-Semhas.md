@@ -13,6 +13,7 @@ deadline: 2027-06-30
 updated: 2026-12-11
 ---
 
+
 # 🎓 Sprint 6 (Fase B): Sidang Seminar Hasil, Code Walkthrough, Revisi, & Open Data
 
 > [!info] Ketentuan Resmi Sidang Akhir (Semhas - TA 2) IF ITERA
