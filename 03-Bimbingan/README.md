@@ -29,6 +29,7 @@ Seluruh berkas disusun secara terstruktur mengikuti alur persiapan dan pelaksana
 ├── 02-Bank-Pertanyaan-Dosen.md               ◄── Bank pertanyaan kritis dosen/penguji & strategi jawaban
 ├── 03-Tracker-Prasyarat-Sempro.md            ◄── Pelacak syarat 4 bimbingan TASYS & 2 kehadiran sempro
 ├── 04-Lembar-Diskusi-Skenario-User-Study.md  ◄── Lembar 1 halaman instrumen konsultasi skenario evaluasi
+├── 05-Mekanisme-dan-Persiapan-Email-Asistensi.md ◄── Jadwal, dokumen cloud, & template email asistensi
 └── README.md                                 ◄── Indeks navigasi modul bimbingan
 ```
 
@@ -42,6 +43,7 @@ Seluruh berkas disusun secara terstruktur mengikuti alur persiapan dan pelaksana
 | **02** | **Bank Pertanyaan Dosen** | Bank soal sanggahan (*defense ammunition*) mengantisipasi pertanyaan metodologi, representasi emosi, dan metrik. | [[02-Bank-Pertanyaan-Dosen]] |
 | **03** | **Tracker Prasyarat Sempro** | Pelacak kepatuhan syarat administratif ITERA: 100 SKS, IPK $\ge 2,00$, 4 bimbingan TASYS, dan 2 bukti kehadiran sempro. | [[03-Tracker-Prasyarat-Sempro]] |
 | **04** | **Lembar Diskusi Skenario User Study** | Lembar konsultasi padat (1 lembar) untuk menyepakati skenario pengujian: Skenario 1 (Murni Komputasional) vs Skenario 2 (+ User Study). | [[04-Lembar-Diskusi-Skenario-User-Study]] |
+| **05** | **Mekanisme & Persiapan Email Asistensi** | Jadwal Rabu 14.00–15.30 WIB, checklist dokumen (Draft & Kartu Kendali via OneDrive/Google Drive), kontak, dan template email H-1. | [[05-Mekanisme-dan-Persiapan-Email-Asistensi]] |
 
 ---
 
