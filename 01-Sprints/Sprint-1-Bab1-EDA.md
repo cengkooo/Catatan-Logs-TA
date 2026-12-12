@@ -37,7 +37,7 @@ updated: 2026-12-11
 ## 🎯 Checklist Eksekusi Detail Sprint S1
 
 ### Blok 1: Persiapan Pertemuan, Audit Bab I & Sinkronisasi Bab III terhadap Kode (12–15 Des 2026)
-- [ ] **S1-00** Persiapan & Pertemuan Negosiasi bersama Pak Hafiz *(Sab, 12 Des — `13:30–14:45` persiapan, `15:00–16:00` temu Pak Hafiz)*
+- [ ] **S1-00** Persiapan & Pertemuan Negosiasi bersama Pak Hafiz *(Sab, 12 Des: `13:30–14:45` persiapan, `15:00–16:00` temu Pak Hafiz)*
   - Paparkan kondisi bebas MK lain/asdos, progres riil (DEAM + Baseline 540 run + PoC + draf Bab I–III), target daftar Sempro `<= 25 Jan` (sidang `Feb 2027`), dan ajukan jadwal bimbingan **Desember–Januari** (4+ pertemuan TASYS). Lihat panduan lengkap di [[06-Agenda-Pertemuan-Pak-Hafiz-2026-12-12]].
 - [ ] **S1-01** Audit menyeluruh `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex` *(Min, 13 Des — `08:30–11:00` reschedule dari Sab 12 Des)*
   - Verifikasi kesesuaian angka statistik DEAM, 3 Rumusan Masalah, 3 Tujuan, dan 7 Batasan dengan standar UNESCO IF ITERA (tanpa em-dash, bebas typo, cek konsistensi sitasi `\cite{...}`).

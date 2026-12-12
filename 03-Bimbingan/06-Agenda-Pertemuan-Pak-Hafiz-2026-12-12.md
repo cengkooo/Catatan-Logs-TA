@@ -7,7 +7,7 @@ tags:
   - semester-8
 created: 2026-12-12
 ---
-# 🗣️ Agenda Pertemuan Pak Hafiz — Sabtu, 12 Desember 2026 (15.00 WIB)
+# 🗣️ Agenda Pertemuan Pak Hafiz (Sabtu, 12 Desember 2026, 15.00 WIB)
 
 Pertemuan tatap muka/langsung untuk menyampaikan kondisi akademik saat ini, menyelaraskan target **Sempro Februari 2027**, dan menegosiasikan **slot bimbingan bulan Desember 2026 dan Januari 2027**.
 
@@ -43,7 +43,7 @@ Sampaikan ke Pak Hafiz: *"Pak, karena saya mengejar daftar Sempro paling lambat 
 
 Usulan 4–5 checkpoint (mengikuti jadwal standar **Rabu, 14.00–15.30 WIB** sesuai SOP, atau slot pengganti bila sedang libur):
 1. **Bimbingan #1 (Rab, 16 Des 2026):** Validasi Bab I + kesepakatan formulasi Tahap 2 Bab III. *(Draf H-1 dikirim Selasa, 15 Des)*
-2. **Bimbingan #2 (Rab, 23 Des 2026 — sebelum libur Natal):** Review revisi Bab I + draf garis besar Bab II & Bab III. *(Alternatif bila dosen libur: asistensi tertulis via email `hafiz.budi@if.itera.ac.id` / daring konfirmasi)*
+2. **Bimbingan #2 (Rab, 23 Des 2026, sebelum libur Natal):** Review revisi Bab I + draf garis besar Bab II & Bab III. *(Alternatif bila dosen libur: asistensi tertulis via email `hafiz.budi@if.itera.ac.id` / daring konfirmasi)*
 3. **Bimbingan #3 (Rab, 6 Jan 2027):** Review naskah utuh Bab I–III v1 + bukti jalannya PoC `smoke_test.py`.
 4. **Bimbingan #4 (Rab, 13 Jan 2027):** Verifikasi revisi final Bab I–III, skor Turnitin $\le 25\%$, review slide Sempro, & genap **TASYS 4/4**.
 5. **Bimbingan #5 / Buffer ACC (Rab, 20 Jan 2027):** TTD & ACC pendaftaran Sempro sebelum submit 22–25 Jan 2027.
