@@ -22,10 +22,10 @@ created: 2026-12-12
 ## Bagian I: Persiapan Sebelum Berangkat Hari Ini (12 Des 2026, < 15.00 WIB)
 
 ### 1. Verifikasi & Sinkronisasi Berkas Terbaru
-- [ ] Pastikan [thesis.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/proposal-penelitian-andryano-123140205/thesis.pdf) adalah hasil kompilasi terbaru dan identik dengan [Draf_Proposal_Terbaru.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Draf_Proposal_Terbaru.pdf).
-- [ ] Pastikan [kartu_kendali_bimbingan.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/administrasi-ta/out/kartu_kendali_bimbingan.pdf) (Semester Genap 2026/2027) identik dengan [Kartu_Kendali_Bimbingan.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Kartu_Kendali_Bimbingan.pdf).
-- [ ] Pastikan [Lembar_Ringkas_Bimbingan_2026-12-12.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar_Ringkas_Bimbingan_2026-12-12.pdf) sudah sinkron di folder portal GDrive.
-- [ ] Pastikan [Slide_Progres_Terbaru.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Slide_Progres_Terbaru.pdf) dan [Plot_Traversal_DEAM_Terbaru.png](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Plot_Traversal_DEAM_Terbaru.png) siap dibuka.
+- [x] Pastikan [thesis.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/proposal-penelitian-andryano-123140205/thesis.pdf) adalah hasil kompilasi terbaru dan identik dengan [Draf_Proposal_Terbaru.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Draf_Proposal_Terbaru.pdf). *(Terverifikasi SHA-256 `F616FCB4D6EA`)*
+- [x] Pastikan [kartu_kendali_bimbingan.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/administrasi-ta/out/kartu_kendali_bimbingan.pdf) (Semester Genap 2026/2027) identik dengan [Kartu_Kendali_Bimbingan.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Kartu_Kendali_Bimbingan.pdf). *(Terverifikasi SHA-256 `74A60B4ADF65`)*
+- [x] Pastikan [Lembar_Ringkas_Bimbingan_2026-12-12.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar_Ringkas_Bimbingan_2026-12-12.pdf) sudah sinkron di folder portal GDrive. *(Terverifikasi SHA-256 `D2286231E8B3`)*
+- [x] Pastikan [Slide_Progres_Terbaru.pdf](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Slide_Progres_Terbaru.pdf) dan [Plot_Traversal_DEAM_Terbaru.png](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/GDrive_Sprint_1_Deliverables/00_PORTAL_DOSEN_PEMBIMBING/Plot_Traversal_DEAM_Terbaru.png) siap dibuka. *(Terverifikasi SHA-256 `AC22CF132CF1` & `3BA6ACC40B87`)*
 
 ### 2. Berkas Fisik (Cetak Opsional / Disarankan untuk Tatap Muka)
 - [ ] Cetak **Kartu Kendali Bimbingan** (`kartu_kendali_bimbingan.pdf`) untuk pencatatan/paraf pertemuan.
@@ -37,7 +37,7 @@ created: 2026-12-12
 - [ ] Buka **Slide Progres M01** (`Slide_Progres_Terbaru.pdf`) & **Plot Traversal DEAM** (`Plot_Traversal_DEAM_Terbaru.png`).
 - [ ] Buka **Spreadsheet Command Center TA Sem 8** ([Google Sheets](https://docs.google.com/spreadsheets/d/1Iu5A5hGb0ZI4K9G48n8dv2W-SpkjMajS5go47I5D1cI)), khususnya tab `🗓️ Roadmap Sem8 (Des-Jun)` dan `🗓️ Jadwal Mingguan (Google Calendar)`.
 - [ ] Buka **Spreadsheet Telaah 47 Dataset MER** ([Penjelasan Dataset DEAM](https://docs.google.com/spreadsheets/d/1ydH6Cnd-DG08dG2ix7CgPogitx_rmPxgzt0NudJbRHk)).
-- [ ] Siapkan terminal di repo jika perlu demo cepat PoC: `python EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py`.
+- [x] Siapkan terminal di repo jika perlu demo cepat PoC: `python EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py`. *(Terverifikasi lulus 12 Des 2026: 1.802 trek DEAM termuat, Proposed Trajectory ON `CBJC=2.6740`, `Smoothness=0.9818`)*
 - [ ] Buka catatan poin komunikasi [[06-Agenda-Pertemuan-Pak-Hafiz-2026-12-12]] dan [[07-Lembar-Bawaan-Bimbingan-2026-12-12]].
 
 ---
