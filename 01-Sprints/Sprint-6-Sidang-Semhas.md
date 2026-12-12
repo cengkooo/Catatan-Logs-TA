@@ -75,6 +75,22 @@ updated: 2026-12-11
 
 ---
 
+## 🗓️ Blok Kalender Spesifik Sprint 6 (Sinkron Google Calendar)
+
+| Tanggal / Rentang | Jam (WIB) | Agenda Spesifik |
+| :--- | :---: | :--- |
+| **26–31 Mei** *(Sen–Jum)* | `08:30–11:00` | `[TA S6] S6-01:` Susun dek slide Sidang Akhir (18 slide) |
+| **2–4 Jun** *(kec. 1 Jun libur)* | `08:30–11:00` | `[TA S6] S6-02:` Siapkan paket demo live & klip audio 30 detik |
+| **7–11 Jun** *(Sen–Jum)* | `08:30–11:00`, `13:30–15:30` | `[TA S6] S6-03..04:` Dry-run 15 menit & latihan Code Walkthrough (10%) |
+| **Rab, 9 Jun** | `14:00–15:30` | **`[BIMBINGAN TA 2 #8]` Dry-run slide + demo 15m & Code Walkthrough** |
+| **14–15 Jun** *(Sen–Sel)* | `08:30–11:00` | `[TA S6] S6-05:` Simulasi Q&A 50 menit & pengingat penguji H-3/H-1 |
+| **Rab, 16 Jun** | `09:00–12:00` | 🎓 **`[TARGET SIDANG SEMHAS]` Sidang Akhir Tertutup (85 Menit)** |
+| **17–30 Jun** *(Sen–Jum)* | `08:30–11:00`, `13:30–15:30` | `[TA S6] S6-07..08:` Revisi pasca-sidang, cetak bolak-balik UNESCO & yudisium |
+| **Rab, 30 Jun** | `14:00–15:30` | **`[BIMBINGAN ACC REVISI SEMHAS]` Pengesahan `daftar_perbaikan.pdf` & yudisium** |
+| **1–15 Jul** *(Sen–Jum)* | `08:30–10:30` | `[TA S6] S6-09:` Publikasi Open Data GitHub/Zenodo ($\le 30$ hari pasca-sidang) |
+
+---
+
 ## 🏁 Definition of Done (DoD) Sprint 6
 1. Lulus Sidang Akhir (Semhas) di **Juni 2027**.
 2. Seluruh revisi di `daftar_perbaikan.pdf` tuntas dan disahkan sebelum batas waktu klasifikasi revisi (14 hari kerja / 30 hari kalender / 60 hari kalender).

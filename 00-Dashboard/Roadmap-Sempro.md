@@ -54,10 +54,12 @@ flowchart TD
 | 12 | **28 Mar 2027** | Eksperimen 540 run, Uji Ablasi, Wilcoxon, & Unit Test selesai | CSV hasil, plot 300 dpi, `pytest` lulus |
 | 13 | **25 Apr 2027** | **Blind A/B Listening Test ($N \ge 30$)** & analisis statistik selesai | Data anonim, Cronbach's Alpha, Spearman |
 | 14 | **18 Mei 2027** | Naskah utuh Bab I–V + Lampiran selesai direview Pembimbing | Draf lengkap siap cek Turnitin final |
-| 15 | **Rab 19 Mei 2027** | **Bimbingan ACC Semhas** + Turnitin Final ($\le 25\%$) | ACC Pembimbing + surat cek Turnitin |
-| 16 | **Sel 25 Mei 2027** | **SUBMIT Pendaftaran Semhas** | Status terdaftar Sidang Akhir |
-| 17 | **Juni 2027** | **Sidang Akhir (Semhas)** + Code Walkthrough (10%) | Lulus sidang |
-| 18 | **≤ 30 Hari Pasca-Sidang** | Revisi Final (14 hari kerja minor / 30 hari sedang) + **Open Data** | Cetak bolak-balik UNESCO + rilis GitHub/Zenodo |
+| 15 | **Rab 12 Mei 2027** | **Bimbingan ACC Semhas** + review Bab IV–V *(sebelum libur Idul Adha/Waisak 17–20 Mei)* | ACC Pembimbing + kesiapan daftar |
+| 16 | **13–18 Mei 2027** | Uji Turnitin Final ($\le 25\%$) & `ai-statement.tex` | Surat cek Turnitin |
+| 17 | **Jum 21 – Sen 24 Mei** | Kelengkapan form `02-sidang-akhir/` & transkrip $\ge 140$ SKS | Bundel berkas siap upload |
+| 18 | **Sel 25 Mei 2027** | **SUBMIT Pendaftaran Semhas** | Status terdaftar Sidang Akhir |
+| 19 | **Juni 2027** | **Sidang Akhir (Semhas)** + Code Walkthrough (10%) | Lulus sidang |
+| 20 | **≤ 30 Hari Pasca-Sidang** | Revisi Final (14 hari kerja minor / 30 hari sedang) + **Open Data** | Cetak bolak-balik UNESCO + rilis GitHub/Zenodo |
 
 ---
 
@@ -74,7 +76,7 @@ flowchart TD
 | **#3** | **Rabu, 6 Jan 2027** | Jadwal aktif Januari | Review naskah utuh Bab I–III v1 + bukti PoC `smoke_test.py` |
 | **#4** | **Rabu, 13 Jan 2027** | Jadwal aktif Januari | Verifikasi revisi Bab I–III + cek Turnitin + draf Slide Sempro |
 | **#5** | **Rabu, 20 Jan 2027** | Jadwal aktif Januari (Buffer ACC) | **Final ACC & tanda tangan berkas pendaftaran Sempro** |
-| **TA 2** | **Rab 28 Apr, 5 Mei, 12 Mei, 19 Mei 2027** | Jadwal rutin TA 2 | Asistensi Bab IV–V, analisis *Blind A/B*, hingga **ACC Semhas (19 Mei)** |
+| **TA 2** | **Rab 3 Mar, 24 Mar, 31 Mar, 14 Apr, 28 Apr, 5 Mei, 12 Mei, 9 Jun, 30 Jun 2027** | Jadwal aktif (hindari libur Lebaran 8–15 Mar & Waisak 17–20 Mei) | Asistensi 540 run, Blind A/B, Bab IV–V, **ACC Semhas (12 Mei)**, & Pasca-Sidang |
 
 ---
 
@@ -82,4 +84,4 @@ flowchart TD
 
 - **Fase A (Sempro):** [[Sprint-1-Bab1-EDA]] · [[Sprint-2-Bab2-Baseline]] · [[Sprint-3-Bab3-Metodologi]] · [[Sprint-4-Final-Sidang]]
 - **Fase B (Riset & Semhas):** [[Sprint-5-Riset-Semhas]] · [[Sprint-6-Sidang-Semhas]]
-- **Prasyarat & Log:** [[03-Tracker-Prasyarat-Sempro]] · [[01-Notulensi-Bimbingan]] · [[Master-Dashboard]]
+- **Prasyarat & Log:** [[Kalender-Blok-Semester-8]] · [[03-Tracker-Prasyarat-Sempro]] · [[01-Notulensi-Bimbingan]] · [[Master-Dashboard]]

@@ -43,7 +43,7 @@ updated: 2026-12-11
 - [ ] **T1-04** Penguatan Unit Test & Dokumentasi *Code Walkthrough* *(Minggu 4: 22–28 Mar)*
   - Buat direktori `tests/` berisi unit test (`pytest`) untuk ekstraksi trajektori, $\mathcal{BJC}$, $\mathcal{S}$, $\mathcal{E}$, dan generator playlist.
   - Lengkapi docstring dan perbarui [[09-Peta-Kode-Code-Walkthrough]] agar fondasi *Code Walkthrough* (10% bobot sidang) siap sebelum masuk Sprint 6.
-  - Bimbingan progres komputasional kepada Pak Hafiz (Rabu, 24 Mar atau 31 Mar).
+  - Bimbingan progres komputasional kepada Pak Hafiz (**Rabu, 3 Mar** & **Rabu, 24 Mar**, menghindari libur Nyepi/Idul Fitri 8–15 Mar).
 
 ---
 
@@ -62,7 +62,7 @@ updated: 2026-12-11
 - [ ] **T2-04** Analisis Statistik Persepsi Manusia *(Minggu 4: 19–25 Apr)*
   - Hitung reliabilitas instrumen **Cronbach's Alpha** (target $\ge 0{,}70$).
   - Jalankan uji **Wilcoxon Signed-Rank** pada skor MOS (Usulan vs Gaur) dan **korelasi Spearman** antara metrik objektif ($\mathcal{S}$, $\mathcal{BJC}$) dan MOS manusia.
-  - Bimbingan hasil uji dengar ke Pak Hafiz.
+  - Bimbingan hasil uji dengar ke Pak Hafiz (**Rabu, 31 Mar**, **Rabu, 14 Apr**, & **Rabu, 28 Apr**).
 
 ---
 
@@ -73,23 +73,29 @@ updated: 2026-12-11
 - [ ] **T3-02** Penulisan Bab V (`chapters/chapter-5.tex`), Abstrak, & Lampiran *(6–12 Mei)*
   - Tulis kesimpulan tegas (menjawab 3 RM berbasis angka hasil uji) dan saran penelitian lanjutan.
   - Lengkapi `abstract-id.tex`, `abstract-en.tex`, `forewords.tex`, serta `appendix.tex` (peta kode, rincian kuesioner, dan ringkasan data).
-- [ ] **T3-03** Bimbingan Intensif Mingguan TA 2 *(Rab 28 Apr, Rab 5 Mei, Rab 12 Mei)*
+- [ ] **T3-03** Bimbingan Intensif Mingguan TA 2 *(Rab 28 Apr, Rab 5 Mei, & Rab 12 Mei)*
   - Pastikan revisi dari Pak Hafiz diterapkan bertahap di Git (hindari commit massal menjelang tenggat sesuai aturan Pedoman TA) dan simpan log sesi AI yang relevan untuk arsip bukti integritas.
 
 ---
 
-## 📋 Sub-Sprint T4 (19–25 Mei 2027): Turnitin Final, ACC Pembimbing, & Daftar Semhas
+## 📋 Sub-Sprint T4 (12–25 Mei 2027): ACC Sebelum Waisak, Turnitin Final, & Daftar Semhas
 
-- [ ] **T4-01** Uji Turnitin / iThenticate Final & Parafrase Akhir *(Kam–Sen, 13–17 Mei)*
-  - Pastikan **Similarity Index $\le 25\%$** (eksklusi daftar pustaka) dan **kutipan langsung $\le 10\%$**.
-- [ ] **T4-02** Pembaruan Akhir `chapters/ai-statement.tex` & Kompilasi `thesis.pdf` Lengkap *(Sel, 18 Mei)*
-  - Pastikan format UNESCO (`twoside`), nomor tabel/gambar/persamaan, daftar isi, dan seluruh lampiran rapi 0 error.
-- [ ] **T4-03** **Bimbingan Final & ACC Semhas** bersama Pak Hafiz *(Rab, 19 Mei, 14.00–15.30 WIB)*
+- [ ] **T4-03** **Bimbingan Final & TARGET ACC Semhas** bersama Pak Hafiz *(Rab, 12 Mei, 14.00–15.30 WIB — sebelum libur Idul Adha & Waisak 17–20 Mei)*
   - Dapatkan ACC Sidang Akhir, tanda tangan persetujuan sidang, dan verifikasi Kartu Kendali bimbingan TA 2.
-- [ ] **T4-04** Kelengkapan Berkas Pendaftaran Semhas & Transkrip $\ge 140$ SKS *(Kam–Sen, 20–24 Mei)*
+- [ ] **T4-01** Uji Turnitin / iThenticate Final & Parafrase Akhir *(Kam–Sen, 13–17 Mei, jam blok `08:30–11:00` & `13:30–15:30`)*
+  - Pastikan **Similarity Index $\le 25\%$** (eksklusi daftar pustaka) dan **kutipan langsung $\le 10\%$**.
+- [ ] **T4-02** Pembaruan Akhir `chapters/ai-statement.tex` & Kompilasi `thesis.pdf` Lengkap *(Sel, 18 Mei, `08:30–11:00` & `13:30–15:30`)*
+  - Pastikan format UNESCO (`twoside`), nomor tabel/gambar/persamaan, daftar isi, dan seluruh lampiran rapi 0 error.
+- [ ] **T4-04** Kelengkapan Berkas Pendaftaran Semhas & Transkrip $\ge 140$ SKS *(Jum–Sen, 21–24 Mei, `08:30–11:00` — hari kerja pertama pasca-Waisak)*
   - Lengkapi `surat_cek_turnitin.tex` dan `pernyataan_sidang_yudisium.tex` di `administrasi-ta/forms/02-sidang-akhir/`, serta pastikan transkrip memenuhi $\ge 140$ SKS di luar TA 2 dan nilai TA 1 sudah lulus.
-- [ ] **T4-05** **SUBMIT Pendaftaran Semhas** *(Sel, 25 Mei 2027 — HARD DEADLINE)*
+- [ ] **T4-05** **SUBMIT Pendaftaran Semhas** *(Sel, 25 Mei 2027, `09:00–11:00` — HARD DEADLINE)*
   - Unggah seluruh berkas ke TASYS / Prodi IF, simpan bukti terdaftar Sidang Akhir, lalu lanjutkan ke [[Sprint-6-Sidang-Semhas]].
+
+---
+
+## 🗓️ Ringkasan Blok Kalender Harian Sprint 5 (Sinkron Google Calendar)
+
+> Pola kerja harian Sprint 5: **Senin–Jumat Pagi `08:30–11:00 WIB` & Siang `13:30–15:30 WIB`** (khusus Rabu bimbingan `14:00–15:30 WIB` + tindak lanjut `16:00–18:00 WIB`), menghindari libur Nyepi/Idul Fitri (`8–15 Mar`), Paskah (`25–26 Mar`), Kenaikan (`6 Mei`), dan Idul Adha/Waisak (`17–20 Mei`). Rincian per tanggal tersinkronisasi di [[Kalender-Blok-Semester-8]].
 
 ---
 

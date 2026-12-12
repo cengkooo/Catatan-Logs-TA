@@ -64,15 +64,18 @@ updated: 2026-12-11
 
 ## 🗓️ Alokasi Harian Ringkas
 
-| Tanggal | Fokus Utama (4–5 Jam/Hari) | Deliverable Harian |
-| :--- | :--- | :--- |
-| **Sab 12 Des** | Audit `chapter-1.tex` + perbaiki `chapter-3.tex` | `chapter-1.tex` & `chapter-3.tex` bersih |
-| **Min 13 Des** | Verifikasi `chapter-3.tex` + cek sitasi & compile PDF | `thesis.pdf` kompilasi 0 error |
-| **Sen 14 Des** | Update `trajectory_extractor.py` + uji `smoke_test.py` | Log output smoke test terverifikasi |
-| **Sel 15 Des** | Upload GDrive + kirim email asistensi H-1 ke Pak Hafiz | Email terkirim + link Drive aktif |
-| **Rab 16 Des** | **Bimbingan #1** + catat notulensi + input TASYS | Notulensi Bimbingan #1 tersimpan |
-| **Kam–Jum 17–18 Des** | Terapkan revisi Bimbingan #1 di Bab I & Bab III | Perubahan ter-commit di Git |
-| **Sen 21 Des** | Audit prasyarat Bab II & pemetaan 21+ paper di `references.bib` | Daftar gap & sintesis Bab II siap ditulis |
+| Tanggal | Blok Jam (WIB) | Agenda Spesifik (Sinkron Google Calendar) | Deliverable Harian |
+| :--- | :---: | :--- | :--- |
+| **Sab 12 Des** | `08:30–11:00` | `[TA S1] S1-01:` Audit final draf Bab I (`chapter-1.tex`) | `chapter-1.tex` tervalidasi |
+| **Sab 12 Des** | `13:30–15:30` | `[TA S1] S1-02:` Review konsistensi Bab III, rumus, & tata tulis UNESCO | `chapter-3.tex` bersih |
+| **Min 13 Des** | `09:00–11:00` | `[TA S1] S1-02b:` Verifikasi sitasi & kompilasi `thesis.pdf` | `thesis.pdf` 0 error |
+| **Sen 14 Des** | `08:30–11:00` | `[TA S1] S1-03:` Verifikasi pipeline PoC (`smoke_test.py`) & log | Log output smoke test |
+| **Sen 14 Des** | `13:30–15:30` | `[TA S1] S1-03b:` Kemas bahan konsultasi (Drive + Kartu Kendali) | Link Drive & PDF siap |
+| **Sel 15 Des** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim email & draf Bab I+III ke Pak Hafiz | Email asistensi terkirim |
+| **Rab 16 Des** | `14:00–15:30` | **`[BIMBINGAN #1]` Validasi Bab I & Kesepakatan Formulasi Bab III** | Notulensi + input TASYS |
+| **Kam 17 Des** | `08:30–11:00` | `[TA S1] S1-06a:` Eksekusi revisi Bimbingan #1 pada Bab I | `chapter-1.tex` direvisi |
+| **Jum 18 Des** | `08:30–11:00` | `[TA S1] S1-06b:` Eksekusi revisi Bimbingan #1 pada Bab III | `chapter-3.tex` direvisi |
+| **Sen 21 Des** | `08:30–11:00` | `[TA S1] S1-07:` Commit Git berkala & pemetaan kerangka Bab II | Daftar gap & kerangka Bab II |
 
 ---
 

@@ -55,6 +55,22 @@ updated: 2026-12-11
 
 ---
 
+## 🗓️ Blok Kalender Spesifik Sprint 2 (Sinkron Google Calendar)
+
+| Tanggal | Jam (WIB) | Tugas Spesifik |
+| :--- | :---: | :--- |
+| **Sel 22 Des** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim revisi Bab I & kerangka Bab II ke Pak Hafiz |
+| **Rab 23 Des** | `14:00–15:30` | **`[BIMBINGAN #2]` Review revisi Bab I & garis besar Bab II** |
+| **Sen 28 Des** | `08:30–11:00` | `[TA S2] S2-03:` Audit kebaruan pustaka ($\ge 15$ primer, $\ge 70\%$ 2024–2027) |
+| **Sen 28 Des** | `13:30–15:30` | `[TA S2] S2-04:` Pendalaman Bab 2.1 (Russell, Inersia, REMAST, Psikoakustik) |
+| **Sel 29 Des** | `08:30–11:00` | `[TA S2] S2-05:` Sintesis kritis Tabel 2.1 & 3 Lapis Gap Riset |
+| **Rab 30 Des** | `08:30–11:00` | `[TA S2] S2-06:` Pemolesan Bab III & penomoran gambar/tabel |
+| **Rab 30 Des** | `13:30–15:30` | `[TA S2] S2-07:` Lengkapi `metadata.tex` & build 10 form administrasi |
+| **Sen 4 Jan** | `08:30–11:00` | `[TA S2] S2-08a:` Rakit Slide Sempro v1 (Slide 1–8) |
+| **Sen 4 Jan** | `13:30–15:30` | `[TA S2] S2-08b:` Rakit Slide Sempro v1 (Slide 9–15) & compile PDF |
+
+---
+
 ## 🏁 Definition of Done (DoD) Sprint S2
 1. `proposal-penelitian-andryano-123140205/thesis.pdf` v1 (Bab I–III utuh) terkompilasi bersih dengan 0 error, 0 sitasi `[?]`, dan proporsi referensi 3 tahun terakhir $\ge 70\%$.
 2. Seluruh PDF administrasi di `administrasi-ta/out/` terisi identitas asli dan siap cetak.

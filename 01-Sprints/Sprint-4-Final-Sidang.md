@@ -57,6 +57,24 @@ updated: 2026-12-11
 
 ---
 
+## 🗓️ Blok Kalender Spesifik Sprint 4 (Sinkron Google Calendar)
+
+| Tanggal | Jam (WIB) | Tugas Spesifik |
+| :--- | :---: | :--- |
+| **Sel 19 Jan** | `08:30–11:00` | `[TA S4] S4-01:` Verifikasi judul identik semua form & cetak persetujuan |
+| **Rab 20 Jan** | `14:00–15:30` | **`[BIMBINGAN #5 / ACC]` Pengesahan & TTD Pendaftaran Sempro** |
+| **Kam 21 Jan** | `08:30–11:00` | `[TA S4] S4-03a:` Finalisasi scan & unggah berkas daftar Sempro |
+| **Jum 22 Jan** | `09:00–11:00` | 🚨 **`[SUBMIT AMAN]` Pendaftaran Sempro ke TASYS / Prodi IF** |
+| **Sen 25 Jan** | `09:00–10:00` | 🚨 **`[HARD DEADLINE]` Batas Akhir Pendaftaran Sempro Semester 8** |
+| **26–29 Jan** | `08:30–11:00` | `[TA S4] S5-01..03:` Finalisasi visual slide, dry-run 10 menit, & Bank Q&A |
+| **2–4 Feb** | `08:30–10:30` | `[TA S4] S5-03b:` Simulasi tanya jawab 30 menit & pengingat penguji H-3/H-1 |
+| **Rab 10 Feb** | `09:00–12:00` | 🎓 **`[TARGET SIDANG SEMPRO]` Pelaksanaan Seminar Proposal (Tentatif Feb)** |
+| **11–19 Feb** | `08:30–11:00` | `[TA S4] S5-06:` Eksekusi revisi pasca-Sempro pada Bab I–III & kode |
+| **Sel 23 Feb** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim proposal revisi pasca-Sempro ke Pak Hafiz |
+| **Rab 24 Feb** | `14:00–15:30` | **`[BIMBINGAN PASCA-SEMPRO]` ACC revisi proposal & pembukaan TA 2** |
+
+---
+
 ## 🏁 Definition of Done (DoD) Sprint S4 & S5
 1. Bukti pendaftaran Sempro tersimpan paling lambat **25 Januari 2027**.
 2. Lulus Sempro di **Februari 2027** dengan nilai minimal Grade **B** ($\ge 65$).

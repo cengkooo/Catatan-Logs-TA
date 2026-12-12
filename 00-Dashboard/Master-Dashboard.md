@@ -58,7 +58,7 @@ LIMIT 5
 ---
 
 ## 🔗 Pusat Kendali & Folder Penting
-- 📊 **Roadmap Master Semester 8:** [[Roadmap-Sempro]]
+- 📊 **Roadmap Master Semester 8:** [[Roadmap-Sempro]] | 🗓️ **Kalender Blok Tugas & Bimbingan:** [[Kalender-Blok-Semester-8]]
 - 📦 **Arsip Jadwal Lama:** [[EMERGENCY-SEMPRO]] *(arsip November 2026, tidak berlaku)*
 - 📋 **Sistem Eksekusi Modular:** [[00-Index-Todolist|09-Todolist (Panduan 5 Fase)]]
 - 🌐 **Arsitektur Cloud Drive:** [[08-Task-Setup-GDrive-dan-Backup|SOP & Struktur Google Drive]]

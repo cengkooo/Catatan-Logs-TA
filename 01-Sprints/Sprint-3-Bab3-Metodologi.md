@@ -54,6 +54,24 @@ updated: 2026-12-11
 
 ---
 
+## 🗓️ Blok Kalender Spesifik Sprint 3 (Sinkron Google Calendar)
+
+| Tanggal | Jam (WIB) | Tugas Spesifik |
+| :--- | :---: | :--- |
+| **Sel 5 Jan** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim naskah utuh Bab I–III v1 & bukti PoC |
+| **Rab 6 Jan** | `14:00–15:30` | **`[BIMBINGAN #3]` Review menyeluruh Bab II, Bab III, & PoC** |
+| **Kam 7 Jan** | `08:30–11:00` | `[TA S3] S3-03a:` Terapkan revisi Bimbingan #3 pada Bab I–II |
+| **Jum 8 Jan** | `08:30–11:00` | `[TA S3] S3-03b:` Terapkan revisi Bimbingan #3 pada Bab III & compile v2 |
+| **Sen 11 Jan** | `08:30–11:00` | `[TA S3] S3-04:` Uji Turnitin awal & parafrase mandiri (target $\le 18\%$) |
+| **Sen 11 Jan** | `13:30–15:30` | `[TA S3] S3-05:` Isi Halaman Pernyataan Penggunaan AI (`ai-statement.tex`) |
+| **Sel 12 Jan** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim naskah v2 pasca-Turnitin & Slide Sempro |
+| **Rab 13 Jan** | `14:00–15:30` | **`[BIMBINGAN #4]` Verifikasi final naskah, slide, & TASYS 4/4** |
+| **Kam 14 Jan** | `08:30–11:00` | `[TA S3] S3-08:` Hadir Sempro mahasiswa lain ke-2 (penuhi 2/2) |
+| **Jum 15 Jan** | `08:30–11:00` | `[TA S3] S3-09a:` Audit tata letak UNESCO, tabel, gambar, & halaman |
+| **Sen 18 Jan** | `08:30–11:00` | `[TA S3] S3-09b:` Siapkan transkrip ($\ge 100$ SKS) & bundel berkas Sempro |
+
+---
+
 ## 🏁 Definition of Done (DoD) Sprint S3
 1. Minimal **4 kali bimbingan** tercatat di TASYS / Kartu Kendali (`03-Tracker-Prasyarat-Sempro.md`).
 2. Syarat hadir Sempro mahasiswa lain tercapai **2/2**.
