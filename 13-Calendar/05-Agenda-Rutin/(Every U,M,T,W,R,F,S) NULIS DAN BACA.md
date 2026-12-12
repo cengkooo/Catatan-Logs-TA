@@ -13,5 +13,5 @@ gcal_summary: "NULIS DAN BACA"
 # NULIS DAN BACA
 
 - **Tanggal:** `2026-09-14` | **Jam:** `06:00 – 07:00 WIB`
-- **Tautan Sprint:** [[Kalender-Blok-Semester-8]] | [[Kalender-Blok-Semester-8]] | [[Roadmap-Sempro]]
+- **Tautan Sprint:** [[Kalender-Blok-Semester-8]] | [[Roadmap-Sempro]]
 - **Google Event ID:** `3o2jmvfjs753jovlsfpi2qqbds`

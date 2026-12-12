@@ -1,16 +1,41 @@
 {
   "calendarSources": [
     {
+      "type": "local",
+      "color": "#16a34a",
+      "directory": "13-Calendar/01-Bimbingan-dan-Sidang"
+    },
+    {
+      "type": "local",
+      "color": "#dc2626",
+      "directory": "13-Calendar/02-Deadline-Keras"
+    },
+    {
+      "type": "local",
+      "color": "#0284c7",
+      "directory": "13-Calendar/03-Sprint-Fase-A-Sempro"
+    },
+    {
+      "type": "local",
+      "color": "#4f46e5",
+      "directory": "13-Calendar/04-Sprint-Fase-B-Semhas"
+    },
+    {
+      "type": "local",
+      "color": "#64748b",
+      "directory": "13-Calendar/05-Agenda-Rutin"
+    },
+    {
       "type": "ical",
-      "color": "hsl(258, 88%, 66%)",
-      "url": "https://calendar.google.com/calendar/ical/andryano.produktivitas%40gmail.com/private-0b14f63fdbe5a7a5bf3fc1d6a7d10bda/basic.ics"
+      "color": "#059669",
+      "url": "https://calendar.google.com/calendar/ical/id.indonesian%23holiday%40group.v.calendar.google.com/public/basic.ics"
     }
   ],
-  "defaultCalendar": 0,
-  "firstDay": 0,
+  "defaultCalendar": 2,
+  "firstDay": 1,
   "initialView": {
     "desktop": "timeGridWeek",
     "mobile": "timeGrid3Days"
   },
-  "timeFormat24h": false
+  "timeFormat24h": true
 }

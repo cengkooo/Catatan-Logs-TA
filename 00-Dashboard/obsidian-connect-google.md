@@ -186,14 +186,26 @@ Berikut adalah rincian 4 perintah yang telah otomatis disetel untuk Anda:
 
 ---
 
-## 📅 Fase 4: Integrasi Kalender Visual (Full Calendar)
+## 📅 Fase 4: Integrasi Kalender Visual Real-Time (Full Calendar + Google Calendar + GDrive)
 
-Agar jadwal bimbingan dan sidang terjadwal rapi secara visual:
+Plugin **Full Calendar** (`Alt + K`) telah dikonfigurasi memakai sumber lokal terkelompok di folder `13-Calendar/` (format 24 jam, awal minggu Senin, dan mendukung *drag-and-drop*, edit jam, serta centang tugas `completed` secara langsung di Obsidian):
+1. `13-Calendar/01-Bimbingan-dan-Sidang` (`#16a34a` Hijau)
+2. `13-Calendar/02-Deadline-Keras` (`#dc2626` Merah)
+3. `13-Calendar/03-Sprint-Fase-A-Sempro` (`#0284c7` Biru Muda — *default calendar*)
+4. `13-Calendar/04-Sprint-Fase-B-Semhas` (`#4f46e5` Indigo)
+5. `13-Calendar/05-Agenda-Rutin` (`#64748b` Abu-abu — agenda berulang non-kuliah)
+6. Kalender Hari Libur Nasional Indonesia (`id.indonesian#holiday`, `#059669`, *read-only* iCal)
 
-1. Buka **Settings** $\rightarrow$ **Full Calendar**.
-2. Klik **Add Calendar** $\rightarrow$ pilih jenis **Google Calendar** atau **Remote (ICS)**.
-3. Masukkan nama kalender (misal: `Jadwal TA & Dosen`).
-4. Buka tab kalender di panel kanan Obsidian untuk melihat tampilan grid bulanan/mingguan yang sinkron dengan Google Calendar Anda.
+### Sinkronisasi Real-Time Dua Arah (`Google Calendar <-> Obsidian <-> Google Drive`)
+- **Satu kali sinkronisasi instan (tersedia juga di Command Palette `Ctrl + P` $\rightarrow$ `Calendar: Sync Real-Time`):**
+  ```powershell
+  python scripts\sync_obsidian_calendar.py --sync-once
+  ```
+- **Mode Watcher Real-Time Berjalan Terus (poll Google tiap 15 detik, deteksi perubahan lokal Obsidian tiap 2 detik, mirror otomatis ke `G:\My Drive\Tugas Akhir\08_CALENDAR_SYNC\`):**
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File scripts\watch_calendar_realtime.ps1
+  ```
+- Setiap file `.ics` (`semester8_calendar.ics`) dan salinan folder `Calendar-Events-Mirror/` ikut disinkronkan ke `G:\My Drive\Tugas Akhir\08_CALENDAR_SYNC\` agar Google Drive Desktop memperbaruinya ke awan secara otomatis.
 
 ---
 
