@@ -22,6 +22,7 @@ updated: 2026-12-11
 
 | Tanggal | Jam (WIB) | Agenda Bimbingan / Milestone | Sprint |
 | :--- | :---: | :--- | :---: |
+| `Sab, 12 Des 2026` | `15:00–16:00` | **`[BIMBINGAN #0]` Pertemuan Pak Hafiz (Kondisi TA, Sempro Feb & Jadwal Des–Jan)** | [[Sprint-1-Bab1-EDA]] |
 | `Sel, 15 Des 2026` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Email & Draf Bab I+III ke Pak Hafiz | [[Sprint-1-Bab1-EDA]] |
 | `Rab, 16 Des 2026` | `14:00–15:30` | **`[BIMBINGAN #1]` Validasi Bab I & Kesepakatan Formulasi Bab III** | [[Sprint-1-Bab1-EDA]] |
 | `Sel, 22 Des 2026` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Revisi Bab I & Kerangka Bab II ke Pak Hafiz | [[Sprint-2-Bab2-Baseline]] |

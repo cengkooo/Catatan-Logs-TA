@@ -36,10 +36,12 @@ updated: 2026-12-11
 
 ## 🎯 Checklist Eksekusi Detail Sprint S1
 
-### Blok 1: Audit Bab I & Sinkronisasi Bab III terhadap Kode (12–14 Des 2026)
-- [ ] **S1-01** Audit menyeluruh `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex` *(Sab, 12 Des)*
+### Blok 1: Persiapan Pertemuan, Audit Bab I & Sinkronisasi Bab III terhadap Kode (12–15 Des 2026)
+- [ ] **S1-00** Persiapan & Pertemuan Negosiasi bersama Pak Hafiz *(Sab, 12 Des — `13:30–14:45` persiapan, `15:00–16:00` temu Pak Hafiz)*
+  - Paparkan kondisi bebas MK lain/asdos, progres riil (DEAM + Baseline 540 run + PoC + draf Bab I–III), target daftar Sempro `<= 25 Jan` (sidang `Feb 2027`), dan ajukan jadwal bimbingan **Desember–Januari** (4+ pertemuan TASYS). Lihat panduan lengkap di [[06-Agenda-Pertemuan-Pak-Hafiz-2026-12-12]].
+- [ ] **S1-01** Audit menyeluruh `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex` *(Min, 13 Des — `08:30–11:00` reschedule dari Sab 12 Des)*
   - Verifikasi kesesuaian angka statistik DEAM, 3 Rumusan Masalah, 3 Tujuan, dan 7 Batasan dengan standar UNESCO IF ITERA (tanpa em-dash, bebas typo, cek konsistensi sitasi `\cite{...}`).
-- [ ] **S1-02** Sinkronisasi `chapters/chapter-3.tex` ke arsitektur kode aktual *(Sab–Min, 12–13 Des)*
+- [ ] **S1-02** Sinkronisasi `chapters/chapter-3.tex` ke arsitektur kode aktual *(Min, 13 Des `13:30–15:30` reschedule dari Sab 12 Des; kompilasi & sitasi Sel, 15 Des `08:30–10:30`)*
   - Koreksi salah tulis `90 timestamp` menjadi `60 timestamp` untuk segmen 30 detik pada laju 2 Hz (baris 56).
   - Perbarui Persamaan `(3.3)` mengikuti waypoint adaptif Gaur (`calculate_target_waypoint`) dan Persamaan `(3.7)` mengikuti fungsi maksimasi `composite_rerank_score` ($w_{\mathrm{audio}} \mathrm{Sim}_{\mathrm{audio}} + w_{\mathrm{traj}} \mathrm{Sim}_{\mathrm{traj}} - w_{\mathrm{bjc}} \mathcal{BJC}$).
   - Perbarui deskripsi rentang segmen intro/outro (6 timestamp: 15,0–17,5 s dan 42,0–44,5 s) serta nama direktori kode aktual (`baseline_gaur/src/` dan `proposed_trajectory/src/`).
@@ -66,11 +68,13 @@ updated: 2026-12-11
 
 | Tanggal | Blok Jam (WIB) | Agenda Spesifik (Sinkron Google Calendar) | Deliverable Harian |
 | :--- | :---: | :--- | :--- |
-| **Sab 12 Des** | `08:30–11:00` | `[TA S1] S1-01:` Audit final draf Bab I (`chapter-1.tex`) | `chapter-1.tex` tervalidasi |
-| **Sab 12 Des** | `13:30–15:30` | `[TA S1] S1-02:` Review konsistensi Bab III, rumus, & tata tulis UNESCO | `chapter-3.tex` bersih |
-| **Min 13 Des** | `09:00–11:00` | `[TA S1] S1-02b:` Verifikasi sitasi & kompilasi `thesis.pdf` | `thesis.pdf` 0 error |
+| **Sab 12 Des** | `13:30–14:45` | `[TA S1] S1-00:` Persiapan poin komunikasi pertemuan Pak Hafiz | Lembar poin komunikasi siap |
+| **Sab 12 Des** | `15:00–16:00` | **`[BIMBINGAN #0]` Pertemuan Pak Hafiz (Kondisi TA, Sempro Feb, Jadwal Des–Jan)** | Slot bimbingan Des–Jan disepakati |
+| **Min 13 Des** | `08:30–11:00` | `[TA S1] S1-01:` Audit final draf Bab I (`chapter-1.tex`) *(reschedule Sab)* | `chapter-1.tex` tervalidasi |
+| **Min 13 Des** | `13:30–15:30` | `[TA S1] S1-02:` Review konsistensi Bab III, rumus, & tata tulis UNESCO *(reschedule Sab)* | `chapter-3.tex` bersih |
 | **Sen 14 Des** | `08:30–11:00` | `[TA S1] S1-03:` Verifikasi pipeline PoC (`smoke_test.py`) & log | Log output smoke test |
 | **Sen 14 Des** | `13:30–15:30` | `[TA S1] S1-03b:` Kemas bahan konsultasi (Drive + Kartu Kendali) | Link Drive & PDF siap |
+| **Sel 15 Des** | `08:30–10:30` | `[TA S1] S1-02b:` Verifikasi sitasi & kompilasi `thesis.pdf` *(reschedule Min)* | `thesis.pdf` 0 error |
 | **Sel 15 Des** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim email & draf Bab I+III ke Pak Hafiz | Email asistensi terkirim |
 | **Rab 16 Des** | `14:00–15:30` | **`[BIMBINGAN #1]` Validasi Bab I & Kesepakatan Formulasi Bab III** | Notulensi + input TASYS |
 | **Kam 17 Des** | `08:30–11:00` | `[TA S1] S1-06a:` Eksekusi revisi Bimbingan #1 pada Bab I | `chapter-1.tex` direvisi |
