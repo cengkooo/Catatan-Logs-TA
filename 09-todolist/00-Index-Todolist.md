@@ -46,6 +46,8 @@ flowchart TD
 | **[[12-Task-Penguatan-Draft-Naskah-dan-Sinkronisasi-LaTeX]]** | Penguatan Draf Komprehensif (06-Naskah-Draft) & Sinkronisasi LaTeX UNESCO | Draf Bab 1–3 Kaya Empiris & File .tex Siap Kompilasi | 6–8 Jam |
 | **[[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]** | Rencana Penguatan Fundamental Naskah Kedua Skenario (Komputasional & User Study) | Checklist Mikro Injeksi 23 Literatur ke Kedua Folder Skenario | 4–6 Jam |
 | **[[14-Task-Generate-Slides-Typst-dari-Naskah]]** | Fundamental TA + Coding Typst Slide (`metadata.toml`, *relative path*, auto-build `Ctrl+S`) | Slide Bimbingan & Sempro Selaras 100% dengan Naskah LaTeX | 1–2 Jam |
+| **[[15-Task-Struktur-LaTeX-Dokumen-Administrasi]]** | Sistem SSOT LaTeX (`metadata.tex` & `build.ps1`) untuk 10 Form Administrasi TA | PDF Form Sempro & Sidang Akhir Siap Cetak | 2–3 Jam |
+| **[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]** | Checklist Dokumen Bawaan Pertemuan #0 (12 Des), Verifikasi GDrive & SOP H-1 Bimbingan #1–#5 | Berkas Fisik/Digital Lengkap & Rutinitas H-1 Bimbingan | 30 Menit |
 
 ---
 
