@@ -11,7 +11,7 @@ tags:
   - slides
 window: "2026-12-28 → 2027-01-04"
 deadline: 2027-01-04
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # 🔬 Sprint S2 (Fase A): Reschedule Padat 7 Hari (28 Des 2026 sampai 4 Jan 2027)
@@ -35,7 +35,7 @@ updated: 2026-12-27
 - [ ] **P1-A** Setup `redmibook-cpu` sesuai `EXPERIMENT/ENVIRONMENT.md` *(08:30–11:00)*
   - Pasang `uv`, `ffmpeg`, Python 3.11, venv `C:\dev\venvs\ta-experiment`, dan `.env` lokal (`ENV_NAME=redmibook-cpu`).
   - Lengkapi & pastikan pencatatan Bimbingan #1 (Rab 16 Des 2026) di [[01-Notulensi-Bimbingan]] dan input TASYS (`1/4`).
-- [ ] **P1-B** Perbaikan prasyarat kode `EXPERIMENT/` *(13:30–15:30)*
+- [x] **P1-B** Perbaikan prasyarat kode `EXPERIMENT/` *(13:30–15:30)*
   - Matikan fallback sintetis diam-diam di `baseline_gaur/src/deam_loader.py` (`allow_synthetic=False`).
   - Ganti label hardcoded `[RTX 3070 Ti VRAM]` di `baseline_gaur/src/utils_cuda.py` menjadi nama GPU dinamis.
   - Tambah `.env.example`, `.gitattributes` (LF), `ruff`, `pytest`, lalu jalankan `smoke_test.py` di CPU.
