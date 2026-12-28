@@ -73,14 +73,20 @@ flowchart LR
 ---
 
 ### Fase 0 — Persiapan & Pengamanan Angka Lama (SEKARANG)
-**Target:** Tidak ada angka lama yang tercampur dengan hasil baru.
+**Target:** Tidak ada angka lama yang tercampur dengan hasil baru dan penempatan dataset rapi lintas lokal + Colab.
 
 - [ ] Simpan backup hasil lama (opsional untuk jejak audit) sebelum nanti tertimpa hasil *re-run* bersih.
 - [ ] Tandai di catatan/draf sementara bahwa angka **`98.11%`** (*quadrant crossing*) dan **`0.9950 / 0.9781`** sedang dalam status *pending re-run*.
-- [ ] Pastikan file `Eksperimen/src/data/raw/DEAM/` (atau arsip `.zip`-nya) sudah siap di Google Drive untuk di-mount di Colab.
+- [ ] **Penempatan dataset lokal (Laptop + VS Code):**
+  - Posisi saat ini (`Eksperimen/src/data/raw/DEAM` via `DEAM_ROOT` di `.env`) sudah aman (di-ignore Git). Alternatif lebih bersih jika nanti folder proposal ikut di-sync: pindahkan ke `D:\dev\datasets\DEAM\` dan cukup ubah nilai `DEAM_ROOT` di `Eksperimen/.env` (tanpa ubah kode).
+  - Tambahkan exclude `Eksperimen/src/data/raw/**` di `.vscode/settings.json` (`files.watcherExclude` & `search.exclude`) agar file watcher & pencarian VS Code tidak berat karena 1.802 MP3.
+- [x] **Penempatan dataset cloud (Google Drive untuk Colab):**
+  - Folder Drive aktif: `https://drive.google.com/drive/folders/1sqUg40GjObdrc692BM6o477m7AQWO0Vt`
+  - Arsip **`deam.zip`**: `https://drive.google.com/file/d/1iRwIFBwCChfRGdBA2fjfxoRGqJXC6l03/view?usp=sharing` (File ID: `1iRwIFBwCChfRGdBA2fjfxoRGqJXC6l03`).
+  - Di `colab_runner.ipynb`: salin dari Drive mount atau unduh via `gdown --id 1iRwIFBwCChfRGdBA2fjfxoRGqJXC6l03 -O /content/deam.zip`, lalu ekstrak ke `/content/local_data/DEAM/` (hindari membaca 1.802 MP3 langsung dari FUSE Drive mount).
 
 **Kriteria Selesai (Exit Gate):**
-- Arsip dataset DEAM (`DEAM_Annotations` + `DEAM_audio/MEMD_audio/*.mp3`, 1.802 file) terverifikasi ada di Google Drive.
+- [x] Arsip `deam.zip` (`DEAM_Annotations` + `DEAM_audio/MEMD_audio/*.mp3`, 1.802 file) terverifikasi ada di Google Drive.
 
 ---
 
@@ -205,8 +211,8 @@ flowchart LR
 - [x] Audit kode & data baseline Gaur selesai (28 Des 2026)
 - [x] Diagnosis bug `NaN` 98,11% terverifikasi langsung pada CSV DEAM asli
 - [x] Diagnosis *off-by-one* `playlist_generator.py` terverifikasi langsung pada playlist output
-- [ ] **Fase 1:** Patch bug kode di lokal *(menunggu persetujuan eksekusi)*
-- [ ] **Fase 2:** Unit test baru, `run_trivial_baselines.py`, & `colab_runner.ipynb`
+- [x] **Fase 1:** Patch bug kode di lokal (28 Des 2026, *static check lulus, belum di-run*)
+- [x] **Fase 2:** Unit test baru (`test_11`, `test_12`), `run_trivial_baselines.py`, & `colab_runner.ipynb` (28 Des 2026)
 - [ ] **Fase 3:** Ekstraksi penuh 1.802 MP3 di Colab (**CPU High-RAM / T4**)
 - [ ] **Fase 4:** Re-run baseline + trivial baselines + uji Wilcoxon di Colab
 - [ ] **Fase 5:** Sinkronisasi seluruh angka ke `EXPERIMENT_LOG.md`, `PENJELASAN_KODE_DAN_GAP.md`, dan catatan Sempro
