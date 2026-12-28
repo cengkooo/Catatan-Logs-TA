@@ -17,7 +17,7 @@ aliases:
   - TRAIN_BASELINE
   - Log Training Baseline Gaur
 ---
-# 📋 06_LOG_TRAINING_BASELINE: Brief Eksekutif & Teknis
+05# 📋 06_LOG_TRAINING_BASELINE: Brief Eksekutif & Teknis
 ## "Sebenarnya Apa yang Ku-Train di Kode Python `baseline_gaur`?"
 
 > **Objek Analisis:** Direktori `EXPERIMENT/Code/baseline_gaur/`  
