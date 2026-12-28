@@ -47,7 +47,7 @@ flowchart TD
 | **[[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]** | Rencana Penguatan Fundamental Naskah Kedua Skenario (Komputasional & User Study) | Checklist Mikro Injeksi 23 Literatur ke Kedua Folder Skenario | 4–6 Jam |
 | **[[14-Task-Generate-Slides-Typst-dari-Naskah]]** | Fundamental TA + Coding Typst Slide (`metadata.toml`, *relative path*, auto-build `Ctrl+S`) | Slide Bimbingan & Sempro Selaras 100% dengan Naskah LaTeX | 1–2 Jam |
 | **[[15-Task-Struktur-LaTeX-Dokumen-Administrasi]]** | Sistem SSOT LaTeX (`metadata.tex` & `build.ps1`) untuk 10 Form Administrasi TA | PDF Form Sempro & Sidang Akhir Siap Cetak | 2–3 Jam |
-| **[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]** | Checklist Dokumen Bawaan Pertemuan #0 (12 Des), Verifikasi GDrive & SOP H-1 Bimbingan #1–#5 | Berkas Fisik/Digital Lengkap & Rutinitas H-1 Bimbingan | 30 Menit |
+| **[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]** | Berkas yang Cukup Dibawa untuk Bimbingan Pertama (12 Des) + Plan TA 1–TA 2 Semester 8 | 4 Berkas Wajib + Timeline Des–Jun & Alur Bicara 5 Menit | 15 Menit |
 
 ---
 

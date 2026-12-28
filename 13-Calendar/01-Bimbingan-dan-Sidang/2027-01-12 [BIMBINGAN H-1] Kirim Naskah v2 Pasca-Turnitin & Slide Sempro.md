@@ -16,4 +16,4 @@ gcal_summary: "[BIMBINGAN H-1] Kirim Naskah v2 Pasca-Turnitin & Slide Sempro"
 - **Google Event ID:** `np927elnavco8q4mg4kaqsf1io`
 
 ## Catatan / Deliverable
-Kirim PDF naskah v2 + sempro_slides.pdf untuk review final.
+Konfirmasi Bimbingan #3 Rabu 13 Jan 2027 (daring/luring). Kirim tautan Drive ke hafiz.budi@if.itera.ac.id.

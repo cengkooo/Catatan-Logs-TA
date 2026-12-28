@@ -7,7 +7,7 @@ tags:
   - planning
   - semester-8
 status: ACTIVE
-updated: 2026-12-11
+updated: 2026-12-27
 ---
 
 # 📊 Roadmap Master Semester 8: Sempro (TA 1) dan Semhas (TA 2)
@@ -40,15 +40,15 @@ flowchart TD
 
 | # | Tanggal | Milestone | Bukti / Verifikasi |
 | :-: | :--- | :--- | :--- |
-| 1 | **14 Des 2026** | Sinkronisasi Bab III vs Kode & `smoke_test.py` lulus | `chapter-3.tex`, `trajectory_extractor.py` |
-| 2 | **Rab 16 Des 2026** *(slot negosiasi)* | **Bimbingan #1:** Validasi Bab I + konsep metode Bab III | Log di [[01-Notulensi-Bimbingan]] + TASYS |
-| 3 | **Rab 23 Des 2026** *(opsional/negosiasi)* | **Bimbingan #2:** Review Bab I revisi + draf awal Bab II | Log email / pertemuan di TASYS |
-| 4 | **4 Jan 2027** | Naskah utuh Bab I–III v1 (`thesis.pdf`) + Slide Sempro v1 + `metadata.tex` | PDF terkompilasi 0 error & 0 sitasi `[?]` |
-| 5 | **Rab 6 Jan 2027** | **Bimbingan #3:** Review menyeluruh Bab II & Bab III + bukti PoC | Catatan revisi & persetujuan TASYS |
+| 1 | **11–14 Des 2026** | Sinkronisasi Bab III vs Kode & `trajectory_extractor.py` | `chapter-3.tex`, `trajectory_extractor.py` (selesai) |
+| 2 | **Rab 16 Des 2026** | **Bimbingan #1 (Selesai 1/4):** Dukungan penuh, DEAM aman, Sempro Feb, daring/luring OK | Log di [[01-Notulensi-Bimbingan]] + TASYS |
+| 3 | **28 Des 2026–3 Jan 2027** | **Sprint Padat 7 Hari:** Setup `redmibook-cpu`, perbaikan kode, rombak Bab I–III, audit sitasi 36% → ≥70%, `metadata.tex`, `thesis.pdf` & Slide v1 | Seluruh draf siap kirim Selasa 5 Jan |
+| 4 | **4 Jan 2027** | Finalisasi visual Slide Sempro v1 & cek paket Google Drive H-1 | PDF terkompilasi 0 error & 0 sitasi `[?]` |
+| 5 | **Rab 6 Jan 2027** | **Bimbingan #2 (2/4):** Review rombakan Bab I–III, rasio sitasi, & bukti PoC | Catatan revisi & persetujuan TASYS |
 | 6 | **11 Jan 2027** | Uji Turnitin awal & parafrase ($\le 25\%$, target aman $\le 18\%$) | Laporan Turnitin + `ai-statement.tex` |
-| 7 | **Rab 13 Jan 2027** | **Bimbingan #4:** Verifikasi final naskah & slide (syarat 4x bimbingan terpenuhi) | Kartu Kendali / TASYS 4/4 |
+| 7 | **Rab 13 Jan 2027** | **Bimbingan #3 (3/4):** Verifikasi final naskah, Turnitin, & Slide Sempro | Kartu Kendali / TASYS 3/4 |
 | 8 | **≤ 18 Jan 2027** | **Hadir Sempro ke-2** mahasiswa lain | Presensi TASYS / TTD 2/2 |
-| 9 | **Rab 20 Jan 2027** | **Bimbingan #5 (Buffer & ACC/TTD):** Pengesahan form pendaftaran Sempro | Form Persetujuan Sempro bertandatangan |
+| 9 | **Rab 20 Jan 2027** | **Bimbingan #4 (4/4 & ACC/TTD):** Pengesahan form pendaftaran Sempro | Form Persetujuan Sempro bertandatangan |
 | 10 | **Jum 22 Jan** *(Max **Sen 25 Jan**)* | **SUBMIT Pendaftaran Sempro** | Bukti daftar di TASYS / Prodi IF |
 | 11 | **Februari 2027** | **Sidang Seminar Proposal (Sempro)** + Revisi Pasca-Sempro | Lulus minimal Grade B ($\ge 65$) & proposal sah |
 | 12 | **28 Mar 2027** | Eksperimen 540 run, Uji Ablasi, Wilcoxon, & Unit Test selesai | CSV hasil, plot 300 dpi, `pytest` lulus |
@@ -70,12 +70,11 @@ flowchart TD
 
 | Sesi | Hari & Tanggal | Status Negosiasi | Agenda Utama |
 | :---: | :--- | :--- | :--- |
-| **#1** | **Rabu, 16 Des 2026** | Sedang dinegosiasikan | Validasi Bab I + keselarasan rumus & metrik Bab III |
-| **#2** | **Rabu, 23 Des 2026** | Sedang dinegosiasikan (rawan libur akhir tahun) | Review revisi Bab I + draf Bab II (Tinjauan Pustaka) |
-| *Buffer* | *Rabu, 30 Des 2026* | *Asumsi libur Nataru (kerja mandiri)* | *Pemolesan Bab II, Bab III, & Slide Sempro v1* |
-| **#3** | **Rabu, 6 Jan 2027** | Jadwal aktif Januari | Review naskah utuh Bab I–III v1 + bukti PoC `smoke_test.py` |
-| **#4** | **Rabu, 13 Jan 2027** | Jadwal aktif Januari | Verifikasi revisi Bab I–III + cek Turnitin + draf Slide Sempro |
-| **#5** | **Rabu, 20 Jan 2027** | Jadwal aktif Januari (Buffer ACC) | **Final ACC & tanda tangan berkas pendaftaran Sempro** |
+| **#1** | **Rabu, 16 Des 2026** | **Selesai (1/4)** | Dukungan penuh, DEAM aman dipakai, Sempro Feb, daring/luring dibuka |
+| *Libur* | *Rabu, 30 Des 2026* | *Libur akhir tahun (kerja mandiri)* | *Rombak Bab II, lanjut Sprint Padat 7 Hari (jadwal ringan 31 Des & 1 Jan)* |
+| **#2** | **Rabu, 6 Jan 2027** | Jadwal aktif (daring/luring) | Review rombakan Bab I–III v1, rasio sitasi ≥70%, & bukti PoC `smoke_test.py` |
+| **#3** | **Rabu, 13 Jan 2027** | Jadwal aktif (daring/luring) | Verifikasi revisi Bab I–III, cek Turnitin ≤25%, & draf Slide Sempro |
+| **#4** | **Rabu, 20 Jan 2027** | Jadwal aktif (4/4 & ACC) | **Pengesahan TASYS 4/4 & tanda tangan berkas pendaftaran Sempro** |
 | **TA 2** | **Rab 3 Mar, 24 Mar, 31 Mar, 14 Apr, 28 Apr, 5 Mei, 12 Mei, 9 Jun, 30 Jun 2027** | Jadwal aktif (hindari libur Lebaran 8–15 Mar & Waisak 17–20 Mei) | Asistensi 540 run, Blind A/B, Bab IV–V, **ACC Semhas (12 Mei)**, & Pasca-Sidang |
 
 ---

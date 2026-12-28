@@ -1,15 +1,15 @@
 ---
 title: "Sprint S1 (Fase A): Finalisasi Bab I, Sinkronisasi Bab III-Kode, & Bimbingan #1"
-status: "IN PROGRESS"
+status: "DONE"
 tags:
   - sprint
   - fase-a
   - sempro
   - bab1
   - bab3
-window: "2026-12-12 → 2026-12-21"
-deadline: 2026-12-21
-updated: 2026-12-11
+window: "2026-12-12 → 2026-12-27"
+deadline: 2026-12-27
+updated: 2026-12-27
 ---
 
 # ⚡ Sprint S1 (Fase A): Finalisasi Bab I, Sinkronisasi Bab III-Kode, & Bimbingan #1
@@ -18,7 +18,7 @@ updated: 2026-12-11
 > Sprint lama November 2026 sudah ditimpa oleh jadwal Semester 8. Aset awal yang sudah selesai (EDA DEAM 1.802 lagu, Replikasi Baseline Gaur 540 run, draf awal Bab I–III, dan PoC `smoke_test.py`) dipertahankan sebagai fondasi. Fokus 10 hari ini adalah **mengunci Bab I**, **menyelaraskan Bab III dengan kode Python**, dan **mengeksekusi Bimbingan #1**.
 > - **Rencana Induk:** [[Roadmap-Sempro]] · [[Master-Dashboard]]
 
-- **Status:** `IN PROGRESS`
+- **Status:** `DONE` *(carry-over yang tersisa dipindahkan ke Sprint Padat 7 Hari di [[Sprint-2-Bab2-Baseline]])*
 - **Window:** Sabtu, 12 Desember sampai Senin, 21 Desember 2026
 - **Kapasitas Kerja:** 4–5 jam/hari (tanpa beban mata kuliah lain)
 - **Target Luaran:** `chapter-1.tex` terkunci substansi, `chapter-3.tex` sinkron dengan `trajectory_extractor.py` & `trajectory_alignment.py`, `smoke_test.py` lulus, dan **Bimbingan #1** tercatat di TASYS.
@@ -31,6 +31,12 @@ updated: 2026-12-11
 - [x] **F-02** Replikasi Penuh Baseline Gaur & Donnelly (540 batch run di `EXPERIMENT/Code/baseline_gaur/`)
 - [x] **F-03** Draf Awal Bab I (`chapters/chapter-1.tex`, 92 baris, 16 Pilar) & Landasan Toulmin (`Matriks-Sintesis.md`)
 - [x] **F-04** Modul Awal PoC `EXPERIMENT/Code/proposed_trajectory/` + `smoke_test.py`
+- [x] **S1-02 (sinkronisasi teknis)** `chapter-3.tex` sudah bersih dari salah tulis `90 timestamp` (diperbarui 11 Des 2026)
+- [x] **S1-03 (ekstraktor)** `trajectory_extractor.py` sudah memakai 60 timestamp stabil (`15000ms`–`44500ms`), `INTRO_COLS`/`OUTRO_COLS` simetris 6 kolom, dan *moving average* jendela 3 timestamp
+- [x] **S1-05 (Bimbingan #1)** Selesai **Rabu, 16 Desember 2026**: dukungan penuh Pak Hafiz, dataset DEAM aman dipakai, target Sempro Februari 2027, dan bimbingan daring/luring dibuka. Log di [[01-Notulensi-Bimbingan]].
+
+> [!note] Carry-Over ke [[Sprint-2-Bab2-Baseline]] (Reschedule 28 Des 2026 – 3 Jan 2027)
+> Audit & perombakan kualitas penulisan `chapter-1.tex`, `chapter-2.tex`, dan `chapter-3.tex`, audit rasio sitasi 2024–2027 (36% → ≥70%), serta perbaikan prasyarat kode (`redmibook-cpu`, `deam_loader.py`, `utils_cuda.py`) digabungkan ke **Sprint Padat 7 Hari**.
 
 ---
 

@@ -1,77 +1,85 @@
 ---
-title: "Sprint S2 (Fase A): Pendalaman Bab II, Bimbingan #2, & Draf Slide Sempro"
-status: "TODO"
+title: "Sprint S2 (Fase A): Reschedule Padat 7 Hari (Env CPU, Rombak Bab I–III, Sitasi ≥70%, Slide v1)"
+status: "IN PROGRESS"
 tags:
   - sprint
   - fase-a
   - sempro
+  - bab1
   - bab2
+  - bab3
   - slides
-window: "2026-12-22 → 2027-01-04"
+window: "2026-12-28 → 2027-01-04"
 deadline: 2027-01-04
-updated: 2026-12-11
+updated: 2026-12-27
 ---
 
-# 🔬 Sprint S2 (Fase A): Pendalaman Bab II, Bimbingan #2, & Draf Slide Sempro
+# 🔬 Sprint S2 (Fase A): Reschedule Padat 7 Hari (28 Des 2026 sampai 4 Jan 2027)
 
-> [!info] Strategi Jeda Libur Akhir Tahun (22 Des 2026 sampai 4 Jan 2027)
-> Sprint ini memanfaatkan waktu kerja mandiri di penghujung Desember untuk menyelesaikan **Bab II (`chapter-2.tex`) secara tuntas**, memperhalus **Bab III (`chapter-3.tex`)**, melengkapi **`administrasi-ta/metadata.tex`**, dan merakit **draf pertama Slide Sempro 10 menit** sebelum siklus review Januari dimulai.
+> [!info] Re-baseline 27 Desember 2026 (Pasca Bimbingan #1)
+> - **Bimbingan #1 sudah selesai** (Rabu, 16 Des 2026): Pak Hafiz mendukung penuh, dataset DEAM aman dipakai, target Sempro Februari 2027 disetujui, dan bimbingan bisa daring maupun luring.
+> - **Rabu, 30 Des 2026 diliburkan** dari bimbingan karena masa libur akhir tahun; **Bimbingan #2** digeser ke **Rabu, 6 Januari 2027**.
+> - **Kondisi laptop aktif (`redmibook-cpu`, i3-1115G4 CPU):** fokus pada setup ringan (`uv`, `ffmpeg`, Python 3.11, `ruff`, `pytest`), perbaikan prasyarat kode, perombakan Bab I–III, audit rasio sitasi, `metadata.tex`, dan Slide Sempro v1. Komputasi berat tetap untuk `pc-5060ti` atau Colab.
 > - **Rencana Induk:** [[Roadmap-Sempro]] · [[Master-Dashboard]]
 
-- **Status:** `TODO`
-- **Window:** Selasa, 22 Desember 2026 sampai Senin, 4 Januari 2027
-- **Kapasitas Kerja:** 4–5 jam/hari (fleksibel di hari libur Natal/Tahun Baru)
-- **Target Luaran:** Naskah utuh Bab I–III v1 (`thesis.pdf`, 0 sitasi `[?]`), memenuhi syarat $\ge 15$ pustaka primer & $\ge 70\%$ referensi 3 tahun terakhir, form `administrasi-ta/out/*.pdf` siap pakai, dan `Slides/01-Sempro/sempro_slides.pdf` v1.
+- **Status:** `IN PROGRESS`
+- **Window:** Senin, 28 Desember 2026 sampai Senin, 4 Januari 2027
+- **Kapasitas Kerja:** 4–5 jam/hari (31 Des pagi & 1 Jan siang dibuat ringan)
+- **Target Luaran:** Environment `redmibook-cpu` siap, kode prasyarat beres, Bab I–III terombak (`thesis.pdf`, 0 error, 0 `[?]`, rasio sitasi 2024–2027 menuju ≥70%), form `administrasi-ta/out/*.pdf` terisi data asli, dan `sempro_slides.pdf` v1 siap kirim Selasa 5 Jan 2027.
 
 ---
 
-## 🎯 Checklist Eksekusi Detail Sprint S2
+## 🎯 Checklist Eksekusi Padat 7 Hari (28 Des 2026 – 3 Jan 2027)
 
-### Blok 1: Bimbingan #2 (Opsional Negosiasi Akhir Desember) (22–23 Des 2026)
-- [ ] **S2-01** Kirim Draf H-1 & Laporan Kemajuan *(Sel, 22 Des)*
-  - Unggah revisi Bab I & Bab III + progres awal Bab II ke Google Drive; kirim email asistensi ke Pak Hafiz.
-- [ ] **S2-02** **Bimbingan #2** (jika disepakati dalam negosiasi jadwal Desember) *(Rab, 23 Des)*
-  - Jika Pak Hafiz membuka slot sebelum libur Nataru: lakukan asistensi revisi Bab I dan garis besar Bab II, catat di [[01-Notulensi-Bimbingan]] dan ajukan TASYS.
-  - Jika minggu tersebut sudah memasuki masa libur dosen: kirim ringkasan progres tertulis via email/E-Learning sebagai bukti konsistensi bimbingan dan langsung kunci jadwal **Rabu, 6 Januari 2027**.
+### Hari 1 — Sen, 28 Des 2026: Environment `redmibook-cpu` & Prasyarat Kode
+- [ ] **P1-A** Setup `redmibook-cpu` sesuai `EXPERIMENT/ENVIRONMENT.md` *(08:30–11:00)*
+  - Pasang `uv`, `ffmpeg`, Python 3.11, venv `C:\dev\venvs\ta-experiment`, dan `.env` lokal (`ENV_NAME=redmibook-cpu`).
+  - Lengkapi & pastikan pencatatan Bimbingan #1 (Rab 16 Des 2026) di [[01-Notulensi-Bimbingan]] dan input TASYS (`1/4`).
+- [ ] **P1-B** Perbaikan prasyarat kode `EXPERIMENT/` *(13:30–15:30)*
+  - Matikan fallback sintetis diam-diam di `baseline_gaur/src/deam_loader.py` (`allow_synthetic=False`).
+  - Ganti label hardcoded `[RTX 3070 Ti VRAM]` di `baseline_gaur/src/utils_cuda.py` menjadi nama GPU dinamis.
+  - Tambah `.env.example`, `.gitattributes` (LF), `ruff`, `pytest`, lalu jalankan `smoke_test.py` di CPU.
 
-### Blok 2: Penulisan & Pendalaman Kritis Bab II (`chapter-2.tex`) (24–29 Des 2026)
-- [ ] **S2-03** Audit & hitung rasio kebaruan pustaka di `references.bib` *(Kam, 24 Des)*
-  - Pastikan minimal **15 sumber pustaka primer** (jurnal/prosiding bereputasi) dan **minimal 70% terbitan 3 tahun terakhir** (2024–2027) dari total referensi yang dikutip di naskah.
-  - Pastikan setiap entri yang dipakai di Bab I–III bebas typo penulis/tahun/judul dan menggunakan gaya sitasi IEEE yang valid.
-- [ ] **S2-04** Perdalam Subbab `2.1 Landasan Teori` *(Jum–Sab, 25–26 Des)*
-  - Tajamkan penjelasan matematis Model Sirkumpleks Russell (1980) + validasi modern Belaref (2024) & Kang (2025), sifat inersia temporal & jeda persepsi 1,5–3,0 detik (Eerola 2026, Wen 2025), representasi fitur akustik Librosa vs MERT/HuBERT, teori transisi halus REMAST (Wang 2024), serta dasar psikoakustik *Blind A/B Test* (Daikoku 2022, Schweiger 2025).
-- [ ] **S2-05** Perdalam Subbab `2.2 Penelitian Terdahulu` & `2.3 Kerangka Pemikiran` *(Min–Sel, 27–29 Des)*
-  - Pastikan narasi di bawah `Tabel 2.1` menyajikan **sintesis kritis komparatif** (mengelompokkan kelemahan metode per klaster masalah, bukan sekadar mengulang isi tabel baris per baris) menuju **3 Lapis Kesenjangan Riset**.
-  - Periksa diagram TikZ Kerangka Pemikiran (`fig:kerangka-pemikiran`) agar tidak terpotong di margin UNESCO `15,5 x 23 cm`.
+### Hari 2 — Sel, 29 Des 2026: Rombak Bab I & Audit Sitasi Kritis
+- [ ] **P2-A** Rombak `chapters/chapter-1.tex` *(08:30–11:00)*
+  - Tajamkan alur: urgensi industri → kelemahan struktural dataset statis DMDD → gap riset satu kalimat → 3 rumusan masalah, tujuan, dan batasan.
+  - Pastikan angka DEAM konsisten (`1.802` klip, `98,11%` trek bergeser internal).
+- [ ] **P2-B** Audit & perbaiki rasio sitasi di `references.bib` *(13:30–15:30)*
+  - **Temuan audit 27 Des:** dari 25 sitasi unik di Bab I–III, baru **9 sitasi (36%)** terbitan 2024–2027 (syarat ITERA **≥ 70%**, min. 15 primer).
+  - Kurasi sitasi lama yang tidak esensial dan tambahkan rujukan primer 2024–2026 yang valid.
 
-### Blok 3: Pemolesan Bab III & Persiapan Administrasi + Slide Sempro (30 Des 2026 – 4 Jan 2027)
-- [ ] **S2-06** Pemolesan menyeluruh `chapter-3.tex` *(Rab–Kam, 30–31 Des)*
-  - Periksa ulang seluruh diagram TikZ `fig:alur-penelitian`, kejelasan definisi variabel setiap persamaan `(3.1)` sampai `(3.12)`, deskripsi parameter $K=20$, skenario 540 *batch run*, protokol Uji Ablasi, dan subbab *Blind A/B Test* (3.6) serta *Threats to Validity* (3.7).
-- [ ] **S2-07** Pengisian metadata administrasi & build form Sempro *(Jum, 1 Jan atau Sab, 2 Jan)*
-  - Lengkapi `administrasi-ta/metadata.tex` dan jalankan `administrasi-ta/build.ps1` untuk mengecek seluruh PDF formulir `01-sempro/` di `administrasi-ta/out/`.
-- [ ] **S2-08** Penyusunan Draf v1 Slide Sempro (`Slides/01-Sempro/sempro_slides.typ`) *(Min–Sen, 3–4 Jan)*
-  - Isi 14 sampai 15 slide sesuai templat Bentuk 1 ITERA (1. Cover, 2. Urgensi & Industri, 3. Kelemahan Gaur / *Boundary Jump*, 4. Bukti DEAM 98,11%, 5. Research Gap, 6. Rumusan Masalah & Tujuan, 7. Batasan & 16 Pilar, 8. State of the Art, 9. Arsitektur 2-Tahap Usulan, 10. Formulasi Trajectory & BJC, 11. Skenario Uji & Ablasi, 12. Desain Blind A/B, 13. Hasil PoC Awal, 14. Rencana Jadwal TA 2, 15. Penutup).
-  - Kompilasi `sempro_slides.typ` menjadi `sempro_slides.pdf` dan pastikan tidak ada teks meluap (*overflow*).
+### Hari 3 — Rab, 30 Des 2026: Rombak Bab II *(pengganti slot bimbingan libur)*
+- [ ] **P3-A** Perdalam Subbab `2.1 Landasan Teori` di `chapter-2.tex` *(08:30–11:00)*
+  - Tajamkan Russell + validasi modern, inersia temporal, fitur Librosa vs MERT/HuBERT, REMAST, dan dasar psikoakustik *Blind A/B Test*.
+- [ ] **P3-B** Sintesis kritis `Tabel 2.1` & Kerangka Pemikiran *(13:30–15:30)*
+  - Kelompokkan kelemahan penelitian terdahulu per klaster masalah menuju 3 lapis gap riset (bukan mengulang baris tabel), serta cek diagram TikZ `fig:kerangka-pemikiran` agar pas margin UNESCO `15,5 x 23 cm`.
 
----
+### Hari 4 — Kam, 31 Des 2026 *(Ringan)*: Poles Bab III
+- [ ] **P4** Rombak & rapikan `chapters/chapter-3.tex` *(08:30–11:00; sore bebas malam tahun baru)*
+  - Rapikan narasi metodologi, definisi variabel persamaan, skenario 540 run, Uji Ablasi, *Blind A/B*, dan *Threats to Validity*.
 
-## 🗓️ Blok Kalender Spesifik Sprint 2 (Sinkron Google Calendar)
+### Hari 5 — Jum, 1 Jan 2027 *(Ringan)*: Administrasi & Abstrak
+- [ ] **P5** Lengkapi `administrasi-ta/metadata.tex`, `abstract-id.tex` & build form *(13:30–15:00; pagi bebas Tahun Baru)*
+  - Isi identitas asli, judul final, NIP/nama dosen, lalu jalankan `administrasi-ta/build.ps1`.
 
-| Tanggal | Jam (WIB) | Tugas Spesifik |
-| :--- | :---: | :--- |
-| **Sel 22 Des** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim revisi Bab I & kerangka Bab II ke Pak Hafiz |
-| **Rab 23 Des** | `14:00–15:30` | **`[BIMBINGAN #2]` Review revisi Bab I & garis besar Bab II** |
-| **Sen 28 Des** | `08:30–11:00` | `[TA S2] S2-03:` Audit kebaruan pustaka ($\ge 15$ primer, $\ge 70\%$ 2024–2027) |
-| **Sen 28 Des** | `13:30–15:30` | `[TA S2] S2-04:` Pendalaman Bab 2.1 (Russell, Inersia, REMAST, Psikoakustik) |
-| **Sel 29 Des** | `08:30–11:00` | `[TA S2] S2-05:` Sintesis kritis Tabel 2.1 & 3 Lapis Gap Riset |
-| **Rab 30 Des** | `08:30–11:00` | `[TA S2] S2-06:` Pemolesan Bab III & penomoran gambar/tabel |
-| **Rab 30 Des** | `13:30–15:30` | `[TA S2] S2-07:` Lengkapi `metadata.tex` & build 10 form administrasi |
-| **Sen 4 Jan** | `08:30–11:00` | `[TA S2] S2-08a:` Rakit Slide Sempro v1 (Slide 1–8) |
-| **Sen 4 Jan** | `13:30–15:30` | `[TA S2] S2-08b:` Rakit Slide Sempro v1 (Slide 9–15) & compile PDF |
+### Hari 6 — Sab, 2 Jan 2027: Kompilasi `thesis.pdf` & Sinkron Slide Sempro v1
+- [ ] **P6-A** Kompilasi & audit UNESCO `thesis.pdf` *(08:30–11:00)*
+  - Pastikan 0 error, 0 sitasi `[?]`, ukuran `15,5 x 23 cm`, margin 2/2/2/2,5 cm, TNR 11 pt, spasi 1,5, dan hitung ulang rasio sitasi ≥70%.
+- [ ] **P6-B** Sinkron `Slides/01-Sempro/sempro_slides.typ` → `sempro_slides.pdf` *(13:30–15:30)*
+  - Selaraskan 14–15 slide Bentuk 1 IF ITERA dengan Bab I–III terbaru, hasil PoC, dan rencana TA 2.
+
+### Hari 7 — Min, 3 Jan 2027: Review Mandiri, Git & Upload Drive
+- [ ] **P7** Review menyeluruh, commit Git & backup Drive *(08:30–11:00)*
+  - Baca ulang Bab I–III dengan kacamata penguji, commit Git di semua repo aktif, dan unggah paket terbaru ke `G:\My Drive\Tugas Akhir\00_PORTAL_DOSEN_PEMBIMBING\`.
+
+### Buffer Senin, 4 Jan 2027 (Siap Kirim H-1 Selasa 5 Jan)
+- [ ] **S2-08a** Uji tampilan & finalisasi visual Slide Sempro v1 *(08:30–11:00)*
+- [ ] **S2-08b** Final check tautan Drive paket H-1 **Bimbingan #2** (`thesis.pdf`, Kartu Kendali `1/4`, log `smoke_test.py`, `sempro_slides.pdf`) *(13:30–15:30)*
 
 ---
 
 ## 🏁 Definition of Done (DoD) Sprint S2
-1. `proposal-penelitian-andryano-123140205/thesis.pdf` v1 (Bab I–III utuh) terkompilasi bersih dengan 0 error, 0 sitasi `[?]`, dan proporsi referensi 3 tahun terakhir $\ge 70\%$.
-2. Seluruh PDF administrasi di `administrasi-ta/out/` terisi identitas asli dan siap cetak.
-3. `Slides/01-Sempro/sempro_slides.pdf` v1 selesai tersusun untuk presentasi 10 menit.
+1. Environment `redmibook-cpu` siap (`uv`, `ffmpeg`, `ruff`, `pytest`, `.env`), `deam_loader.py` & `utils_cuda.py` diperbaiki, dan `smoke_test.py` lulus di CPU.
+2. `thesis.pdf` v1 (Bab I–III utuh) terkompilasi bersih dengan 0 error, 0 `[?]`, dan rasio sitasi 2024–2027 mendekati/mencapai ≥70%.
+3. Seluruh PDF administrasi di `administrasi-ta/out/` terisi identitas asli dan siap cetak.
+4. `Slides/01-Sempro/sempro_slides.pdf` v1 siap dibawa ke **Bimbingan #2 (Rabu, 6 Jan 2027)**.

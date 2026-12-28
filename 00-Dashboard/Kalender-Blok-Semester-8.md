@@ -5,7 +5,7 @@ tags:
   - calendar
   - sprint
   - semester-8
-updated: 2026-12-11
+updated: 2026-12-27
 ---
 
 # 🗓️ Kalender Blok Tugas & Bimbingan Semester 8 (Sprint 1 sampai Sprint 6)
@@ -22,16 +22,13 @@ updated: 2026-12-11
 
 | Tanggal | Jam (WIB) | Agenda Bimbingan / Milestone | Sprint |
 | :--- | :---: | :--- | :---: |
-| `Sab, 12 Des 2026` | `15:00–16:00` | **`[BIMBINGAN #0]` Pertemuan Pak Hafiz (Kondisi TA, Sempro Feb & Jadwal Des–Jan)** | [[Sprint-1-Bab1-EDA]] |
-| `Sel, 15 Des 2026` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Email & Draf Bab I+III ke Pak Hafiz | [[Sprint-1-Bab1-EDA]] |
-| `Rab, 16 Des 2026` | `14:00–15:30` | **`[BIMBINGAN #1]` Validasi Bab I & Kesepakatan Formulasi Bab III** | [[Sprint-1-Bab1-EDA]] |
-| `Sel, 22 Des 2026` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Revisi Bab I & Kerangka Bab II ke Pak Hafiz | [[Sprint-2-Bab2-Baseline]] |
-| `Rab, 23 Des 2026` | `14:00–15:30` | **`[BIMBINGAN #2]` Review Revisi Bab I & Garis Besar Bab II** | [[Sprint-2-Bab2-Baseline]] |
-| `Sel, 5 Jan 2027` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Naskah Utuh Bab I–III v1 & Bukti PoC | [[Sprint-3-Bab3-Metodologi]] |
-| `Rab, 6 Jan 2027` | `14:00–15:30` | **`[BIMBINGAN #3]` Review Menyeluruh Bab II, Bab III, & PoC** | [[Sprint-3-Bab3-Metodologi]] |
+| `Rab, 16 Des 2026` | `14:00–15:30` | ✅ **`[BIMBINGAN #1]` Selesai (1/4): DEAM disetujui, Sempro Feb, daring/luring OK** | [[Sprint-1-Bab1-EDA]] |
+| `Sel, 5 Jan 2027` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Bab I–III Revisi, PoC & Slide v1 ke Pak Hafiz | [[Sprint-3-Bab3-Metodologi]] |
+| `Rab, 6 Jan 2027` | `14:00–15:30` | **`[BIMBINGAN #2]` Review Rombakan Bab I–III, Rasio Sitasi & Bukti PoC** | [[Sprint-3-Bab3-Metodologi]] |
 | `Sel, 12 Jan 2027` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Naskah v2 Pasca-Turnitin & Slide Sempro | [[Sprint-3-Bab3-Metodologi]] |
-| `Rab, 13 Jan 2027` | `14:00–15:30` | **`[BIMBINGAN #4]` Verifikasi Final Naskah, Slide & TASYS 4/4** | [[Sprint-3-Bab3-Metodologi]] |
-| `Rab, 20 Jan 2027` | `14:00–15:30` | **`[BIMBINGAN #5 / ACC]` Pengesahan & TTD Pendaftaran Sempro** | [[Sprint-4-Final-Sidang]] |
+| `Rab, 13 Jan 2027` | `14:00–15:30` | **`[BIMBINGAN #3]` Verifikasi Final Naskah, Turnitin & Slide Sempro** | [[Sprint-3-Bab3-Metodologi]] |
+| `Sel, 19 Jan 2027` | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim Berkas Final & Form Persetujuan ke Pak Hafiz | [[Sprint-4-Final-Sidang]] |
+| `Rab, 20 Jan 2027` | `14:00–15:30` | **`[BIMBINGAN #4 / ACC]` Pengesahan TASYS 4/4 & TTD Pendaftaran Sempro** | [[Sprint-4-Final-Sidang]] |
 | `Jum, 22 Jan 2027` | `09:00–11:00` | 🚨 **`[SUBMIT AMAN]` Pendaftaran Sempro ke TASYS / Prodi IF** | [[Sprint-4-Final-Sidang]] |
 | `Sen, 25 Jan 2027` | `09:00–10:00` | 🚨 **`[HARD DEADLINE]` Batas Akhir Pendaftaran Sempro Semester 8** | [[Sprint-4-Final-Sidang]] |
 | `Rab, 10 Feb 2027` | `09:00–12:00` | 🎓 **`[TARGET SIDANG SEMPRO]` Pelaksanaan Seminar Proposal (Tentatif Feb)** | [[Sprint-4-Final-Sidang]] |

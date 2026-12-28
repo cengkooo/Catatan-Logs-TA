@@ -7,7 +7,7 @@ tags:
   - prasyarat
   - semester-8
 created: 2026-11-23
-updated: 2026-12-11
+updated: 2026-12-27
 aliases:
   - Tracker-Prasyarat-Sempro
   - Tracker TASYS Sempro
@@ -47,15 +47,15 @@ Dokumen ini memantau pemenuhan syarat administratif pendaftaran **Seminar Propos
 ## 📝 3. Rekonsiliasi Log Bimbingan TASYS (Wajib Min. 4 Pertemuan)
 
 > [!IMPORTANT]
-> **Aturan ITERA Subbab 5.2:** Kartu kendali bimbingan wajib mencatat minimal **4 kali bimbingan substansi** yang disetujui pembimbing di TASYS sebelum berkas pendaftaran diproses. Jadwal bimbingan Desember–Januari sedang dinegosiasikan dengan Pak Hafiz.
+> **Aturan ITERA Subbab 5.2:** Kartu kendali bimbingan wajib mencatat minimal **4 kali bimbingan substansi** yang disetujui pembimbing di TASYS sebelum berkas pendaftaran diproses. Status saat ini: **1/4 selesai** (Pak Hafiz membuka bimbingan daring maupun luring; slot 30 Des diliburkan dan digeser ke Januari).
 
 | Pertemuan | Target Tanggal | Media / Tempat | Topik Pembahasan & Arahan Dosen | Status TASYS | Tautan Dokumen Pendukung |
 | :-: | :---: | :--- | :--- | :---: | :--- |
-| **#1** | 2026-12-16 *(slot negosiasi)* | Luring Prodi IF / Daring | Validasi Bab I, Rumusan Masalah, & kesepakatan formulasi Tahap 2 Bab III | `[ ] Dijadwalkan` | [[01-Notulensi-Bimbingan]] · [[Sprint-1-Bab1-EDA]] |
-| **#2** | 2026-12-23 *(slot negosiasi)* | Luring / Email H-1 | Review revisi Bab I + draf awal Bab II (Tinjauan Pustaka) & Bab III | `[ ] Dijadwalkan` | [[Sprint-2-Bab2-Baseline]] · [[Matriks-Sintesis]] |
-| **#3** | 2027-01-06 | Luring Prodi IF | Review naskah utuh Bab I–III v1 & verifikasi PoC `smoke_test.py` | `[ ] Dijadwalkan` | [[Sprint-3-Bab3-Metodologi]] · [[09-Peta-Kode-Code-Walkthrough]] |
-| **#4** | 2027-01-13 | Luring Prodi IF | Verifikasi revisi final Bab I–III, cek Turnitin, & review Slide Sempro | `[ ] Dijadwalkan` | [[Turnitin-Similarity-Ledger]] · [[Sprint-3-Bab3-Metodologi]] |
-| **#5** | 2027-01-20 *(Buffer ACC)* | Luring / TASYS | Final ACC & tanda tangan Surat Persetujuan Sempro | `[ ] Buffer ACC` | [[Sprint-4-Final-Sidang]] |
+| **#1** | 2026-12-16 | Luring / Daring | Dukungan penuh topik, dataset DEAM disetujui aman, target Sempro Februari 2027, bimbingan daring/luring dibuka | `[x] Selesai (1/4)` *(input TASYS)* | [[01-Notulensi-Bimbingan]] · [[Sprint-1-Bab1-EDA]] |
+| *Libur* | *2026-12-30* | *Kerja mandiri* | *Diliburkan karena masa libur akhir tahun; fokus rombak Bab I–III & Slide v1* | *-* | [[Sprint-2-Bab2-Baseline]] |
+| **#2** | 2027-01-06 | Daring / Luring Prodi IF | Review rombakan Bab I–III v1, rasio sitasi ≥70%, & verifikasi PoC `smoke_test.py` | `[ ] Dijadwalkan` | [[Sprint-3-Bab3-Metodologi]] · [[09-Peta-Kode-Code-Walkthrough]] |
+| **#3** | 2027-01-13 | Daring / Luring Prodi IF | Verifikasi revisi final Bab I–III, cek Turnitin ≤25%, `ai-statement.tex`, & Slide Sempro | `[ ] Dijadwalkan` | [[Turnitin-Similarity-Ledger]] · [[Sprint-3-Bab3-Metodologi]] |
+| **#4** | 2027-01-20 *(4/4 & ACC)* | Daring / Luring Prodi IF | Pengesahan syarat **4/4** & tanda tangan Surat Persetujuan Sempro | `[ ] ACC Final` | [[Sprint-4-Final-Sidang]] |
 
 ---
 
@@ -65,9 +65,9 @@ Dokumen ini memantau pemenuhan syarat administratif pendaftaran **Seminar Propos
 - [ ] **Formulir Persetujuan Sempro:** Ditandatangani asli / digital oleh Pembimbing I (*Hafiz Budi Firmansyah, S.Kom., M.Sc., Ph.D.*).
 - [ ] **Halaman Pernyataan Penggunaan AI:** Format resmi Lampiran 2 ITERA terisi lengkap (`chapters/ai-statement.tex`).
 - [ ] **Laporan Similarity Turnitin:** Skor $\le 25\%$ (eksklusi daftar pustaka) dan kutipan langsung $\le 10\%$.
-- [ ] **Transkrip Akademik Resmi:** Mengonfirmasi SKS $\ge 100$ dan IPK $\ge 2.00$.
+- [x] **Transkrip Akademik Resmi:** Mengonfirmasi SKS $\ge 100$ dan IPK $\ge 2.00$.
 - [ ] **Kartu Kendali Bimbingan / Bukti TASYS:** Menunjukkan $\ge 4$ sesi bimbingan tervalidasi.
-- [ ] **Bukti Kehadiran 2x Sempro Mahasiswa Lain:** Sesi #1 (sudah) + Sesi #2 (target selesai $\le$ 18 Jan 2027).
+- [x] **Bukti Kehadiran 2x Sempro Mahasiswa Lain:** Sesi #1 (sudah) + Sesi #2 (target selesai $\le$ 18 Jan 2027).
 - [ ] **Slide Presentasi 10 Menit:** Dokumen slide ringkas (`Slides/01-Sempro/sempro_slides.pdf`, 14–15 slide).
 
 ---

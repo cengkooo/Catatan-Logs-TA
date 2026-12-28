@@ -9,7 +9,7 @@ tags:
   - sidang
 window: "2027-01-19 → 2027-02-28"
 deadline: 2027-01-25
-updated: 2026-12-11
+updated: 2026-12-27
 ---
 
 # 🎓 Sprint S4 & S5 (Fase A): ACC, Daftar Sempro (Max 25 Jan), & Sidang Februari 2027
@@ -29,8 +29,8 @@ updated: 2026-12-11
 
 - [ ] **S4-01** Verifikasi akhir bundel PDF administrasi (`administrasi-ta/out/*.pdf`) & transkrip *(Sel, 19 Jan)*
   - Pastikan judul di seluruh form pendaftaran 100% identik dengan `config/informations.tex` dan `thesis.pdf`.
-- [ ] **S4-02** **Bimbingan #5 (Buffer & Final ACC / TTD)** bersama Pak Hafiz *(Rab, 20 Jan, 14.00–15.30 WIB)*
-  - Pengambilan tanda tangan Surat Persetujuan Sempro dan validasi akhir Kartu Kendali di TASYS.
+- [ ] **S4-02** **Bimbingan #4 (Syarat 4/4 & Final ACC / TTD)** bersama Pak Hafiz *(Rab, 20 Jan, 14.00–15.30 WIB)*
+  - Pengambilan tanda tangan Surat Persetujuan Sempro dan pengesahan bimbingan ke-4 (`4/4`) di TASYS / Kartu Kendali.
 - [ ] **S4-03** **SUBMIT Berkas Pendaftaran Sempro** ke TASYS / Prodi IF *(Kam–Jum, 21–22 Jan — target aman H-3)*
   - Unggah seluruh dokumen wajib: `thesis.pdf` (Bab I–III UNESCO), Surat Persetujuan Sempro, Kartu Kendali ($\ge 4$ bimbingan), Bukti Hadir 2x Sempro, Laporan Turnitin ($\le 25\%$), Pernyataan AI, dan Transkrip Akademik.
 - [ ] **S4-04** Checkpoint konfirmasi status **"Terdaftar / Siap Dijadwalkan"** *(Sen, 25 Jan — HARD DEADLINE)*
@@ -62,7 +62,8 @@ updated: 2026-12-11
 | Tanggal | Jam (WIB) | Tugas Spesifik |
 | :--- | :---: | :--- |
 | **Sel 19 Jan** | `08:30–11:00` | `[TA S4] S4-01:` Verifikasi judul identik semua form & cetak persetujuan |
-| **Rab 20 Jan** | `14:00–15:30` | **`[BIMBINGAN #5 / ACC]` Pengesahan & TTD Pendaftaran Sempro** |
+| **Sel 19 Jan** | `13:00–13:30` | `[BIMBINGAN H-1]` Kirim berkas final & form persetujuan ke Pak Hafiz |
+| **Rab 20 Jan** | `14:00–15:30` | **`[BIMBINGAN #4 / ACC]` Pengesahan TASYS 4/4 & TTD Pendaftaran Sempro** |
 | **Kam 21 Jan** | `08:30–11:00` | `[TA S4] S4-03a:` Finalisasi scan & unggah berkas daftar Sempro |
 | **Jum 22 Jan** | `09:00–11:00` | 🚨 **`[SUBMIT AMAN]` Pendaftaran Sempro ke TASYS / Prodi IF** |
 | **Sen 25 Jan** | `09:00–10:00` | 🚨 **`[HARD DEADLINE]` Batas Akhir Pendaftaran Sempro Semester 8** |
