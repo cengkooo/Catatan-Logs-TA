@@ -1,10 +1,10 @@
 ---
 tier: "Tier 2: Methodological Benchmarks & Audio Similarity"
-title: "Bedah Kritis: Data-Driven Decoding of Russell's Circumplex Model of Affect (Belaref et al., 2024)"
+title: "Bedah Kritis: Data-Driven Decoding of Russell's Circumplex Model of Affect (Belaref et al., 2026)"
 author: "Amdjed Belaref, Samir Sadok, Zineb Noumir, & Renaud Séguier"
-year: 2024
+year: 2026
 citekey: "belaref2024datadriven"
-venue: "Submitted to IEEE Transactions on Affective Computing / arXiv:2406.16843"
+venue: "Submitted to IEEE Transactions on Affective Computing / arXiv:2606.16843v1"
 quartile: "Top-Tier Affective Computing / AI Foundation Models Preprint (Under IEEE Review)"
 dataset: "CoLiTec, TESS (2.800 audio), MSP-Podcast (9.673 speaking turns), & Synthetic Controlled LLM (1.400 phrases)"
 metode: "Transformer Latent Geometry Analysis + Multimodal Audio-Text Cross-Attention Fusion + Zero-Shot Circular Statistics Decoding"
@@ -47,7 +47,7 @@ aliases:
    * Pada tugas pemilahan kategori (*Category Sort Task*), **75% dari 28 kata emosi granular (21 dari 28 istilah)** terpetakan secara presisi dalam deviasi sudut $\Delta \theta < 30^\circ$ terhadap posisi referensi manusia Russell 1980.
    * Emosi valensi positif berenergi tinggi (*Happy, Delighted, Pleased, Glad*) berklaster sangat rapat pada sektor $0^\circ - 45^\circ$, sementara emosi negatif berenergi tinggi (*Angry, Afraid, Alarmed, Distressed*) berkumpul di sektor $90^\circ - 135^\circ$.
 5. **Implikasi:** Struktur dimensi Valence-Arousal bukan sekadar artefak penataan manual manusia pada tahun 1980, melainkan representasi topologis alami (*emergent geometry*) yang tertanam secara intrinsik dalam data audio dan ekspresi emosi manusia.
-* **Acid Test:** Lulus mutlak. Abstrak menyajikan metrik kuantitatif terukur ($\Delta \theta < 30^\circ$ pada 75% istilah, korelasi angular $r > 0,82$).
+* **Acid Test:** Lulus mutlak. Abstrak menyajikan metrik kuantitatif terukur ($\Delta \theta < 30^\circ$ pada 75% istilah / 21 dari 28 kata; presisi konsensus $P_{\text{Russell}} \approx 0,82$ untuk *Contentment*).
 
 ---
 

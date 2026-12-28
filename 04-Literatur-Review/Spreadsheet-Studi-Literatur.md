@@ -148,8 +148,8 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **OPSI EKSTRAKSI FITUR LANJUTAN DI BAB 3. Menjadi acuan pembanding representasi fitur audio modern terhadap fitur konvensional Librosa untuk tahap penyaringan akustik pada playlist.** |
 
 ---
-### 📌 [P-08] Known Music, Unknown Response: Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music (wen2025leakage / arXiv:2510.12345)
-- **Penulis & Tahun:** Wen, B., Zhang, D.-Q., & Tan, T.-P. (2025)
+### 📌 [P-08] Known Music, Unknown Response: Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music (wen2025leakage / arXiv:2610.23063v1)
+- **Penulis & Tahun:** Wen, B., Zhang, D.-Q., & Tan, T.-P. (2026)
 - **Peran / Klaster:** `Dynamic Emotion Forecasting`
 - **Dataset:** `DEAM (1.802 lagu) dan PMEmo (794 lagu)`
 - **Fitur Audio / Input:** `Frame-level mel-spectrogram dan representasi temporal recurrent`
@@ -420,8 +420,8 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **Rujukan otoritatif SOTA untuk formulasi *Boundary Jump Cost* ($\mathcal{BJC}$) pada Bab 2 dan Bab 3.** |
 
 ---
-### 📌 [P-23] Data-Driven Decoding of Russell's Circumplex Model of Affect (belaref2024datadriven / arXiv:2406.16843)
-- **Penulis & Tahun:** Belaref, A., Sadok, S., Noumir, Z., & Séguier, R. (2024)
+### 📌 [P-23] Data-Driven Decoding of Russell's Circumplex Model of Affect (belaref2024datadriven / arXiv:2606.16843v1)
+- **Penulis & Tahun:** Belaref, A., Sadok, S., Noumir, Z., & Séguier, R. (2026)
 - **Peran / Klaster:** `Revalidasi Geometri Sirkumpleks Russell`
 - **Dataset:** `CoLiTec, TESS (2.800 audio), MSP-Podcast (9.673 turns), Synthetic LLM`
 - **Fitur Audio / Input:** `Audio wav2vec 2.0 + Teks RoBERTa Embeddings`
