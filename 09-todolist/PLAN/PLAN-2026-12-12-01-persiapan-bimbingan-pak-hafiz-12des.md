@@ -16,6 +16,7 @@ related_todolist:
   - "[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "GDrive_Sprint_1_Deliverables/"
@@ -26,7 +27,6 @@ related_folders:
   - "google_workspace/"
   - "google_workspace/google_sheets/"
   - "proposal-penelitian-andryano-123140205/"
-  - "proposal-penelitian-andryano-123140205/chapters/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/07-Lembar-Bawaan-Bimbingan-2026-12-12.md"
   - "EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py"
@@ -50,7 +50,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-12]] | Prompt History: [[Prompt-2026-12-12]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-12-02-persiapan-bimbingan-pak-hafiz-12des]]
 > - **Catatan 09-todolist Terkait:** [[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/02-Progress/`, `administrasi-ta/`, `administrasi-ta/out/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/02-Progress/`, `administrasi-ta/`, `administrasi-ta/out/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/07-Lembar-Bawaan-Bimbingan-2026-12-12.md`, `EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py`, `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.pdf`, `administrasi-ta/out/kartu_kendali_bimbingan.pdf`, `google_workspace/google_sheets/sync_semester8_roadmap_sheet.py`, `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex`, `proposal-penelitian-andryano-123140205/thesis.pdf`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

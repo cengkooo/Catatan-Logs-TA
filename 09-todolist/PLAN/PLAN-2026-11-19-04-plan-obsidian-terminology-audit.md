@@ -18,7 +18,6 @@ related_folders:
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "Eksperimen/"
-  - "Eksperimen/Panduan-Pra-Training-DEAM-Baseline-Gaur.md/"
 related_files:
   - "EXPERIMENT/Code/baseline_gaur"
   - "EXPERIMENT/Code/baseline_gaur/traine1.md"
@@ -39,7 +38,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-19]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-19-01-baseline-gaur-ml-paradigm-analysis]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Eksperimen/Panduan-Pra-Training-DEAM-Baseline-Gaur.md/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`
 > - **Berkas Terkait:** `EXPERIMENT/Code/baseline_gaur`, `EXPERIMENT/Code/baseline_gaur/traine1.md`, `EXPERIMENT/Code/baseline_gaur/wandb-set-up.py`, `Eksperimen/Panduan-Pra-Training-DEAM-Baseline-Gaur.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

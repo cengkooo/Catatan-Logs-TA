@@ -17,6 +17,8 @@ related_todolist:
   - "[[14-Task-Generate-Slides-Typst-dari-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/10-Slides/"
+  - "Catatan-Memori/Catatan-Memori-Logs/99-Templates/"
   - "Eksperimen/"
   - "Slides/"
   - "Slides/01-Sempro/"
@@ -46,7 +48,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-20-01-arsitektur-slides-dan-jembatan-memori]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Slides/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/templates/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/10-Slides/`, `Catatan-Memori/Catatan-Memori-Logs/99-Templates/`, `Eksperimen/`, `Slides/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/templates/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/10-Slides/00-Index-Slides-Engine.md`, `Catatan-Memori/Catatan-Memori-Logs/99-Templates/Template-Slide-Bimbingan-Mingguan.md`, `Slides/01-Sempro/run_watch.ps1`, `Slides/01-Sempro/sempro_slides.typ`, `Slides/02-Progress/00-Template-Mingguan/template_mingguan.typ`, `Slides/02-Progress/01-Minggu-01/progres_m01.typ`, `Slides/02-Progress/run_watch.ps1`, `Slides/templates/itera_theme.typ`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

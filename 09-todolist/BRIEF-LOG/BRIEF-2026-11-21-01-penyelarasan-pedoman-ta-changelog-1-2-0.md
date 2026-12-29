@@ -16,6 +16,8 @@ related_todolist:
   - "[[09-Task-Audit-Pedoman-TA-Changelog-1-2-0]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/00-index-panduan-ta.md"
   - "Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/01-kebijakan-ai-dan-integritas.md"
@@ -44,7 +46,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-21]] | Prompt History: [[Prompt-2026-11-21]]
 > - **Pasangan Plan:** [[PLAN-2026-11-21-02-plan-penyelarasan-pedoman-ta-changelog-1-2-0]]
 > - **Catatan 09-todolist Terkait:** [[09-Task-Audit-Pedoman-TA-Changelog-1-2-0]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/00-index-panduan-ta.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/01-kebijakan-ai-dan-integritas.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/02-alur-dan-syarat-sempro.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/03-sidang-akhir-dan-revisi.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/04-format-penulisan-unesco.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/05-luaran-individu-dan-template.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/06-kebijakan-open-data.md`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/dokumen-wajib.md` (+4 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

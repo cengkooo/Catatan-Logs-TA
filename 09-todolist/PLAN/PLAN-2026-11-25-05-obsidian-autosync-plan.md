@@ -17,8 +17,6 @@ related_todolist:
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
   - "scripts/"
-  - "scripts/sync_vault_now.ps1/"
-  - "scripts/watch_vault_git_sync.ps1/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs"
   - "Catatan-Memori/Catatan-Memori-Logs/.obsidian/community-plugins.json"
@@ -38,7 +36,7 @@ tags:
 > - **Sumber Artefak:** `2663438a-1316-467a-8995-db414b924042/obsidian_autosync_plan.md`
 > - **Log Harian:** Daily Log: [[2026-11-25]] | Prompt History: [[Prompt-2026-11-25]]
 > - **Catatan 09-todolist Terkait:** [[01-Phase-01-Bab-1-Pendahuluan]], [[10-Task-Migrasi-Template-UNESCO-Bentuk1]], [[12-Task-Penguatan-Draft-Naskah-dan-Sinkronisasi-LaTeX]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `scripts/`, `scripts/sync_vault_now.ps1/`, `scripts/watch_vault_git_sync.ps1/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/.obsidian/community-plugins.json`, `scripts/sync_vault_now.ps1`, `scripts/watch_vault_git_sync.ps1`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

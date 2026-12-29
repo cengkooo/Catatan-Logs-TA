@@ -17,8 +17,6 @@ related_todolist:
   - "[[07-Task-Setup-Slide-Typst-Touying]]"
 related_folders:
   - "Slides/"
-  - "Slides/components.typ/"
-  - "Slides/slides_sempro.typ/"
 related_files:
   - "Slides/components.typ"
   - "Slides/slides_sempro.typ"
@@ -37,7 +35,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-18]] | Prompt History: [[Prompt-2026-11-18]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-18-02-verifikasi-typst-dan-touying]], [[BRIEF-2026-11-18-03-evaluasi-claude-skill-typst]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]]
-> - **Folder Terkait:** `Slides/`, `Slides/components.typ/`, `Slides/slides_sempro.typ/`
+> - **Folder Terkait:** `Slides/`
 > - **Berkas Terkait:** `Slides/components.typ`, `Slides/slides_sempro.typ`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -14,6 +14,7 @@ related_todolist:
   - "[[01-Phase-01-Bab-1-Pendahuluan]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
 related_files:
@@ -33,7 +34,7 @@ tags:
 > - **Sumber Artefak:** `f2883467-606f-46c9-a5ca-3b72ee4b2bf4/rencana_penguatan_bab1.md`
 > - **Log Harian:** Daily Log: [[2026-11-21]] | Prompt History: [[Prompt-2026-11-21]]
 > - **Catatan 09-todolist Terkait:** [[01-Phase-01-Bab-1-Pendahuluan]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/Rencana-Penguatan-Latar-Belakang-Bukti-Asumsi-Hipotesis.md`, `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -16,8 +16,6 @@ related_todolist:
   - "[[07-Task-Setup-Slide-Typst-Touying]]"
 related_folders:
   - "Slides/"
-  - "Slides/README.md/"
-  - "Slides/main.typ/"
   - "Slides/templates/"
 related_files:
   - "Slides/README.md"
@@ -38,7 +36,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Plan:** [[PLAN-2026-11-20-03-plan-repo-clone-itera-slides]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]]
-> - **Folder Terkait:** `Slides/`, `Slides/README.md/`, `Slides/main.typ/`, `Slides/templates/`
+> - **Folder Terkait:** `Slides/`, `Slides/templates/`
 > - **Berkas Terkait:** `Slides/README.md`, `Slides/main.typ`, `Slides/templates/itera_theme.typ`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

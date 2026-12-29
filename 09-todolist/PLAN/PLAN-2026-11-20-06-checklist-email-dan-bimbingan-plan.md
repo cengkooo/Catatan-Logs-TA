@@ -17,6 +17,7 @@ related_todolist:
   - "[[01-Phase-01-Bab-1-Pendahuluan]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
   - "EXPERIMENT/"
   - "GDrive_Sprint_1_Deliverables/"
   - "referensi/"
@@ -37,7 +38,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-20-03-finalisasi-sprint1-dan-gdrive]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[01-Phase-01-Bab-1-Pendahuluan]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `GDrive_Sprint_1_Deliverables/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `EXPERIMENT/`, `GDrive_Sprint_1_Deliverables/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Notulensi-Bimbingan.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -22,7 +22,6 @@ related_folders:
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
   - "proposal-penelitian-andryano-123140205/config/"
-  - "proposal-penelitian-andryano-123140205/thesis.tex/"
 related_files:
   - "Eksperimen/src/models/proposed_trajectory/proposed_generator.py"
   - "Eksperimen/src/tests/test_baseline.py"
@@ -46,7 +45,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-29]] | Prompt History: [[Prompt-2026-12-29]]
 > - **Pasangan Plan:** [[PLAN-2026-12-29-05-perbaikan-audit-naskah-dan-kode]]
 > - **Catatan 09-todolist Terkait:** [[02-Phase-02-Bab-2-Tinjauan-Pustaka]], [[03-Phase-03-Bab-3-Metodologi-Desain]], [[10-Task-Migrasi-Template-UNESCO-Bentuk1]]
-> - **Folder Terkait:** `Eksperimen/`, `Eksperimen/src/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/config/`, `proposal-penelitian-andryano-123140205/thesis.tex/`
+> - **Folder Terkait:** `Eksperimen/`, `Eksperimen/src/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/config/`
 > - **Berkas Terkait:** `Eksperimen/src/models/proposed_trajectory/proposed_generator.py`, `Eksperimen/src/tests/test_baseline.py`, `proposal-penelitian-andryano-123140205/chapters/appendix.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `proposal-penelitian-andryano-123140205/config/config.sty`, `proposal-penelitian-andryano-123140205/thesis.tex`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

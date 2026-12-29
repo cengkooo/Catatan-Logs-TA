@@ -17,8 +17,8 @@ related_todolist:
   - "[[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "Eksperimen/"
-  - "Eksperimen/.env/"
   - "Eksperimen/code/"
   - "Eksperimen/src/"
 related_files:
@@ -50,7 +50,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-28]] | Prompt History: [[Prompt-2026-12-28]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-28-01-fase1-2-perbaikan-baseline-gaur]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]], [[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/.env/`, `Eksperimen/code/`, `Eksperimen/src/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/src/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur.md`, `Eksperimen/.env`, `Eksperimen/code/analyze_intra_song.py`, `Eksperimen/code/run_baseline.py`, `Eksperimen/code/run_quadrant_batch.py`, `Eksperimen/code/run_trivial_baselines.py`, `Eksperimen/src/configs/params_deam.json`, `Eksperimen/src/data/raw/DEAM` (+5 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

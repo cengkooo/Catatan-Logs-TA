@@ -15,11 +15,9 @@ related_todolist:
   - "[[03-Phase-03-Bab-3-Metodologi-Desain]]"
 related_folders:
   - "EXPERIMENT/"
-  - "EXPERIMENT/listdataset.md/"
   - "Eksperimen/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
-  - "proposal-penelitian-andryano-123140205/references.bib/"
 related_files:
   - "EXPERIMENT/listdataset.md"
   - "proposal-penelitian-andryano-123140205/chapters/chapter-3.tex"
@@ -38,7 +36,7 @@ tags:
 > - **Sumber Artefak:** `de322166-5284-4e41-b4b8-3449b53cf1e0/plan_diagram_alur_komparatif_dan_ablasi.md`
 > - **Log Harian:** Daily Log: [[2026-11-28]] | Prompt History: [[Prompt-2026-11-28]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[03-Phase-03-Bab-3-Metodologi-Desain]]
-> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/listdataset.md/`, `Eksperimen/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/references.bib/`
+> - **Folder Terkait:** `EXPERIMENT/`, `Eksperimen/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
 > - **Berkas Terkait:** `EXPERIMENT/listdataset.md`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `proposal-penelitian-andryano-123140205/references.bib`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

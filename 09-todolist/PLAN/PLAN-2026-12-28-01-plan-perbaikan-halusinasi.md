@@ -23,7 +23,6 @@ related_folders:
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
   - "proposal-penelitian-andryano-123140205/markdown/"
-  - "proposal-penelitian-andryano-123140205/references.bib/"
   - "referensi/"
 related_files:
   - "Eksperimen/code/analyze_intra_song.py"
@@ -49,7 +48,7 @@ tags:
 > - **Sumber Artefak:** `afe77216-6298-4378-b2a3-f95015c91bb0/plan_perbaikan_halusinasi.md`
 > - **Log Harian:** Daily Log: [[2026-12-28]] | Prompt History: [[Prompt-2026-12-28]]
 > - **Catatan 09-todolist Terkait:** [[17-PLAN-FIX-REFERENCES]], [[01-Phase-01-Bab-1-Pendahuluan]]
-> - **Folder Terkait:** `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/docs/`, `Eksperimen/results/`, `Slides/`, `Slides/02-Progress/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/markdown/`, `proposal-penelitian-andryano-123140205/references.bib/`, `referensi/`
+> - **Folder Terkait:** `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/docs/`, `Eksperimen/results/`, `Slides/`, `Slides/02-Progress/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/markdown/`, `referensi/`
 > - **Berkas Terkait:** `Eksperimen/code/analyze_intra_song.py`, `Eksperimen/docs/PENJELASAN_KODE_DAN_GAP.md`, `Eksperimen/results/tables/deam_intra_song_stats.json`, `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.typ`, `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `proposal-penelitian-andryano-123140205/markdown/draftCHAPTER1.md` (+1 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

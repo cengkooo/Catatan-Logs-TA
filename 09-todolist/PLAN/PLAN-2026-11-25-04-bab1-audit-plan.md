@@ -16,6 +16,7 @@ related_todolist:
   - "[[12-Task-Penguatan-Draft-Naskah-dan-Sinkronisasi-LaTeX]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "proposal-penelitian-andryano-123140205/"
@@ -43,7 +44,7 @@ tags:
 > - **Sumber Artefak:** `2663438a-1316-467a-8995-db414b924042/bab1_audit_plan.md`
 > - **Log Harian:** Daily Log: [[2026-11-25]] | Prompt History: [[Prompt-2026-11-25]]
 > - **Catatan 09-todolist Terkait:** [[01-Phase-01-Bab-1-Pendahuluan]], [[10-Task-Migrasi-Template-UNESCO-Bentuk1]], [[12-Task-Penguatan-Draft-Naskah-dan-Sinkronisasi-LaTeX]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`, `referensi/jurnal/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`, `referensi/jurnal/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/02-Skenario-Dual-Evaluation-User-Study/Bab-1-Pendahuluan.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/02-Skenario-Dual-Evaluation-User-Study/Bab-3-Metodologi.md`, `EXPERIMENT/Code/baseline_gaur/src/metrics.py`, `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `referensi/jurnal`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

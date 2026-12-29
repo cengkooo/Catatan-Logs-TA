@@ -21,17 +21,15 @@ related_todolist:
   - "[[04-Phase-04-Coding-Eksperimen-DEAM]]"
 related_folders:
   - "EXPERIMENT/"
-  - "EXPERIMENT/.env.example/"
-  - "EXPERIMENT/.env/"
-  - "EXPERIMENT/.gitattributes/"
-  - "EXPERIMENT/.gitignore/"
-  - "EXPERIMENT/AGENTS.md/"
-  - "EXPERIMENT/CHANGELOG.md/"
-  - "EXPERIMENT/ENVIRONMENT.md/"
-  - "EXPERIMENT/LOGBOOK.md/"
-  - "EXPERIMENT/PLAN-ENVIRONMENT.md/"
-  - "EXPERIMENT/README.md/"
   - "EXPERIMENT/results/"
+  - "Eksperimen/"
+  - "Eksperimen/src/"
+  - "Slides/"
+  - "Slides/scripts/"
+  - "proposal-penelitian-andryano-123140205/"
+  - "proposal-penelitian-andryano-123140205/chapters/"
+  - "referensi/"
+  - "scripts/"
 related_files:
   - "EXPERIMENT/.env"
   - "EXPERIMENT/.env.example"
@@ -63,7 +61,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-27]] | Prompt History: [[Prompt-2026-12-27]]
 > - **Pasangan Plan:** [[PLAN-2026-12-27-01-reschedule-plan-2026-12-28]], [[PLAN-2026-12-27-02-implementation-plan-env]], [[PLAN-2026-12-27-03-implementation-plan-env-doc]], [[PLAN-2026-12-27-04-implementation-plan-experiment-tree]], [[PLAN-2026-12-27-05-implementation-plan-prep-tomorrow]], [[PLAN-2026-12-27-06-implementation-plan-notebooks-readme]]
 > - **Catatan 09-todolist Terkait:** [[04-Phase-04-Coding-Eksperimen-DEAM]]
-> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/.env.example/`, `EXPERIMENT/.env/`, `EXPERIMENT/.gitattributes/`, `EXPERIMENT/.gitignore/`, `EXPERIMENT/AGENTS.md/`, `EXPERIMENT/CHANGELOG.md/`, `EXPERIMENT/ENVIRONMENT.md/`, `EXPERIMENT/LOGBOOK.md/`, `EXPERIMENT/PLAN-ENVIRONMENT.md/`, `EXPERIMENT/README.md/`, `EXPERIMENT/results/`
+> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/results/`, `Eksperimen/`, `Eksperimen/src/`, `Slides/`, `Slides/scripts/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`, `scripts/`
 > - **Berkas Terkait:** `EXPERIMENT/.env`, `EXPERIMENT/.env.example`, `EXPERIMENT/.gitattributes`, `EXPERIMENT/.gitignore`, `EXPERIMENT/AGENTS.md`, `EXPERIMENT/CHANGELOG.md`, `EXPERIMENT/ENVIRONMENT.md`, `EXPERIMENT/LOGBOOK.md` (+7 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

@@ -19,12 +19,10 @@ related_todolist:
   - "[[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "EXPERIMENT/"
   - "Eksperimen/"
-  - "Eksperimen/CHANGELOG.md/"
-  - "Eksperimen/README.md/"
   - "Eksperimen/code/"
-  - "Eksperimen/pyproject.toml/"
   - "Eksperimen/results/"
   - "Eksperimen/src/"
 related_files:
@@ -61,7 +59,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-29]] | Prompt History: [[Prompt-2026-12-29]]
 > - **Pasangan Plan:** [[PLAN-2026-12-29-01-perbaikan-setup-env-wandb-colab-runner]], [[PLAN-2026-12-29-02-gaur-parity-audit-and-plan]], [[PLAN-2026-12-29-03-gaur-results-breakdown-plan]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]], [[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `Eksperimen/`, `Eksperimen/CHANGELOG.md/`, `Eksperimen/README.md/`, `Eksperimen/code/`, `Eksperimen/pyproject.toml/`, `Eksperimen/results/`, `Eksperimen/src/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `EXPERIMENT/`, `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/results/`, `Eksperimen/src/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/03-Replikasi-Baseline-KNN-Gaur.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/06-Log-Training-Baseline-Gaur.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/11-Log-Replikasi-Murni-Gaur-DMDD.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/README.md`, `Eksperimen/CHANGELOG.md`, `Eksperimen/README.md`, `Eksperimen/code/analyze_dmdd.py`, `Eksperimen/code/run_baseline.py` (+10 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

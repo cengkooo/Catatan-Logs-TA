@@ -21,7 +21,6 @@ related_todolist:
 related_folders:
   - "Slides/"
   - "Slides/02-Progress/"
-  - "Slides/metadata.toml/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
   - "proposal-penelitian-andryano-123140205/config/"
@@ -45,7 +44,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-26]] | Prompt History: [[Prompt-2026-11-26]]
 > - **Pasangan Plan:** [[PLAN-2026-11-26-19-plan-sync-bab1-dan-slides]], [[PLAN-2026-11-26-20-plan-gdrive-links-slides]], [[PLAN-2026-11-26-21-plan-email-bimbingan-pak-hafiz]], [[PLAN-2026-11-26-22-plan-highlight-links-slides]]
 > - **Catatan 09-todolist Terkait:** [[14-Task-Generate-Slides-Typst-dari-Naskah]], [[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]
-> - **Folder Terkait:** `Slides/`, `Slides/02-Progress/`, `Slides/metadata.toml/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/config/`
+> - **Folder Terkait:** `Slides/`, `Slides/02-Progress/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/config/`
 > - **Berkas Terkait:** `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.typ`, `Slides/metadata.toml`, `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex`, `proposal-penelitian-andryano-123140205/config/informations.tex`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

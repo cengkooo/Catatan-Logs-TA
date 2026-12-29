@@ -13,9 +13,8 @@ paired_artifacts:
   - "[[BRIEF-2026-11-19-02-perapian-vault-obsidian]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
   - "Eksperimen/"
-  - "Eksperimen/1_TRAIN_BASELINE.md/"
-  - "Eksperimen/Panduan-Validasi-dan-Testing-Baseline-Gaur.md/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs"
   - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md"
@@ -43,7 +42,7 @@ tags:
 > - **Sumber Artefak:** `d3cd2b8d-cdb5-43ef-aaa4-950f6565df44/plan_merapikan_obsidian.md`
 > - **Log Harian:** Daily Log: [[2026-11-19]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-19-02-perapian-vault-obsidian]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/1_TRAIN_BASELINE.md/`, `Eksperimen/Panduan-Validasi-dan-Testing-Baseline-Gaur.md/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Eksperimen/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Catatan-Memori/Catatan-Memori-Logs/1_TRAIN_BASELINE.md`, `Catatan-Memori/Catatan-Memori-Logs/3_PANDUAN_TERMINOLOGI_SEMPRO.md`, `Catatan-Memori/Catatan-Memori-Logs/4_BLUEPRINT_ARAH_PENELITIAN_TA.md`, `Catatan-Memori/Catatan-Memori-Logs/EMERGENCY-SEMPRO.md`, `Catatan-Memori/Catatan-Memori-Logs/Welcome.md`, `Catatan-Memori/Catatan-Memori-Logs/obsidian-connect-google.md` (+4 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

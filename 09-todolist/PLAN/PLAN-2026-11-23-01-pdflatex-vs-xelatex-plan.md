@@ -15,9 +15,6 @@ related_todolist:
 related_folders:
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/config/"
-  - "proposal-penelitian-andryano-123140205/laporan-ta.tex/"
-  - "proposal-penelitian-andryano-123140205/thesis.pdf/"
-  - "proposal-penelitian-andryano-123140205/thesis.tex/"
   - "referensi/"
 related_files:
   - "proposal-penelitian-andryano-123140205/config/config.sty"
@@ -38,7 +35,7 @@ tags:
 > - **Sumber Artefak:** `cd0e0e28-b041-4964-923e-1158c0edc102/pdflatex_vs_xelatex_plan.md`
 > - **Log Harian:** Daily Log: [[2026-11-23]] | Prompt History: [[Prompt-2026-11-23]]
 > - **Catatan 09-todolist Terkait:** [[10-Task-Migrasi-Template-UNESCO-Bentuk1]]
-> - **Folder Terkait:** `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/config/`, `proposal-penelitian-andryano-123140205/laporan-ta.tex/`, `proposal-penelitian-andryano-123140205/thesis.pdf/`, `proposal-penelitian-andryano-123140205/thesis.tex/`, `referensi/`
+> - **Folder Terkait:** `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/config/`, `referensi/`
 > - **Berkas Terkait:** `proposal-penelitian-andryano-123140205/config/config.sty`, `proposal-penelitian-andryano-123140205/laporan-ta.tex`, `proposal-penelitian-andryano-123140205/thesis.pdf`, `proposal-penelitian-andryano-123140205/thesis.tex`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

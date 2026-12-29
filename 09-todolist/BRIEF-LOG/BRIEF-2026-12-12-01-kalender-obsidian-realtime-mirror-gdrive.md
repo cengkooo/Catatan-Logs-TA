@@ -14,9 +14,8 @@ paired_artifacts:
   - "[[PLAN-2026-12-11-03-reschedule-gcalendar-semester8-sprint1-6]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
   - "scripts/"
-  - "scripts/sync_obsidian_calendar.py/"
-  - "scripts/watch_calendar_realtime.ps1/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/.obsidian/plugins/obsidian-full-calendar/data.json"
   - "Catatan-Memori/Catatan-Memori-Logs/.obsidian/plugins/obsidian-shellcommands/data.json"
@@ -37,7 +36,7 @@ tags:
 > - **Sumber Artefak:** `c285d13d-380b-4879-b3e8-806496d2d8d4/walkthrough.md`
 > - **Log Harian:** Daily Log: [[2026-12-12]] | Prompt History: [[Prompt-2026-12-12]]
 > - **Pasangan Plan:** [[PLAN-2026-12-11-03-reschedule-gcalendar-semester8-sprint1-6]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `scripts/`, `scripts/sync_obsidian_calendar.py/`, `scripts/watch_calendar_realtime.ps1/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/.obsidian/plugins/obsidian-full-calendar/data.json`, `Catatan-Memori/Catatan-Memori-Logs/.obsidian/plugins/obsidian-shellcommands/data.json`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/obsidian-connect-google.md`, `scripts/sync_obsidian_calendar.py`, `scripts/watch_calendar_realtime.ps1`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

@@ -17,17 +17,17 @@ related_todolist:
   - "[[14-Task-Generate-Slides-Typst-dari-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/10-Slides/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "Eksperimen/"
-  - "Eksperimen/1_TRAIN_BASELINE.md/"
   - "Slides/"
-  - "Slides/00-Index-Slides-Engine.md/"
   - "Slides/01-Sempro/"
   - "Slides/02-Progress/"
   - "Slides/assets/"
   - "Slides/scripts/"
   - "Slides/templates/"
+  - "scripts/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/10-Slides/00-Index-Slides-Engine.md"
   - "Catatan-Memori/Catatan-Memori-Logs/10-Slides/02-Master-Blueprint-Slide-Sempro.md"
@@ -55,7 +55,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-20-01-arsitektur-slides-dan-jembatan-memori]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Eksperimen/1_TRAIN_BASELINE.md/`, `Slides/`, `Slides/00-Index-Slides-Engine.md/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/assets/`, `Slides/scripts/`, `Slides/templates/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/10-Slides/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Slides/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/assets/`, `Slides/scripts/`, `Slides/templates/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/10-Slides/00-Index-Slides-Engine.md`, `Catatan-Memori/Catatan-Memori-Logs/10-Slides/02-Master-Blueprint-Slide-Sempro.md`, `EXPERIMENT/Code`, `EXPERIMENT/Code/baseline_gaur/src/stage1_knn.py`, `Eksperimen/1_TRAIN_BASELINE.md`, `Slides/00-Index-Slides-Engine.md`, `Slides/01-Sempro/sempro_slides.typ`, `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.typ` (+3 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

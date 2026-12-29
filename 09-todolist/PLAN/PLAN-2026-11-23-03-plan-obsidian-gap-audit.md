@@ -14,9 +14,9 @@ paired_artifacts:
   - "[[BRIEF-2026-11-23-01-penguatan-vault-dan-catatan-belajar]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
   - "EXPERIMENT/"
   - "Eksperimen/"
-  - "Eksperimen/Peta-Kode-Code-Walkthrough.md/"
   - "proposal-penelitian-andryano-123140205/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs"
@@ -36,7 +36,7 @@ tags:
 > - **Sumber Artefak:** `fd0d3198-3357-42fe-86ff-13188d5b68de/plan_obsidian_gap_audit.md`
 > - **Log Harian:** Daily Log: [[2026-11-23]] | Prompt History: [[Prompt-2026-11-23]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-23-01-penguatan-vault-dan-catatan-belajar]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `Eksperimen/`, `Eksperimen/Peta-Kode-Code-Walkthrough.md/`, `proposal-penelitian-andryano-123140205/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `EXPERIMENT/`, `Eksperimen/`, `proposal-penelitian-andryano-123140205/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Eksperimen/Peta-Kode-Code-Walkthrough.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -24,6 +24,10 @@ related_todolist:
   - "[[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
+  - "Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
   - "Eksperimen/"
   - "Slides/"
 related_files:
@@ -47,7 +51,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-24]] | Prompt History: [[Prompt-2026-11-24]]
 > - **Pasangan Plan:** [[PLAN-2026-11-24-01-daily-plan-2026-11-24]], [[PLAN-2026-11-24-02-plan-integrasi-user-listening-study]], [[PLAN-2026-11-24-03-skenario-kuesioner-evaluasi-pengguna]], [[PLAN-2026-11-24-04-plan-troubleshooting-git-obsidian]], [[PLAN-2026-11-24-05-plan-reorganize-eksperimen-chronological]], [[PLAN-2026-11-24-06-plan-reorganize-todolist-panduan-bimbingan]], [[PLAN-2026-11-24-07-plan-rekomendasi-paper-sitasi-russell-mood-arc]], [[PLAN-2026-11-24-08-plan-modernisasi-sitasi-russell-1980]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Slides/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Eksperimen/`, `Slides/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

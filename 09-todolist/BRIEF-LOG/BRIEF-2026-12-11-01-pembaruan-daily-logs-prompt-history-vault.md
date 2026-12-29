@@ -14,6 +14,9 @@ paired_artifacts:
   - "[[PLAN-2026-12-11-01-pembaruan-daily-logs-prompt-history-vault]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
+  - "Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/08-Prompt-History/"
   - "Slides/"
   - "Slides/02-Progress/"
   - "referensi/"
@@ -41,7 +44,7 @@ tags:
 > - **Sumber Artefak:** `7040e10b-88d1-4916-90de-544e03aa59c5/walkthrough.md`
 > - **Log Harian:** Daily Log: [[2026-12-11]] | Prompt History: [[Prompt-2026-12-11]]
 > - **Pasangan Plan:** [[PLAN-2026-12-11-01-pembaruan-daily-logs-prompt-history-vault]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Slides/`, `Slides/02-Progress/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/08-Prompt-History/`, `Slides/`, `Slides/02-Progress/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-12-01.md`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-12-04.md`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-12-11.md`, `Catatan-Memori/Catatan-Memori-Logs/08-Prompt-History/Prompt-2026-12-01.md`, `Catatan-Memori/Catatan-Memori-Logs/08-Prompt-History/Prompt-2026-12-04.md`, `Catatan-Memori/Catatan-Memori-Logs/08-Prompt-History/Prompt-2026-12-11.md` (+1 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

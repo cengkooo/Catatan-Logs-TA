@@ -15,6 +15,8 @@ related_todolist:
   - "[[17-PLAN-FIX-REFERENCES]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
+  - "Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/"
   - "Eksperimen/"
   - "referensi/"
   - "referensi/XX_/"
@@ -40,7 +42,7 @@ tags:
 > - **Sumber Artefak:** `c272900f-0006-463c-8938-abb96569cc6d/plan_highlight_referensi_pdfcraft.md`
 > - **Log Harian:** Daily Log: [[2026-12-28]] | Prompt History: [[Prompt-2026-12-28]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[17-PLAN-FIX-REFERENCES]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `referensi/`, `referensi/XX_/`, `referensi/highlighted_bongkar/`, `referensi/jurnal/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/`, `Eksperimen/`, `referensi/`, `referensi/XX_/`, `referensi/highlighted_bongkar/`, `referensi/jurnal/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/09-todolist/17-PLAN-FIX-REFERENCES.md`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/07-Tutorial-Bedah-Paper.md`, `referensi/XX_`, `referensi/highlighted_bongkar/_ringkasan/Ringkasan_Batch_`, `referensi/jurnal`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

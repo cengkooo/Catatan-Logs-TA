@@ -18,14 +18,11 @@ related_todolist:
   - "[[10-Task-Migrasi-Template-UNESCO-Bentuk1]]"
 related_folders:
   - "Eksperimen/"
-  - "Eksperimen/AGENTS.md/"
   - "Eksperimen/docs/"
   - "Eksperimen/src/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
   - "proposal-penelitian-andryano-123140205/config/"
-  - "proposal-penelitian-andryano-123140205/thesis.pdf/"
-  - "proposal-penelitian-andryano-123140205/thesis.tex/"
 related_files:
   - "Eksperimen/AGENTS.md"
   - "Eksperimen/docs/baseline_gaur_README.md"
@@ -52,7 +49,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-29]] | Prompt History: [[Prompt-2026-12-29]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-29-03-perbaikan-audit-naskah-dan-kode]]
 > - **Catatan 09-todolist Terkait:** [[02-Phase-02-Bab-2-Tinjauan-Pustaka]], [[03-Phase-03-Bab-3-Metodologi-Desain]], [[10-Task-Migrasi-Template-UNESCO-Bentuk1]]
-> - **Folder Terkait:** `Eksperimen/`, `Eksperimen/AGENTS.md/`, `Eksperimen/docs/`, `Eksperimen/src/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/config/`, `proposal-penelitian-andryano-123140205/thesis.pdf/`, `proposal-penelitian-andryano-123140205/thesis.tex/`
+> - **Folder Terkait:** `Eksperimen/`, `Eksperimen/docs/`, `Eksperimen/src/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/config/`
 > - **Berkas Terkait:** `Eksperimen/AGENTS.md`, `Eksperimen/docs/baseline_gaur_README.md`, `Eksperimen/src/models/proposed_trajectory/proposed_generator.py`, `Eksperimen/src/tests/test_baseline.py`, `proposal-penelitian-andryano-123140205/chapters/appendix.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `proposal-penelitian-andryano-123140205/config/config.sty` (+2 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

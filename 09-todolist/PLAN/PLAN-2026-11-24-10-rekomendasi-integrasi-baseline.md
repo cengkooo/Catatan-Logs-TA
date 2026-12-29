@@ -17,6 +17,7 @@ related_todolist:
   - "[[06-Task-Baseline-KNN-Gaur]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs"
   - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/01-Skenario-Murni-Komputasional/Bab-3-Metodologi.md"
@@ -36,7 +37,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-24]] | Prompt History: [[Prompt-2026-11-24]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-24-05-integrasi-hasil-baseline-gaur-bab3]]
 > - **Catatan 09-todolist Terkait:** [[03-Phase-03-Bab-3-Metodologi-Desain]], [[06-Task-Baseline-KNN-Gaur]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/01-Skenario-Murni-Komputasional/Bab-3-Metodologi.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/02-Skenario-Dual-Evaluation-User-Study/Bab-3-Metodologi.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

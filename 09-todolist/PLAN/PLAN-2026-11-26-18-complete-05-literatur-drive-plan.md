@@ -17,7 +17,6 @@ related_todolist:
   - "[[14-Task-Generate-Slides-Typst-dari-Naskah]]"
 related_folders:
   - "google_workspace/"
-  - "google_workspace/sync_drive_structure.py/"
   - "referensi/"
 related_files:
   - "google_workspace/sync_drive_structure.py"
@@ -36,7 +35,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-26]] | Prompt History: [[Prompt-2026-11-26]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-26-01-penyelarasan-progres-m01-dan-chapter1]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `google_workspace/`, `google_workspace/sync_drive_structure.py/`, `referensi/`
+> - **Folder Terkait:** `google_workspace/`, `referensi/`
 > - **Berkas Terkait:** `google_workspace/sync_drive_structure.py`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

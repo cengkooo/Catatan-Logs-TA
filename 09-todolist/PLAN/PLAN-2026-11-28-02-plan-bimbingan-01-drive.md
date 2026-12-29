@@ -16,9 +16,7 @@ related_todolist:
 related_folders:
   - "GDrive_Sprint_1_Deliverables/"
   - "google_workspace/"
-  - "google_workspace/connect_workspace.py/"
   - "google_workspace/core/"
-  - "google_workspace/token.json/"
 related_files:
   - "google_workspace/connect_workspace.py"
   - "google_workspace/core/drive_client.py"
@@ -37,7 +35,7 @@ tags:
 > - **Sumber Artefak:** `de322166-5284-4e41-b4b8-3449b53cf1e0/plan_bimbingan_01_drive.md`
 > - **Log Harian:** Daily Log: [[2026-11-28]] | Prompt History: [[Prompt-2026-11-28]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[03-Phase-03-Bab-3-Metodologi-Desain]]
-> - **Folder Terkait:** `GDrive_Sprint_1_Deliverables/`, `google_workspace/`, `google_workspace/connect_workspace.py/`, `google_workspace/core/`, `google_workspace/token.json/`
+> - **Folder Terkait:** `GDrive_Sprint_1_Deliverables/`, `google_workspace/`, `google_workspace/core/`
 > - **Berkas Terkait:** `google_workspace/connect_workspace.py`, `google_workspace/core/drive_client.py`, `google_workspace/token.json`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

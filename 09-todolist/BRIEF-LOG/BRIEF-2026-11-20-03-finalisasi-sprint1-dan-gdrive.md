@@ -22,6 +22,11 @@ related_todolist:
   - "[[01-Phase-01-Bab-1-Pendahuluan]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
+  - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/"
+  - "Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "GDrive_Sprint_1_Deliverables/"
@@ -48,7 +53,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Plan:** [[PLAN-2026-11-20-04-sprint1-completion-plan]], [[PLAN-2026-11-20-05-gdrive-obsidian-proposal-sync-architecture-plan]], [[PLAN-2026-11-20-06-checklist-email-dan-bimbingan-plan]], [[PLAN-2026-11-20-07-portal-dosen-subfolder-bimbingan-plan]], [[PLAN-2026-11-20-08-roadmap-next-tasks-plan]], [[PLAN-2026-11-20-09-rencana-penguatan-latar-belakang-dan-catatan-obsidian-plan]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[01-Phase-01-Bab-1-Pendahuluan]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-1-Bab1-EDA.md`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-11-20.md`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/Rencana-Penguatan-Latar-Belakang-Bukti-Asumsi-Hipotesis.md`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/fix_gdrive.md`, `EXPERIMENT/Code/baseline_gaur/analyze_intra_song_dynamics.py`, `EXPERIMENT/Code/baseline_gaur/experiments/results/deam_intra_song_stats.json`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

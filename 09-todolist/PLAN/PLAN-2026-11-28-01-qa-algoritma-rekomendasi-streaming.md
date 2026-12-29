@@ -14,6 +14,7 @@ paired_artifacts:
   - "[[BRIEF-2026-11-28-01-qa-algoritma-rekomendasi-streaming]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/"
   - "referensi/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/04-Tanya-Jawab/QA-Algoritma-Rekomendasi-Platform-Streaming.md"
@@ -31,7 +32,7 @@ tags:
 > - **Sumber Artefak:** `ba7a0765-f498-4b38-93e8-89da4f4ebe84/implementation_plan.md`
 > - **Log Harian:** Daily Log: [[2026-11-28]] | Prompt History: [[Prompt-2026-11-28]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-28-01-qa-algoritma-rekomendasi-streaming]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/04-Tanya-Jawab/QA-Algoritma-Rekomendasi-Platform-Streaming.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

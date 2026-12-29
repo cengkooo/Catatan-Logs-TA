@@ -18,9 +18,6 @@ related_todolist:
   - "[[07-Task-Setup-Slide-Typst-Touying]]"
 related_folders:
   - "Slides/"
-  - "Slides/run_watch.ps1/"
-  - "Slides/test_basic.typ/"
-  - "Slides/test_slides.typ/"
 related_files:
   - "Slides/run_watch.ps1"
   - "Slides/test_basic.typ"
@@ -40,7 +37,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-18]] | Prompt History: [[Prompt-2026-11-18]]
 > - **Pasangan Plan:** [[PLAN-2026-11-18-02-plan-automasi-presentasi-sempro]], [[PLAN-2026-11-18-03-plan-install-typst-touying]], [[PLAN-2026-11-18-04-plan-anti-slop-typst-skill]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]]
-> - **Folder Terkait:** `Slides/`, `Slides/run_watch.ps1/`, `Slides/test_basic.typ/`, `Slides/test_slides.typ/`
+> - **Folder Terkait:** `Slides/`
 > - **Berkas Terkait:** `Slides/run_watch.ps1`, `Slides/test_basic.typ`, `Slides/test_slides.typ`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

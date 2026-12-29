@@ -16,6 +16,8 @@ related_todolist:
   - "[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "GDrive_Sprint_1_Deliverables/"
@@ -23,8 +25,6 @@ related_folders:
   - "google_workspace/google_sheets/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
-  - "proposal-penelitian-andryano-123140205/references.bib/"
-  - "proposal-penelitian-andryano-123140205/thesis.pdf/"
   - "referensi/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Kalender-Blok-Semester-8.md"
@@ -53,7 +53,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-12]] | Prompt History: [[Prompt-2026-12-12]]
 > - **Pasangan Plan:** [[PLAN-2026-12-12-01-persiapan-bimbingan-pak-hafiz-12des]]
 > - **Catatan 09-todolist Terkait:** [[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/references.bib/`, `proposal-penelitian-andryano-123140205/thesis.pdf/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Kalender-Blok-Semester-8.md`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/07-Lembar-Bawaan-Bimbingan-2026-12-12.md`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar_Ringkas_Bimbingan_2026-12-12.pdf`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar_Ringkas_Bimbingan_2026-12-12.typ`, `EXPERIMENT/Code/baseline_gaur/experiments/results/deam_intra_song_stats.json`, `EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py`, `google_workspace/google_sheets/overhaul_sempro_spreadsheet.py`, `google_workspace/google_sheets/sync_semester8_roadmap_sheet.py` (+3 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

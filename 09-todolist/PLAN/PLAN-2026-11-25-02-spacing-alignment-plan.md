@@ -17,7 +17,6 @@ related_todolist:
 related_folders:
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/config/"
-  - "proposal-penelitian-andryano-123140205/thesis.pdf/"
 related_files:
   - "proposal-penelitian-andryano-123140205/config/config.sty"
   - "proposal-penelitian-andryano-123140205/thesis.pdf"
@@ -35,7 +34,7 @@ tags:
 > - **Sumber Artefak:** `2663438a-1316-467a-8995-db414b924042/spacing_alignment_plan.md`
 > - **Log Harian:** Daily Log: [[2026-11-25]] | Prompt History: [[Prompt-2026-11-25]]
 > - **Catatan 09-todolist Terkait:** [[01-Phase-01-Bab-1-Pendahuluan]], [[10-Task-Migrasi-Template-UNESCO-Bentuk1]], [[12-Task-Penguatan-Draft-Naskah-dan-Sinkronisasi-LaTeX]]
-> - **Folder Terkait:** `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/config/`, `proposal-penelitian-andryano-123140205/thesis.pdf/`
+> - **Folder Terkait:** `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/config/`
 > - **Berkas Terkait:** `proposal-penelitian-andryano-123140205/config/config.sty`, `proposal-penelitian-andryano-123140205/thesis.pdf`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -14,13 +14,13 @@ related_todolist:
   - "[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "GDrive_Sprint_1_Deliverables/"
   - "administrasi-ta/"
   - "administrasi-ta/out/"
   - "proposal-penelitian-andryano-123140205/"
-  - "proposal-penelitian-andryano-123140205/thesis.pdf/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/06-Agenda-Pertemuan-Pak-Hafiz-2026-12-12.md"
   - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar_Ringkas_Bimbingan_2026-12-12.pdf"
@@ -42,7 +42,7 @@ tags:
 > - **Sumber Artefak:** `3e1c3f91-84a6-4c31-9919-6b67a1153bd1/checklist-dokumen-bimbingan-pak-hafiz.md`
 > - **Log Harian:** Daily Log: [[2026-12-12]] | Prompt History: [[Prompt-2026-12-12]]
 > - **Catatan 09-todolist Terkait:** [[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`, `administrasi-ta/`, `administrasi-ta/out/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/thesis.pdf/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `GDrive_Sprint_1_Deliverables/`, `administrasi-ta/`, `administrasi-ta/out/`, `proposal-penelitian-andryano-123140205/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/06-Agenda-Pertemuan-Pak-Hafiz-2026-12-12.md`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar_Ringkas_Bimbingan_2026-12-12.pdf`, `EXPERIMENT/Code/baseline_gaur/experiments/baseline_deam_traversal_plot.png`, `EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py`, `administrasi-ta/out/kartu_kendali_bimbingan.pdf`, `proposal-penelitian-andryano-123140205/thesis.pdf`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

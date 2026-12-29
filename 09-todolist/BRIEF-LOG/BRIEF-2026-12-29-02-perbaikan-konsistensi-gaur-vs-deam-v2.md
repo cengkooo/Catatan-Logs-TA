@@ -18,6 +18,9 @@ related_todolist:
   - "[[03-Phase-03-Bab-3-Metodologi-Desain]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/"
+  - "Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "Eksperimen/"
   - "Eksperimen/results/"
   - "Slides/"
@@ -26,9 +29,6 @@ related_folders:
   - "google_workspace/google_sheets/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
-  - "proposal-penelitian-andryano-123140205/references.bib/"
-  - "referensi/"
-  - "scripts/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md"
   - "Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/Rencana-Penguatan-Latar-Belakang-Bukti-Asumsi-Hipotesis.md"
@@ -54,7 +54,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-29]] | Prompt History: [[Prompt-2026-12-29]]
 > - **Pasangan Plan:** [[PLAN-2026-12-29-04-perbaikan-konsistensi-gaur-vs-deam-v2]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]], [[01-Phase-01-Bab-1-Pendahuluan]], [[03-Phase-03-Bab-3-Metodologi-Desain]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/results/`, `Slides/`, `Slides/02-Progress/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/references.bib/`, `referensi/`, `scripts/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/`, `Eksperimen/results/`, `Slides/`, `Slides/02-Progress/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/Rencana-Penguatan-Latar-Belakang-Bukti-Asumsi-Hipotesis.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/12-Bedah-Hasil-Replikasi-Gaur-2023.md`, `Eksperimen/results/tables/deam_intra_song_stats.json`, `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.typ`, `google_workspace/google_sheets/overhaul_sempro_spreadsheet.py`, `proposal-penelitian-andryano-123140205/chapters/chapter-1.tex`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex` (+1 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

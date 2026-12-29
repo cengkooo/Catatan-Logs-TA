@@ -16,10 +16,6 @@ related_todolist:
   - "[[04-Phase-04-Coding-Eksperimen-DEAM]]"
 related_folders:
   - "EXPERIMENT/"
-  - "EXPERIMENT/.env.example/"
-  - "EXPERIMENT/.env/"
-  - "EXPERIMENT/.gitattributes/"
-  - "EXPERIMENT/ENVIRONMENT.md/"
 related_files:
   - "EXPERIMENT/.env"
   - "EXPERIMENT/.env.example"
@@ -40,7 +36,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-27]] | Prompt History: [[Prompt-2026-12-27]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-27-01-setup-env-redmibook-cpu-dan-eksperimen]]
 > - **Catatan 09-todolist Terkait:** [[04-Phase-04-Coding-Eksperimen-DEAM]]
-> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/.env.example/`, `EXPERIMENT/.env/`, `EXPERIMENT/.gitattributes/`, `EXPERIMENT/ENVIRONMENT.md/`
+> - **Folder Terkait:** `EXPERIMENT/`
 > - **Berkas Terkait:** `EXPERIMENT/.env`, `EXPERIMENT/.env.example`, `EXPERIMENT/.gitattributes`, `EXPERIMENT/ENVIRONMENT.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

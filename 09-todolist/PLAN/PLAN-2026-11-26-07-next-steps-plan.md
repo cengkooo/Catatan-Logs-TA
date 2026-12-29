@@ -17,11 +17,12 @@ related_todolist:
   - "[[14-Task-Generate-Slides-Typst-dari-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
   - "Eksperimen/"
   - "Eksperimen/Alur-/"
   - "Slides/"
   - "Slides/01-Sempro/"
-  - "Slides/metadata.toml/"
   - "proposal-penelitian-andryano-123140205/"
   - "scripts/"
 related_files:
@@ -45,7 +46,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-26]] | Prompt History: [[Prompt-2026-11-26]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-26-01-penyelarasan-progres-m01-dan-chapter1]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/Alur-/`, `Slides/`, `Slides/01-Sempro/`, `Slides/metadata.toml/`, `proposal-penelitian-andryano-123140205/`, `scripts/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Eksperimen/`, `Eksperimen/Alur-/`, `Slides/`, `Slides/01-Sempro/`, `proposal-penelitian-andryano-123140205/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-11-26.md`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah.md`, `Eksperimen/Alur-`, `Slides/01-Sempro/sempro_slides.typ`, `Slides/metadata.toml`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

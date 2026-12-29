@@ -14,6 +14,7 @@ related_todolist:
   - "[[09-Task-Audit-Pedoman-TA-Changelog-1-2-0]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/"
   - "administrasi-ta/"
   - "referensi/"
 related_files:
@@ -32,7 +33,7 @@ tags:
 > - **Sumber Artefak:** `c4753327-cdce-4276-9593-e6121eab438e/plan_upload_skill_panduan_ta_github.md`
 > - **Log Harian:** Daily Log: [[2026-12-04]] | Prompt History: [[Prompt-2026-12-04]]
 > - **Catatan 09-todolist Terkait:** [[09-Task-Audit-Pedoman-TA-Changelog-1-2-0]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `administrasi-ta/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/`, `administrasi-ta/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/07-panduan-ta/00-index-panduan-ta.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

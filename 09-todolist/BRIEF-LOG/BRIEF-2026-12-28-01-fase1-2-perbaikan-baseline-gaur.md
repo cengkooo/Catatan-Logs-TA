@@ -17,6 +17,7 @@ related_todolist:
   - "[[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "Eksperimen/"
   - "Eksperimen/code/"
   - "Eksperimen/src/"
@@ -46,7 +47,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-28]] | Prompt History: [[Prompt-2026-12-28]]
 > - **Pasangan Plan:** [[PLAN-2026-12-28-03-perbaikan-dan-rerun-baseline-gaur-colab]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]], [[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/src/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/src/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur.md`, `Eksperimen/code/analyze_intra_song.py`, `Eksperimen/code/run_quadrant_batch.py`, `Eksperimen/code/run_trivial_baselines.py`, `Eksperimen/src/configs/params_deam.json`, `Eksperimen/src/models/baseline_gaur/dataset.py`, `Eksperimen/src/models/baseline_gaur/playlist_generator.py`, `Eksperimen/src/models/baseline_gaur/preprocessing.py` (+2 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

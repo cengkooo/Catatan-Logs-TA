@@ -17,6 +17,7 @@ related_todolist:
   - "[[07-Task-Setup-Slide-Typst-Touying]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/00-Index-Todolist.md"
   - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/Typst-Touying-Installation-and-Slide-Setup.md"
@@ -35,7 +36,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-18]] | Prompt History: [[Prompt-2026-11-18]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-18-02-verifikasi-typst-dan-touying]], [[BRIEF-2026-11-18-03-evaluasi-claude-skill-typst]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/09-todolist/00-Index-Todolist.md`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/Typst-Touying-Installation-and-Slide-Setup.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

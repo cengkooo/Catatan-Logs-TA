@@ -22,7 +22,6 @@ related_folders:
   - "Slides/02-Progress/"
   - "referensi/"
   - "scripts/"
-  - "scripts/backup_sync_gdrive.ps1/"
 related_files:
   - "Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.pdf"
   - "scripts/backup_sync_gdrive.ps1"
@@ -41,7 +40,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-26]] | Prompt History: [[Prompt-2026-11-26]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-26-01-penyelarasan-progres-m01-dan-chapter1]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `EXPERIMENT/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/02-Progress/`, `referensi/`, `scripts/`, `scripts/backup_sync_gdrive.ps1/`
+> - **Folder Terkait:** `EXPERIMENT/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/02-Progress/`, `referensi/`, `scripts/`
 > - **Berkas Terkait:** `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.pdf`, `scripts/backup_sync_gdrive.ps1`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -14,10 +14,11 @@ paired_artifacts:
   - "[[BRIEF-2026-11-23-01-penguatan-vault-dan-catatan-belajar]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
+  - "Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/"
   - "Eksperimen/"
   - "referensi/"
   - "scripts/"
-  - "scripts/validate_obsidian_notes.py/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs"
   - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md"
@@ -40,7 +41,7 @@ tags:
 > - **Sumber Artefak:** `fd0d3198-3357-42fe-86ff-13188d5b68de/plan_notes_architecture.md`
 > - **Log Harian:** Daily Log: [[2026-11-23]] | Prompt History: [[Prompt-2026-11-23]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-23-01-penguatan-vault-dan-catatan-belajar]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `referensi/`, `scripts/`, `scripts/validate_obsidian_notes.py/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/`, `Eksperimen/`, `referensi/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/tutorial-catatan.md`, `Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/01-Konsep-Teori`, `Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/02-Tech-Stack`, `Catatan-Memori/Catatan-Memori-Logs/11-Catatan-Belajar/03-Sintesis-dan-Ide`, `scripts/validate_obsidian_notes.py`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

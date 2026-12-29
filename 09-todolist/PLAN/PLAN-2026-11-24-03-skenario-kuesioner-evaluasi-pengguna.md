@@ -20,6 +20,8 @@ related_todolist:
   - "[[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
+  - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar-Diskusi-Skenario-User-Study.md"
   - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/Opsi-Revisi-User-Study-Bab1-dan-Bab3.md"
@@ -38,7 +40,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-24]] | Prompt History: [[Prompt-2026-11-24]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-24-01-plan-penjelasan-git-status-clean]], [[BRIEF-2026-11-24-02-plan-penjelasan-mekanisme-auto-backup]], [[BRIEF-2026-11-24-03-reorganisasi-eksperimen-todolist-panduan-bimbingan]], [[BRIEF-2026-11-24-04-plan-evaluasi-kebutuhan-skill-dan-memori]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Lembar-Diskusi-Skenario-User-Study.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/Opsi-Revisi-User-Study-Bab1-dan-Bab3.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

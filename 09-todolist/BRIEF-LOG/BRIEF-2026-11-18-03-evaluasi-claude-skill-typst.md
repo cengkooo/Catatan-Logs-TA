@@ -18,8 +18,6 @@ related_todolist:
   - "[[07-Task-Setup-Slide-Typst-Touying]]"
 related_folders:
   - "Slides/"
-  - "Slides/slides_sempro.pdf/"
-  - "Slides/slides_sempro.typ/"
 related_files:
   - "Slides/slides_sempro.pdf"
   - "Slides/slides_sempro.typ"
@@ -38,7 +36,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-18]] | Prompt History: [[Prompt-2026-11-18]]
 > - **Pasangan Plan:** [[PLAN-2026-11-18-02-plan-automasi-presentasi-sempro]], [[PLAN-2026-11-18-03-plan-install-typst-touying]], [[PLAN-2026-11-18-04-plan-anti-slop-typst-skill]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]]
-> - **Folder Terkait:** `Slides/`, `Slides/slides_sempro.pdf/`, `Slides/slides_sempro.typ/`
+> - **Folder Terkait:** `Slides/`
 > - **Berkas Terkait:** `Slides/slides_sempro.pdf`, `Slides/slides_sempro.typ`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

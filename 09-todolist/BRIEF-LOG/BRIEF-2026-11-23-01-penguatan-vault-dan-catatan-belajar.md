@@ -15,6 +15,10 @@ paired_artifacts:
   - "[[PLAN-2026-11-23-03-plan-obsidian-gap-audit]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
+  - "Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
+  - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/"
   - "EXPERIMENT/"
   - "Eksperimen/"
 related_files:
@@ -40,7 +44,7 @@ tags:
 > - **Sumber Artefak:** `fd0d3198-3357-42fe-86ff-13188d5b68de/walkthrough.md`
 > - **Log Harian:** Daily Log: [[2026-11-23]] | Prompt History: [[Prompt-2026-11-23]]
 > - **Pasangan Plan:** [[PLAN-2026-11-23-02-plan-notes-architecture]], [[PLAN-2026-11-23-03-plan-obsidian-gap-audit]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `Eksperimen/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/`, `EXPERIMENT/`, `Eksperimen/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Catatan-Memori/Catatan-Memori-Logs/03-Bimbingan/Tracker-Prasyarat-Sempro.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/Peta-Kode-Code-Walkthrough.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/Bab-1-Pendahuluan.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/Bab-2-Tinjauan-Pustaka.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/Bab-3-Metodologi.md`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/Turnitin-Similarity-Ledger.md`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

@@ -18,17 +18,17 @@ related_todolist:
   - "[[14-Task-Generate-Slides-Typst-dari-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/10-Slides/"
+  - "Catatan-Memori/Catatan-Memori-Logs/99-Templates/"
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "Eksperimen/"
-  - "Eksperimen/1_TRAIN_BASELINE.md/"
   - "Eksperimen/1_TRAIN_BASELINE/"
   - "Eksperimen/4_BLUEPRINT_ARAH/"
   - "Eksperimen/Dataset-DEAM/"
   - "Slides/"
   - "Slides/01-Sempro/"
   - "Slides/02-Progress/"
-  - "Slides/assets/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/10-Slides/00-Index-Slides-Engine.md"
   - "Catatan-Memori/Catatan-Memori-Logs/99-Templates/Template-Slide-Bimbingan-Mingguan.md"
@@ -62,7 +62,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Plan:** [[PLAN-2026-11-20-01-perencanaan-arsitektur-slide-progress-dan-sempro]], [[PLAN-2026-11-20-02-optimalisasi-arsitektur-slides-dan-jembatan-memori]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Eksperimen/1_TRAIN_BASELINE.md/`, `Eksperimen/1_TRAIN_BASELINE/`, `Eksperimen/4_BLUEPRINT_ARAH/`, `Eksperimen/Dataset-DEAM/`, `Slides/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/assets/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/10-Slides/`, `Catatan-Memori/Catatan-Memori-Logs/99-Templates/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Eksperimen/1_TRAIN_BASELINE/`, `Eksperimen/4_BLUEPRINT_ARAH/`, `Eksperimen/Dataset-DEAM/`, `Slides/`, `Slides/01-Sempro/`, `Slides/02-Progress/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/10-Slides/00-Index-Slides-Engine.md`, `Catatan-Memori/Catatan-Memori-Logs/99-Templates/Template-Slide-Bimbingan-Mingguan.md`, `EXPERIMENT/Code`, `EXPERIMENT/Code/baseline_gaur/experiments/run_quadrant_experiments.py`, `Eksperimen/1_TRAIN_BASELINE`, `Eksperimen/1_TRAIN_BASELINE.md`, `Eksperimen/4_BLUEPRINT_ARAH`, `Eksperimen/Dataset-DEAM` (+9 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

@@ -14,6 +14,8 @@ paired_artifacts:
   - "[[BRIEF-2026-12-11-01-pembaruan-daily-logs-prompt-history-vault]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
   - "Slides/"
   - "Slides/02-Progress/"
   - "proposal-penelitian-andryano-123140205/"
@@ -38,7 +40,7 @@ tags:
 > - **Sumber Artefak:** `7040e10b-88d1-4916-90de-544e03aa59c5/implementation_plan.md`
 > - **Log Harian:** Daily Log: [[2026-12-11]] | Prompt History: [[Prompt-2026-12-11]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-11-01-pembaruan-daily-logs-prompt-history-vault]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Slides/`, `Slides/02-Progress/`, `proposal-penelitian-andryano-123140205/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Slides/`, `Slides/02-Progress/`, `proposal-penelitian-andryano-123140205/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `Catatan-Memori/Catatan-Memori-Logs/00-Dashboard/Master-Dashboard.md`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah.md`, `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.typ`, `Slides/02-Progress/run_watch.ps1`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

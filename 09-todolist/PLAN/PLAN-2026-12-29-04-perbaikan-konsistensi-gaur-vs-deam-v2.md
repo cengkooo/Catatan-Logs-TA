@@ -18,6 +18,8 @@ related_todolist:
   - "[[03-Phase-03-Bab-3-Metodologi-Desain]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "Eksperimen/"
   - "Eksperimen/docs/"
   - "Eksperimen/results/"
@@ -27,8 +29,6 @@ related_folders:
   - "Slides/Progress/"
   - "google_workspace/"
   - "google_workspace/google_sheets/"
-  - "proposal-penelitian-andryano-123140205/"
-  - "proposal-penelitian-andryano-123140205/chapters/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md"
   - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/04-Panduan-Pra-Training-DEAM-Baseline-Gaur.md"
@@ -60,7 +60,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-29]] | Prompt History: [[Prompt-2026-12-29]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-29-02-perbaikan-konsistensi-gaur-vs-deam-v2]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]], [[01-Phase-01-Bab-1-Pendahuluan]], [[03-Phase-03-Bab-3-Metodologi-Desain]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/docs/`, `Eksperimen/results/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/02-Progress/`, `Slides/Progress/`, `google_workspace/`, `google_workspace/google_sheets/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/`, `Eksperimen/docs/`, `Eksperimen/results/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/02-Progress/`, `Slides/Progress/`, `google_workspace/`, `google_workspace/google_sheets/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/04-Panduan-Pra-Training-DEAM-Baseline-Gaur.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/05-Panduan-Validasi-dan-Testing-Baseline-Gaur.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/09-Peta-Kode-Code-Walkthrough.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/12-Bedah-Hasil-Replikasi-Gaur-2023.md`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/Alur-Uji-Coba-Baseline-Gaur.canvas`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/Alur-Uji-Coba-Baseline-Gaur.md`, `Eksperimen/docs/PENJELASAN_KODE_DAN_GAP.md` (+7 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

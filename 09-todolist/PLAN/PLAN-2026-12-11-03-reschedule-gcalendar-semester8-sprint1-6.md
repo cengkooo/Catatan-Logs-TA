@@ -15,10 +15,7 @@ paired_artifacts:
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
   - "google_workspace/"
-  - "google_workspace/auth_helper.py/"
-  - "google_workspace/connect_workspace.py/"
   - "google_workspace/google_calendar/"
-  - "google_workspace/token.json/"
   - "referensi/"
 related_files:
   - "google_workspace/auth_helper.py"
@@ -41,7 +38,7 @@ tags:
 > - **Sumber Artefak:** `c285d13d-380b-4879-b3e8-806496d2d8d4/implementation_plan.md`
 > - **Log Harian:** Daily Log: [[2026-12-11]] | Prompt History: [[Prompt-2026-12-11]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-12-01-kalender-obsidian-realtime-mirror-gdrive]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `google_workspace/`, `google_workspace/auth_helper.py/`, `google_workspace/connect_workspace.py/`, `google_workspace/google_calendar/`, `google_workspace/token.json/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `google_workspace/`, `google_workspace/google_calendar/`, `referensi/`
 > - **Berkas Terkait:** `google_workspace/auth_helper.py`, `google_workspace/connect_workspace.py`, `google_workspace/google_calendar/delete_kerja_events.py`, `google_workspace/google_calendar/sync_semester8_calendar.py`, `google_workspace/google_calendar/update_calendar_colors.py`, `google_workspace/token.json`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

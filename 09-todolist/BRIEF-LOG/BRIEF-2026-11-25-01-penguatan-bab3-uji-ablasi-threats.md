@@ -17,10 +17,9 @@ related_todolist:
   - "[[03-Phase-03-Bab-3-Metodologi-Desain]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
-  - "proposal-penelitian-andryano-123140205/thesis.pdf/"
-  - "proposal-penelitian-andryano-123140205/thesis.tex/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/02-Skenario-Dual-Evaluation-User-Study/Bab-3-Metodologi.md"
   - "proposal-penelitian-andryano-123140205/chapters/chapter-3.tex"
@@ -41,7 +40,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-25]] | Prompt History: [[Prompt-2026-11-25]]
 > - **Pasangan Plan:** [[PLAN-2026-11-25-07-phase00-ke-skenario-dual-evaluation]]
 > - **Catatan 09-todolist Terkait:** [[00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah]], [[03-Phase-03-Bab-3-Metodologi-Desain]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/thesis.pdf/`, `proposal-penelitian-andryano-123140205/thesis.tex/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/06-Naskah-Draft/02-Skenario-Dual-Evaluation-User-Study/Bab-3-Metodologi.md`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `proposal-penelitian-andryano-123140205/thesis.pdf`, `proposal-penelitian-andryano-123140205/thesis.tex`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

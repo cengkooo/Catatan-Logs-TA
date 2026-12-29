@@ -17,16 +17,11 @@ related_todolist:
 related_folders:
   - "EXPERIMENT/"
   - "Slides/"
-  - "Slides/.gitignore/"
-  - "Slides/.vscode/"
   - "Slides/01-Sempro/"
   - "Slides/02-Progress/"
-  - "Slides/README.md/"
-  - "Slides/main.typ/"
   - "Slides/reference/"
-  - "Slides/run_watch.ps1/"
-  - "Slides/run_watch.sh/"
   - "Slides/templates/"
+  - "scripts/"
 related_files:
   - "Slides/.gitignore"
   - "Slides/.vscode/settings.json"
@@ -55,7 +50,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-20-02-zero-error-clone-repo-slide-itera]]
 > - **Catatan 09-todolist Terkait:** [[07-Task-Setup-Slide-Typst-Touying]]
-> - **Folder Terkait:** `EXPERIMENT/`, `Slides/`, `Slides/.gitignore/`, `Slides/.vscode/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/README.md/`, `Slides/main.typ/`, `Slides/reference/`, `Slides/run_watch.ps1/`, `Slides/run_watch.sh/`, `Slides/templates/`
+> - **Folder Terkait:** `EXPERIMENT/`, `Slides/`, `Slides/01-Sempro/`, `Slides/02-Progress/`, `Slides/reference/`, `Slides/templates/`, `scripts/`
 > - **Berkas Terkait:** `Slides/.gitignore`, `Slides/.vscode/settings.json`, `Slides/01-Sempro/run_watch.ps1`, `Slides/02-Progress/00-Template-Mingguan/template_mingguan.typ`, `Slides/02-Progress/01-Minggu-01-Baseline-DEAM/progres_m01.typ`, `Slides/02-Progress/run_watch.ps1`, `Slides/README.md`, `Slides/main.typ` (+4 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

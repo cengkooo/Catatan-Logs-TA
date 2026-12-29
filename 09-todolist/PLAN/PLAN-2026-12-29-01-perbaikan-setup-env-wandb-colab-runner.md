@@ -17,14 +17,11 @@ related_todolist:
   - "[[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/"
   - "Eksperimen/"
-  - "Eksperimen/.pre-commit-config.yaml/"
-  - "Eksperimen/ENVIRONMENT.md/"
   - "Eksperimen/code/"
-  - "Eksperimen/pyproject.toml/"
   - "Eksperimen/src/"
   - "scripts/"
-  - "scripts/backup_sync_gdrive.ps1/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-12-28.md"
   - "Eksperimen/.pre-commit-config.yaml"
@@ -57,7 +54,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-29]] | Prompt History: [[Prompt-2026-12-29]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-29-01-replikasi-murni-gaur-dmdd-msd224]]
 > - **Catatan 09-todolist Terkait:** [[06-Task-Baseline-KNN-Gaur]], [[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/.pre-commit-config.yaml/`, `Eksperimen/ENVIRONMENT.md/`, `Eksperimen/code/`, `Eksperimen/pyproject.toml/`, `Eksperimen/src/`, `scripts/`, `scripts/backup_sync_gdrive.ps1/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/`, `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/src/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/2026-12-28.md`, `Eksperimen/.pre-commit-config.yaml`, `Eksperimen/ENVIRONMENT.md`, `Eksperimen/code/analyze_intra_song.py`, `Eksperimen/code/run_baseline.py`, `Eksperimen/code/run_quadrant_batch.py`, `Eksperimen/code/run_trivial_baselines.py`, `Eksperimen/code/wandb_test.py` (+8 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

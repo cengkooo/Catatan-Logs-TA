@@ -16,17 +16,16 @@ related_todolist:
   - "[[04-Phase-04-Coding-Eksperimen-DEAM]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/"
   - "EXPERIMENT/"
   - "Eksperimen/"
-  - "Eksperimen/.env/"
-  - "Eksperimen/.vscode/"
-  - "Eksperimen/AGENTS.md/"
-  - "Eksperimen/CHANGELOG.md/"
-  - "Eksperimen/ENVIRONMENT.md/"
-  - "Eksperimen/README.md/"
   - "Eksperimen/src/"
   - "Slides/"
   - "Slides/scripts/"
+  - "administrasi-ta/"
+  - "proposal-penelitian-andryano-123140205/"
+  - "referensi/"
+  - "scripts/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md"
   - "Eksperimen/.env"
@@ -52,7 +51,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-27]] | Prompt History: [[Prompt-2026-12-27]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-27-01-setup-env-redmibook-cpu-dan-eksperimen]]
 > - **Catatan 09-todolist Terkait:** [[04-Phase-04-Coding-Eksperimen-DEAM]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `Eksperimen/`, `Eksperimen/.env/`, `Eksperimen/.vscode/`, `Eksperimen/AGENTS.md/`, `Eksperimen/CHANGELOG.md/`, `Eksperimen/ENVIRONMENT.md/`, `Eksperimen/README.md/`, `Eksperimen/src/`, `Slides/`, `Slides/scripts/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `EXPERIMENT/`, `Eksperimen/`, `Eksperimen/src/`, `Slides/`, `Slides/scripts/`, `administrasi-ta/`, `proposal-penelitian-andryano-123140205/`, `referensi/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md`, `Eksperimen/.env`, `Eksperimen/.vscode/settings.json`, `Eksperimen/AGENTS.md`, `Eksperimen/CHANGELOG.md`, `Eksperimen/ENVIRONMENT.md`, `Eksperimen/README.md`, `Eksperimen/src/data/raw/README.md` (+1 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

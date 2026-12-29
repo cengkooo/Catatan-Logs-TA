@@ -14,9 +14,6 @@ related_todolist:
   - "[[15-Task-Struktur-LaTeX-Dokumen-Administrasi]]"
 related_folders:
   - "administrasi-ta/"
-  - "administrasi-ta/.vscode/"
-  - "administrasi-ta/README.md/"
-  - "administrasi-ta/build.ps1/"
   - "administrasi-ta/forms/"
   - "administrasi-ta/out/"
   - "proposal-penelitian-andryano-123140205/"
@@ -43,7 +40,7 @@ tags:
 > - **Sumber Artefak:** `7281eede-2e2b-487c-a3b6-8235c7cd9a33/implementation_plan.md`
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-27-01-penyelarasan-output-latex-administrasi-ta]]
 > - **Catatan 09-todolist Terkait:** [[15-Task-Struktur-LaTeX-Dokumen-Administrasi]]
-> - **Folder Terkait:** `administrasi-ta/`, `administrasi-ta/.vscode/`, `administrasi-ta/README.md/`, `administrasi-ta/build.ps1/`, `administrasi-ta/forms/`, `administrasi-ta/out/`, `proposal-penelitian-andryano-123140205/`
+> - **Folder Terkait:** `administrasi-ta/`, `administrasi-ta/forms/`, `administrasi-ta/out/`, `proposal-penelitian-andryano-123140205/`
 > - **Berkas Terkait:** `administrasi-ta/.vscode/settings.json`, `administrasi-ta/README.md`, `administrasi-ta/build.ps1`, `administrasi-ta/forms/02-sidang-akhir/.latexmkrc`, `administrasi-ta/forms/02-sidang-akhir/surat_cek_turnitin`, `administrasi-ta/forms/02-sidang-akhir/surat_cek_turnitin.tex`, `administrasi-ta/out`, `administrasi-ta/out/surat_cek_turnitin.pdf`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

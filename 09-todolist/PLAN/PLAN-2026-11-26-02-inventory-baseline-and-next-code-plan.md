@@ -22,7 +22,6 @@ related_folders:
   - "Slides/"
   - "Slides/scripts/"
   - "scripts/"
-  - "scripts/sync_vault_now.ps1/"
 related_files:
   - "EXPERIMENT/Code/baseline_gaur/Experiment-Baseline-KNN-Gaur-Todolist.md"
   - "EXPERIMENT/Code/baseline_gaur/README.md"
@@ -57,7 +56,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-26]] | Prompt History: [[Prompt-2026-11-26]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-26-01-penyelarasan-progres-m01-dan-chapter1]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Slides/`, `Slides/scripts/`, `scripts/`, `scripts/sync_vault_now.ps1/`
+> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `Slides/`, `Slides/scripts/`, `scripts/`
 > - **Berkas Terkait:** `EXPERIMENT/Code/baseline_gaur/Experiment-Baseline-KNN-Gaur-Todolist.md`, `EXPERIMENT/Code/baseline_gaur/README.md`, `EXPERIMENT/Code/baseline_gaur/analyze_intra_song_dynamics.py`, `EXPERIMENT/Code/baseline_gaur/experiments/results/baseline_cosine_deam_playlist.csv`, `EXPERIMENT/Code/baseline_gaur/experiments/results/baseline_deam_traversal_plot.png`, `EXPERIMENT/Code/baseline_gaur/experiments/results/batch_quadrant_experiments_deam.csv`, `EXPERIMENT/Code/baseline_gaur/experiments/results/deam_intra_song_stats.json`, `EXPERIMENT/Code/baseline_gaur/experiments/results/metrics_comparison_deam.csv` (+10 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

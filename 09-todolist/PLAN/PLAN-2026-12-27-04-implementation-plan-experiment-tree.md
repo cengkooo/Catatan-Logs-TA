@@ -16,17 +16,13 @@ related_todolist:
   - "[[04-Phase-04-Coding-Eksperimen-DEAM]]"
 related_folders:
   - "EXPERIMENT/"
-  - "EXPERIMENT/.env.example/"
-  - "EXPERIMENT/.env/"
-  - "EXPERIMENT/.gitignore/"
-  - "EXPERIMENT/AGENTS.md/"
-  - "EXPERIMENT/CHANGELOG.md/"
-  - "EXPERIMENT/ENVIRONMENT.md/"
-  - "EXPERIMENT/LOGBOOK.md/"
-  - "EXPERIMENT/README.md/"
   - "EXPERIMENT/results/"
   - "Slides/"
   - "Slides/scripts/"
+  - "proposal-penelitian-andryano-123140205/"
+  - "proposal-penelitian-andryano-123140205/chapters/"
+  - "referensi/"
+  - "scripts/"
 related_files:
   - "EXPERIMENT/.env"
   - "EXPERIMENT/.env.example"
@@ -55,7 +51,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-27]] | Prompt History: [[Prompt-2026-12-27]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-27-01-setup-env-redmibook-cpu-dan-eksperimen]]
 > - **Catatan 09-todolist Terkait:** [[04-Phase-04-Coding-Eksperimen-DEAM]]
-> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/.env.example/`, `EXPERIMENT/.env/`, `EXPERIMENT/.gitignore/`, `EXPERIMENT/AGENTS.md/`, `EXPERIMENT/CHANGELOG.md/`, `EXPERIMENT/ENVIRONMENT.md/`, `EXPERIMENT/LOGBOOK.md/`, `EXPERIMENT/README.md/`, `EXPERIMENT/results/`, `Slides/`, `Slides/scripts/`
+> - **Folder Terkait:** `EXPERIMENT/`, `EXPERIMENT/results/`, `Slides/`, `Slides/scripts/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`, `scripts/`
 > - **Berkas Terkait:** `EXPERIMENT/.env`, `EXPERIMENT/.env.example`, `EXPERIMENT/.gitignore`, `EXPERIMENT/AGENTS.md`, `EXPERIMENT/CHANGELOG.md`, `EXPERIMENT/ENVIRONMENT.md`, `EXPERIMENT/LOGBOOK.md`, `EXPERIMENT/README.md` (+4 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

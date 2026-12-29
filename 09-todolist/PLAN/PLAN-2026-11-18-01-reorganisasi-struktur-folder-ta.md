@@ -15,7 +15,6 @@ paired_artifacts:
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
   - "EXPERIMENT/"
-  - "EXPERIMENT/.gitignore/"
   - "EXPERIMENT/Code/"
   - "EXPERIMENT/Dataset/"
   - "Eksperimen/"
@@ -41,7 +40,7 @@ tags:
 > - **Sumber Artefak:** `d8152142-d3e8-44b3-8972-6cfbf6a10c82/reorganisasi_struktur_folder_ta.md`
 > - **Log Harian:** Daily Log: [[2026-11-18]] | Prompt History: [[Prompt-2026-11-18]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-18-01-reorganisasi-struktur-folder-ta]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/.gitignore/`, `EXPERIMENT/Code/`, `EXPERIMENT/Dataset/`, `Eksperimen/`, `google_workspace/`, `proposal-penelitian-andryano-123140205/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `EXPERIMENT/Dataset/`, `Eksperimen/`, `google_workspace/`, `proposal-penelitian-andryano-123140205/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `EXPERIMENT/.gitignore`, `EXPERIMENT/Code/baseline_gaur`, `EXPERIMENT/Dataset/DEAM`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

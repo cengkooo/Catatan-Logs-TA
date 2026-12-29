@@ -16,11 +16,9 @@ related_todolist:
   - "[[00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
-  - "proposal-penelitian-andryano-123140205/thesis.blg/"
-  - "proposal-penelitian-andryano-123140205/thesis.log/"
-  - "proposal-penelitian-andryano-123140205/thesis.tex/"
   - "referensi/"
   - "referensi/sitasi/"
 related_files:
@@ -45,7 +43,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-01]] | Prompt History: [[Prompt-2026-12-01]]
 > - **Pasangan Plan:** [[PLAN-2026-12-01-01-penyelesaian-sisa-phase00]]
 > - **Catatan 09-todolist Terkait:** [[00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `proposal-penelitian-andryano-123140205/thesis.blg/`, `proposal-penelitian-andryano-123140205/thesis.log/`, `proposal-penelitian-andryano-123140205/thesis.tex/`, `referensi/`, `referensi/sitasi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`, `referensi/sitasi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/09-todolist/00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah.md`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`, `proposal-penelitian-andryano-123140205/thesis.blg`, `proposal-penelitian-andryano-123140205/thesis.log`, `proposal-penelitian-andryano-123140205/thesis.tex`, `referensi/sitasi`
 > - **Navigasi:** [[00-Index-BRIEF-LOG]] | [[00-Index-PLAN]] | [[00-Index-Todolist]]
 

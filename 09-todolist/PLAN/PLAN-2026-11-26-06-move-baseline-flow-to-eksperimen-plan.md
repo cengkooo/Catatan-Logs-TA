@@ -17,9 +17,8 @@ related_todolist:
   - "[[14-Task-Generate-Slides-Typst-dari-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "Eksperimen/"
-  - "Eksperimen/Alur-Uji-Coba-Baseline-Gaur.canvas/"
-  - "Eksperimen/Alur-Uji-Coba-Baseline-Gaur.md/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/Alur-Metode-Usulan-Trajectory-Alignment.md"
   - "Eksperimen/Alur-Uji-Coba-Baseline-Gaur.canvas"
@@ -39,7 +38,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-26]] | Prompt History: [[Prompt-2026-11-26]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-26-01-penyelarasan-progres-m01-dan-chapter1]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[14-Task-Generate-Slides-Typst-dari-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/Alur-Uji-Coba-Baseline-Gaur.canvas/`, `Eksperimen/Alur-Uji-Coba-Baseline-Gaur.md/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/Alur-Metode-Usulan-Trajectory-Alignment.md`, `Eksperimen/Alur-Uji-Coba-Baseline-Gaur.canvas`, `Eksperimen/Alur-Uji-Coba-Baseline-Gaur.md`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

@@ -16,9 +16,8 @@ related_todolist:
   - "[[00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/"
   - "Slides/"
-  - "Slides/main.pdf/"
-  - "Slides/main.typ/"
   - "proposal-penelitian-andryano-123140205/"
   - "proposal-penelitian-andryano-123140205/chapters/"
   - "referensi/"
@@ -42,7 +41,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-12-01]] | Prompt History: [[Prompt-2026-12-01]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-12-01-01-penyelesaian-sisa-phase00]]
 > - **Catatan 09-todolist Terkait:** [[00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Slides/`, `Slides/main.pdf/`, `Slides/main.typ/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Slides/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/chapters/`, `referensi/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/09-todolist/00-Phase-00-Fundamental-TA-dan-Penguatan-Naskah.md`, `Slides/main.pdf`, `Slides/main.typ`, `proposal-penelitian-andryano-123140205/chapters/chapter-3.tex`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

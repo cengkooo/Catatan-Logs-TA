@@ -20,17 +20,11 @@ related_todolist:
   - "[[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]"
 related_folders:
   - "Catatan-Memori/Catatan-Memori-Logs/"
+  - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/"
   - "Eksperimen/"
   - "Eksperimen/01-/"
-  - "Eksperimen/01-Dataset-DEAM-dan-Eksplorasi.md/"
-  - "Eksperimen/02-Formulasi-Ekstraksi-Trajectory.md/"
-  - "Eksperimen/03-Replikasi-Baseline-KNN-Gaur.md/"
-  - "Eksperimen/04-Panduan-Pra-Training-DEAM-Baseline-Gaur.md/"
-  - "Eksperimen/05-Panduan-Validasi-dan-Testing-Baseline-Gaur.md/"
-  - "Eksperimen/06-Log-Training-Baseline-Gaur.md/"
-  - "Eksperimen/07-Panduan-Terminologi-Sempro.md/"
-  - "Eksperimen/08-Blueprint-Arah-Penelitian-TA.md/"
-  - "Eksperimen/09-Peta-Kode-Code-Walkthrough.md/"
+  - "referensi/"
+  - "scripts/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen"
   - "Eksperimen/01-"
@@ -60,7 +54,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-24]] | Prompt History: [[Prompt-2026-11-24]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-24-01-plan-penjelasan-git-status-clean]], [[BRIEF-2026-11-24-02-plan-penjelasan-mekanisme-auto-backup]], [[BRIEF-2026-11-24-03-reorganisasi-eksperimen-todolist-panduan-bimbingan]], [[BRIEF-2026-11-24-04-plan-evaluasi-kebutuhan-skill-dan-memori]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Eksperimen/`, `Eksperimen/01-/`, `Eksperimen/01-Dataset-DEAM-dan-Eksplorasi.md/`, `Eksperimen/02-Formulasi-Ekstraksi-Trajectory.md/`, `Eksperimen/03-Replikasi-Baseline-KNN-Gaur.md/`, `Eksperimen/04-Panduan-Pra-Training-DEAM-Baseline-Gaur.md/`, `Eksperimen/05-Panduan-Validasi-dan-Testing-Baseline-Gaur.md/`, `Eksperimen/06-Log-Training-Baseline-Gaur.md/`, `Eksperimen/07-Panduan-Terminologi-Sempro.md/`, `Eksperimen/08-Blueprint-Arah-Penelitian-TA.md/`, `Eksperimen/09-Peta-Kode-Code-Walkthrough.md/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/`, `Eksperimen/01-/`, `referensi/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen`, `Eksperimen/01-`, `Eksperimen/01-Dataset-DEAM-dan-Eksplorasi.md`, `Eksperimen/02-Formulasi-Ekstraksi-Trajectory.md`, `Eksperimen/03-Replikasi-Baseline-KNN-Gaur.md`, `Eksperimen/04-Panduan-Pra-Training-DEAM-Baseline-Gaur.md`, `Eksperimen/05-Panduan-Validasi-dan-Testing-Baseline-Gaur.md`, `Eksperimen/06-Log-Training-Baseline-Gaur.md` (+5 lainnya di frontmatter)
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

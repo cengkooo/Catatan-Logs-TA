@@ -27,7 +27,6 @@ related_folders:
   - "google_workspace/core/"
   - "proposal-penelitian-andryano-123140205/"
   - "scripts/"
-  - "scripts/backup_sync_gdrive.ps1/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs"
   - "EXPERIMENT/Code"
@@ -49,7 +48,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-20]] | Prompt History: [[Prompt-2026-11-20]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-20-03-finalisasi-sprint1-dan-gdrive]]
 > - **Catatan 09-todolist Terkait:** [[08-Task-Setup-GDrive-dan-Backup]], [[01-Phase-01-Bab-1-Pendahuluan]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/01-Sempro/`, `google_workspace/`, `google_workspace/core/`, `proposal-penelitian-andryano-123140205/`, `scripts/`, `scripts/backup_sync_gdrive.ps1/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Eksperimen/`, `GDrive_Sprint_1_Deliverables/`, `Slides/`, `Slides/01-Sempro/`, `google_workspace/`, `google_workspace/core/`, `proposal-penelitian-andryano-123140205/`, `scripts/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs`, `EXPERIMENT/Code`, `Slides/01-Sempro`, `google_workspace/core/macro_runner.py`, `scripts/backup_sync_gdrive.ps1`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 

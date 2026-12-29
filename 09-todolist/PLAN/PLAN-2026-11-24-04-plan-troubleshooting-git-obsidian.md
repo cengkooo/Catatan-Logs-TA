@@ -23,9 +23,7 @@ related_folders:
   - "EXPERIMENT/"
   - "EXPERIMENT/Code/"
   - "Slides/"
-  - "Slides/.git/"
   - "proposal-penelitian-andryano-123140205/"
-  - "proposal-penelitian-andryano-123140205/.git/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/.git"
   - "EXPERIMENT/Code/baseline_gaur/.git"
@@ -46,7 +44,7 @@ tags:
 > - **Log Harian:** Daily Log: [[2026-11-24]] | Prompt History: [[Prompt-2026-11-24]]
 > - **Pasangan Brief-Log:** [[BRIEF-2026-11-24-01-plan-penjelasan-git-status-clean]], [[BRIEF-2026-11-24-02-plan-penjelasan-mekanisme-auto-backup]], [[BRIEF-2026-11-24-03-reorganisasi-eksperimen-todolist-panduan-bimbingan]], [[BRIEF-2026-11-24-04-plan-evaluasi-kebutuhan-skill-dan-memori]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[13-Task-Rencana-Penguatan-Fundamental-Draft-Kedua-Skenario]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Slides/`, `Slides/.git/`, `proposal-penelitian-andryano-123140205/`, `proposal-penelitian-andryano-123140205/.git/`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `EXPERIMENT/`, `EXPERIMENT/Code/`, `Slides/`, `proposal-penelitian-andryano-123140205/`
 > - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/.git`, `EXPERIMENT/Code/baseline_gaur/.git`, `Slides/.git`, `proposal-penelitian-andryano-123140205/.git`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 
