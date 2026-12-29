@@ -4,7 +4,7 @@ tags:
   - dashboard
   - overview
   - tugas-akhir
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # 🎯 Master Dashboard Tugas Akhir
@@ -62,14 +62,14 @@ LIMIT 5
 ## 🔗 Pusat Kendali & Folder Penting
 - 📊 **Roadmap Master Semester 8:** [[Roadmap-Sempro]] | 🗓️ **Kalender Blok Tugas & Bimbingan:** [[Kalender-Blok-Semester-8]]
 - 📦 **Arsip Jadwal Lama:** [[EMERGENCY-SEMPRO]] *(arsip November 2026, tidak berlaku)*
-- 📋 **Sistem Eksekusi Modular:** [[00-Index-Todolist|09-Todolist (Panduan 5 Fase)]]
+- 📋 **Sistem Eksekusi Modular:** [[00-Index-Todolist|09-Todolist (Panduan 5 Fase)]] | [[00-Index-PLAN|Arsip PLAN (87)]] | [[00-Index-BRIEF-LOG|Arsip BRIEF-LOG (29)]]
 - 🌐 **Arsitektur Cloud Drive:** [[08-Task-Setup-GDrive-dan-Backup|SOP & Struktur Google Drive]]
 - 💬 **Bimbingan Dosen:** [[01-Notulensi-Bimbingan|Notulensi-Bimbingan]] | [[02-Bank-Pertanyaan-Dosen|Bank-Pertanyaan-Dosen]] | [[03-Tracker-Prasyarat-Sempro|Tracker Prasyarat Sempro & TASYS]] | [[05-Mekanisme-dan-Persiapan-Email-Asistensi|Mekanisme & Email Asistensi]]
 - 📖 **Literatur:** [[Matriks-Sintesis]] | [[Spreadsheet-Studi-Literatur]] | [[Spreadsheet-Penjelasan-Dataset]] | [[Kamus-Notasi-Glosarium]]
 - 💡 **Catatan Belajar & Tech Stack:** [[00-Index-Catatan|11-Catatan-Belajar (Konsep, Tools, & Sintesis)]]
 - 🔬 **Eksperimen:** [[01-Dataset-DEAM-dan-Eksplorasi|Dataset-DEAM]] | [[02-Formulasi-Ekstraksi-Trajectory|Ekstraksi-Trajectory]] | [[03-Replikasi-Baseline-KNN-Gaur|Replikasi-Baseline-KNN]] | [[06-Log-Training-Baseline-Gaur|Analisis Baseline Gaur]] | [[08-Blueprint-Arah-Penelitian-TA|Blueprint Arah TA]] | [[09-Peta-Kode-Code-Walkthrough|Peta Kode Walkthrough (Lampiran 4)]]
 - ✍️ **Draf Naskah:** [[Bab-1-Pendahuluan]] | [[Bab-2-Tinjauan-Pustaka]] | [[Bab-3-Metodologi]] | [[Turnitin-Similarity-Ledger|Turnitin Similarity & Parafrase]]
-- 💬 **Riwayat Prompt AI:** [[README|08-Prompt-History]] | [[Prompt-2026-12-27]] | [[Prompt-2026-12-12]] | [[Prompt-2026-12-11]] | [[Prompt-2026-12-04]] | [[Prompt-2026-12-01]]
+- 💬 **Riwayat Prompt AI:** [[README|08-Prompt-History]] | [[Prompt-2026-12-29]] | [[Prompt-2026-12-28]] | [[Prompt-2026-12-27]] | [[Prompt-2026-12-12]] | [[Prompt-2026-12-11]]
 - 📜 **Pedoman Resmi IF ITERA:** [[09-pedoman-ta-itera-lengkap|Buku Pedoman Lengkap]] | [[07-format-isi-naskah-ta|format-isi-ta]] | [[04b-cheatsheet-format-unesco|format-penulisan-unesco]] | [[08-checklist-dokumen-wajib|dokumen-wajib]]
 - 📖 **Pusat Panduan & Tutorial:** [[00-Index-Tutorial|12-Tutorial-Catatan (Indeks Master Tutorial Vault)]]
 - 🛠️ **Panduan Sistem & Tooling:** [[tutorial-catatan|Panduan Vault & Hotkeys]] | [[obsidian-connect-google|Integrasi Google Workspace]]
