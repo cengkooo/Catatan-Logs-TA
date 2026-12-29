@@ -34,6 +34,8 @@ Seluruh modul diurutkan secara kronologis berdasarkan tahapan pengembangan riset
 ├── 07-Panduan-Terminologi-Sempro.md                 ◄── (19 Nov) Kamus istilah ilmiah MIR/RecSys & antisipasi sidang
 ├── 08-Blueprint-Arah-Penelitian-TA.md               ◄── (19 Nov) Master blueprint arsitektur Dynamic Trajectory
 ├── 09-Peta-Kode-Code-Walkthrough.md                 ◄── (23 Nov) Peta modul Python untuk bobot 10% sidang (Lampiran 4)
+├── 10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur.md  ◄── (28 Des) Audit & perbaikan baseline Gaur pada DEAM
+├── 11-Log-Replikasi-Murni-Gaur-DMDD.md              ◄── (29 Des) Replikasi murni Gaur (2023) pada DMDD & MSD Subset 224
 └── README.md                                        ◄── Indeks navigasi modul eksperimen
 ```
 
@@ -52,6 +54,8 @@ Seluruh modul diurutkan secara kronologis berdasarkan tahapan pengembangan riset
 | **07** | **Panduan Terminologi Sempro** | 19 Nov 2026 | Glosarium ilmiah resmi ITERA: *dynamic mood-arc*, *smoothness index*, *boundary jump*, antisipasi jebakan penguji. | [[07-Panduan-Terminologi-Sempro]] |
 | **08** | **Blueprint Arah Penelitian TA** | 19 Nov 2026 | Master blueprint filosofi riset, formulasi gap, arsitektur reranking trajectory alignment, dan target reduksi metrik $\mathcal{S} \ge 15\%$. | [[08-Blueprint-Arah-Penelitian-TA]] |
 | **09** | **Peta Kode Code Walkthrough** | 23 Nov 2026 | Pemetaan file Python (`generate_playlist.py`, `metrics.py`, dll.) terhadap rumus matematika untuk membidik nilai sempurna 10% sidang. | [[09-Peta-Kode-Code-Walkthrough]] |
+| **10** | **Rencana Perbaikan Baseline DEAM** | 28 Des 2026 | Audit bug `NaN` `sample_45000ms` (`98,11% -> 18,76%`), *off-by-one* Pers. 5, dan persiapan re-run. | [[10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur]] |
+| **11** | **Log Replikasi Murni Gaur (DMDD & MSD)** | 29 Des 2026 | Replikasi ketat algoritma Gaur §6.2–§8.2 pada `DMDD` (`18.644` lagu, cocok persis Tabel 2 & 3) + irisan `MSD Subset` (`224 × 78` fitur). | [[11-Log-Replikasi-Murni-Gaur-DMDD]] |
 
 ---
 

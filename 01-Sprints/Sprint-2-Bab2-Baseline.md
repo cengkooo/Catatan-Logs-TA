@@ -32,7 +32,7 @@ updated: 2026-12-28
 ## 🎯 Checklist Eksekusi Padat 7 Hari (28 Des 2026 – 3 Jan 2027)
 
 ### Hari 1 — Sen, 28 Des 2026: Environment `redmibook-cpu` & Prasyarat Kode
-- [ ] **P1-A** Setup `redmibook-cpu` sesuai `EXPERIMENT/ENVIRONMENT.md` *(08:30–11:00)*
+- [x] **P1-A** Setup `redmibook-cpu` sesuai `EXPERIMENT/ENVIRONMENT.md` *(08:30–11:00)*
   - Pasang `uv`, `ffmpeg`, Python 3.11, venv `C:\dev\venvs\ta-experiment`, dan `.env` lokal (`ENV_NAME=redmibook-cpu`).
   - Lengkapi & pastikan pencatatan Bimbingan #1 (Rab 16 Des 2026) di [[01-Notulensi-Bimbingan]] dan input TASYS (`1/4`).
 - [x] **P1-B** Perbaikan prasyarat kode `EXPERIMENT/` *(13:30–15:30)*

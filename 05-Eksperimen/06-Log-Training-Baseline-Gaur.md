@@ -21,7 +21,7 @@ aliases:
 ## "Sebenarnya Apa yang Ku-Train di Kode Python `baseline_gaur`?"
 
 > **Objek Analisis:** Direktori `EXPERIMENT/Code/baseline_gaur/`  
-> **Dasar Rujukan Ilmiah:** Shaurya Gaur & Peter Donnelly (*"Mood-Dynamic Playlist: Interpolating a Path of Emotions Using a KNN Algorithm"*, University of Victoria 2023 / Springer EvoMUSART 2024).  
+> **Dasar Rujukan Ilmiah:** Shaurya Gaur & Patrick J. Donnelly (*"Mood-Dynamic Playlist: Interpolating a Path of Emotions Using a KNN Algorithm"*, Honors Thesis, Oregon State University 2023 / Springer EvoMUSART 2024).  
 > **Dataset:** DEAM (1.802 audio klip MP3, anotasi emosi statis rata-rata & anotasi dinamis 2 Hz).  
 > **Tujuan Dokumen:** Memberikan jawaban lugas, jujur, dan berbasis bukti teknis atas apa yang *sebenarnya terjadi* saat kode dijalankan, meluruskan miskonsepsi istilah "training", serta membekali Anda argumen anti-blunder saat sesi **Code Walkthrough (Bobot 10% Sidang TA ITERA)**.
 
