@@ -1,8 +1,8 @@
 ---
 title: "Indeks Brief, Walkthrough, dan Analisis (BRIEF-LOG) Tugas Akhir"
 type: index
-updated: 2026-12-29
-total_briefs: 29
+updated: 2026-12-30
+total_briefs: 30
 tags:
   - todolist
   - brief-log
@@ -12,10 +12,10 @@ tags:
 
 # Indeks Brief, Walkthrough, dan Analisis (BRIEF-LOG)
 
-Direktori ini menghimpun **29 dokumen penjelasan dan ringkasan implementasi** (`walkthrough.md`, evaluasi alat, analisis paradigma model, dan klarifikasi teknis) sejak **18 November 2026 sampai 29 Desember 2026**. Setiap berkas dihubungkan balik ke pasangan rencananya di [[00-Index-PLAN|PLAN]], catatan harian di `02-Daily-Logs`, dan riwayat prompt di `08-Prompt-History`.
+Direktori ini menghimpun **30 dokumen penjelasan dan ringkasan implementasi** (`walkthrough.md`, evaluasi alat, analisis paradigma model, dan klarifikasi teknis) sejak **18 November 2026 sampai 30 Desember 2026**. Setiap berkas dihubungkan balik ke pasangan rencananya di [[00-Index-PLAN|PLAN]], catatan harian di `02-Daily-Logs`, dan riwayat prompt di `08-Prompt-History`.
 
-> [!success] Ringkasan Isi (29 Dokumen)
-> - **Walkthrough Implementasi (`implemented`):** 24 dokumen
+> [!success] Ringkasan Isi (30 Dokumen)
+> - **Walkthrough Implementasi (`implemented`):** 25 dokumen
 > - **Evaluasi, Analisis & Penjelasan Teknis (`analysis`):** 5 dokumen
 > - **Navigasi Cepat:** [[00-Index-PLAN]] | [[00-Index-Todolist]] | [[Master-Dashboard]]
 
@@ -54,6 +54,7 @@ Direktori ini menghimpun **29 dokumen penjelasan dan ringkasan implementasi** (`
 | 27 | 2026-12-29 17:53 | [[BRIEF-2026-12-29-01-replikasi-murni-gaur-dmdd-msd224\|Walkthrough: Replikasi Murni Baseline Shaurya Gaur (2023) pad...]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `EXPERIMENT/` (+4) | [[PLAN-2026-12-29-01-perbaikan-setup-env-wandb-colab-runner\|Plan 1]], [[PLAN-2026-12-29-02-gaur-parity-audit-and-plan\|Plan 2]] (+1) | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 28 | 2026-12-29 20:53 | [[BRIEF-2026-12-29-02-perbaikan-konsistensi-gaur-vs-deam-v2\|Walkthrough Perbaikan Konsistensi Replikasi Gaur (2023) & DEAM]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+9) | [[PLAN-2026-12-29-04-perbaikan-konsistensi-gaur-vs-deam-v2\|Plan 1]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 29 | 2026-12-29 21:31 | [[BRIEF-2026-12-29-03-perbaikan-audit-naskah-dan-kode\|Walkthrough: Perbaikan Hasil Audit Naskah Proposal dan Kode E...]] | `implemented` | `Eksperimen/`, `Eksperimen/src/`, `proposal-penelitian-andryano-123140205/` (+2) | [[PLAN-2026-12-29-05-perbaikan-audit-naskah-dan-kode\|Plan 1]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
+| 30 | 2026-12-30 01:20 | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Walkthrough: [TA S2] Padat-2B Audit Sitasi & Opsi 2 (49 -> 55...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[PLAN-2026-12-30-01-padat-2b-audit-sitasi-dan-references-bib\|Plan 1]], [[PLAN-2026-12-30-02-audit-kecukupan-48-pdf-bab1-bab3-gaur-dmdd\|Plan 2]], [[PLAN-2026-12-30-03-opsi-2-tutup-celah-sitasi-bab2-bab3\|Plan 3]] | - |
 
 ---
 

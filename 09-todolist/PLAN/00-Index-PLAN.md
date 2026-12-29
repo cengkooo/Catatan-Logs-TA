@@ -1,8 +1,8 @@
 ---
 title: "Indeks Arsip Rencana (PLAN) Tugas Akhir"
 type: index
-updated: 2026-12-29
-total_plans: 87
+updated: 2026-12-30
+total_plans: 90
 tags:
   - todolist
   - plan-artifact
@@ -12,12 +12,12 @@ tags:
 
 # Indeks Arsip Rencana (PLAN) Tugas Akhir
 
-Direktori ini menyimpan **87 dokumen rencana** hasil pelacakan ulang seluruh artefak perencanaan (`implementation_plan`, `plan_*`, `daily_plan_*`, dan dokumen rancangan fase per fase) sejak **18 November 2026 sampai 29 Desember 2026**. Seluruh berkas disalin utuh beserta metadata tanggal, ID sesi, status eksekusi faktual, berkas dan folder terkait, serta tautan dua arah ke [[00-Index-BRIEF-LOG|BRIEF-LOG]], `02-Daily-Logs`, dan `08-Prompt-History`.
+Direktori ini menyimpan **90 dokumen rencana** hasil pelacakan ulang seluruh artefak perencanaan (`implementation_plan`, `plan_*`, `daily_plan_*`, dan dokumen rancangan fase per fase) sejak **18 November 2026 sampai 30 Desember 2026**. Seluruh berkas disalin utuh beserta metadata tanggal, ID sesi, status eksekusi faktual, berkas dan folder terkait, serta tautan dua arah ke [[00-Index-BRIEF-LOG|BRIEF-LOG]], `02-Daily-Logs`, dan `08-Prompt-History`.
 
-> [!abstract] Ringkasan Status (87 Rencana)
-> - **Selesai (`implemented`):** 78 dokumen
+> [!abstract] Ringkasan Status (90 Rencana)
+> - **Selesai (`implemented`):** 80 dokumen
 > - **Parsial (`partial`):** 2 dokumen
-> - **Analisis/Kajian (`analysis`):** 5 dokumen
+> - **Analisis/Kajian (`analysis`):** 6 dokumen
 > - **Rencana Menunggu Eksekusi (`planned`):** 1 dokumen
 > - **Ditolak (`rejected`):** 1 dokumen
 > - **Navigasi Cepat:** [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]] | [[Master-Dashboard]]
@@ -143,6 +143,9 @@ Dokumen rencana berikut sudah berada lebih dulu di lokasi aktif vault dan tetap 
 | 85 | 2026-12-29 18:27 | [[PLAN-2026-12-29-03-gaur-results-breakdown-plan\|Rencana Bedah Hasil Replikasi Baseline Gaur dan Donnelly (2023)]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `EXPERIMENT/` (+4) | [[BRIEF-2026-12-29-01-replikasi-murni-gaur-dmdd-msd224\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 86 | 2026-12-29 20:27 | [[PLAN-2026-12-29-04-perbaikan-konsistensi-gaur-vs-deam-v2\|Rencana Perbaikan Konsistensi (Revisi v2: Audit Strategi Base...]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/` (+9) | [[BRIEF-2026-12-29-02-perbaikan-konsistensi-gaur-vs-deam-v2\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 87 | 2026-12-29 21:24 | [[PLAN-2026-12-29-05-perbaikan-audit-naskah-dan-kode\|Rencana Implementasi Komprehensif: Perbaikan Audit Naskah Pro...]] | `implemented` | `Eksperimen/`, `Eksperimen/docs/`, `Eksperimen/src/` (+3) | [[BRIEF-2026-12-29-03-perbaikan-audit-naskah-dan-kode\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
+| 88 | 2026-12-30 00:33 | [[PLAN-2026-12-30-01-padat-2b-audit-sitasi-dan-references-bib\|Rencana Komprehensif [TA S2] Padat-2B: Audit Sitasi & Perbai...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | - |
+| 89 | 2026-12-30 01:03 | [[PLAN-2026-12-30-02-audit-kecukupan-48-pdf-bab1-bab3-gaur-dmdd\|Audit Kecukupan 48 PDF (55 Entri Aktif) untuk Bab I sampai...]] | `analysis` | `proposal-penelitian-andryano-123140205/referensi/`, `chapters/`, `Eksperimen/results/` | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | - |
+| 90 | 2026-12-30 01:11 | [[PLAN-2026-12-30-03-opsi-2-tutup-celah-sitasi-bab2-bab3\|Rencana Final Opsi 2: Tutup Celah Sitasi Bab II & Bab III (...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | - |
 
 ---
 
