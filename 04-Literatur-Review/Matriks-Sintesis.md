@@ -79,7 +79,7 @@ SORT file.name ASC
 | **01** | **Gaur & Donnelly (2023)** (`gaur2023mooddynamic`) | Baseline primer Two-Stage KNN interpolasi waypoint emosi. | Mengganti representasi statis rata-rata dengan deret waktu 2 Hz dan menambahkan reranking *Dynamic Trajectory Alignment*. |
 | **02** | **Aljanaki et al. (2017)** (`aljanaki2017developing`) | Korpus data utama DEAM (1.802 lagu, 45 detik, sampling 2 Hz). | Mengekstrak vektor trajektori emosi $[\Delta v, \Delta a, \theta]$ per transisi 0.5 detik pada offset 15 detik. |
 | **03** | **Russell (1980)** (`russell1980circumplex`) | Ruang koordinat 2D Valence-Arousal orthogonal $[-1, 1]$. | Mengoperasionalkan koordinat statis menjadi kurva lintasan kontinu melintasi 4 kuadran. |
-| **04** | **Wen et al. (2025)** (`wen2025leakage`) | Protokol integritas evaluasi & audit data leakage time-series. | Mengadopsi pemisahan data berbasis *Song-Level Holdout* untuk mencegah kebocoran temporal. |
+| **04** | **Wen et al. (2026)** (`wen2026leakage`) | Protokol integritas evaluasi & audit data leakage time-series. | Mengadopsi pemisahan data berbasis *Song-Level Holdout* untuk mencegah kebocoran temporal. |
 | **05** | **Schweiger et al. (2025)** (`schweiger2025playlist`) | Teori koherensi sekuensial transisi playlist dunia nyata. | Menggunakan prinsip koherensi Schweiger untuk membuktikan bahwa minimasi lonjakan batas outro-intro adalah kunci retensi dengar. |
 | **06** | **Bontempelli et al. (2022)** (`bontempelli2022flow`) | Bukti empiris industri streaming (Deezer Flow Moods). | Memperluas radio mood diskrit Deezer menjadi perjalanan emosional kontinu (*mood-arc playlist*). |
 
@@ -108,8 +108,8 @@ SORT file.name ASC
 | **11** | **Daikoku et al. (2022)** (`daikoku2022agreement`) | Menemukan korelasi sedang ($r = 0.42-0.58$) antara metrik otomatis dan persepsi manusia; menjadi landasan mutlak perlunya *User Listening Study*. |
 | **12** | **Tomasi et al. (2023)** (`tomasi2023automatic`) | Rekomendasi sekuensial RL Spotify; membuktikan pentingnya pengurutan lagu, namun kita memilih solusi geometris yang jauh lebih ringan dan transparan. |
 | **13** | **Cardoso & Voigt (2011)** (`cardoso2011moodetector`) | Pionir konsep lintasan mood; kita perbarui dengan dataset dinamis DEAM dan metrik modern. |
-| **22** | **Wang et al. (2024)** (`wang2024remast`) | Model *REMAST* (IEEE TAC 2024); membuktikan pembatasan lonjakan emosi (*soft transition*) mereduksi kekasaran transisi audio hingga 34,2%. |
-| **23** | **Belaref et al. (2024)** (`belaref2024datadriven`) | *Data-Driven Decoding* (2024); membuktikan secara empiris bahwa representasi deep learning audio secara alami merekonstruksi topologi model sirkumpleks Russell. |
+| **22** | **Wang et al. (2025)** (`wang2025remast`) | Model *REMAST* (IEEE TAC 2025, early access 2024); mereduksi CEC 50,6% dibanding TG-Muhamed ($7{,}51 \to 3{,}71$) dan meraih skor *softness* 3,79/5,00. |
+| **23** | **Belaref et al. (2026)** (`belaref2026datadriven`) | *Data-Driven Decoding* (2026, arXiv:2606.16843v1); urutan sirkular 8 emosi primer tanpa ketidaksesuaian siklik (Task 1) dan 21/28 istilah emosi (75%) dalam $\Delta\theta < 30^\circ$ (Task 2). |
 
 ---
 

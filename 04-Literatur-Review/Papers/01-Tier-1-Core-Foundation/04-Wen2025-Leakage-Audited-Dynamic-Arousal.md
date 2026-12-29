@@ -2,8 +2,8 @@
 tier: "Tier 1: Core Foundation & Baseline Acuan"
 title: "Bedah Kritis: Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music"
 author: "Bin Wen, Dai-Qiao Zhang, & Tien-Ping Tan"
-year: 2025
-citekey: "wen2025leakage"
+year: 2026
+citekey: "wen2026leakage"
 venue: "IEEE/ACM Transactions on Audio, Speech, and Language Processing / Preprint"
 quartile: "Top-Tier Speech & Audio Processing"
 dataset: "PMEmo & DEAM (1.494 lagu evaluation pool terisolasi)"

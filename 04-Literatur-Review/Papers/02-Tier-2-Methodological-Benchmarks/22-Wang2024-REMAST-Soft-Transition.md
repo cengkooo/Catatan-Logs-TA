@@ -2,8 +2,8 @@
 tier: "Tier 2: Methodological Benchmarks & Audio Similarity"
 title: "Bedah Kritis: REMAST — Real-Time Emotion-Based Music Arrangement With Soft Transition (Wang et al., 2024)"
 author: "Zihao Wang, Le Ma, Chen Zhang, Bo Han, Yunfei Xu, Yikai Wang, Xinyi Chen, Haorong Hong, Wenbo Liu, Xinda Wu, & Kejun Zhang"
-year: 2024
-citekey: "wang2024remast"
+year: 2025
+citekey: "wang2025remast"
 venue: "IEEE Transactions on Affective Computing (IEEE TAC), Vol. 16, No. 2, pp. 1016–1030"
 quartile: "Q1 Scopus (Top 5% Affective Computing, Impact Factor: 9.6)"
 dataset: "VGMIDI (3.099 MIDI), DEAM (1.680 klip audio), PMEmo, E-GComp, & Pop1K7"

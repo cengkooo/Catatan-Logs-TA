@@ -115,16 +115,16 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 ### 📌 [P-06] A Meta-Analysis of Music Emotion Recognition Studies (eerola2026metaanalysis / ACM Computing Surveys 2026)
 - **Penulis & Tahun:** Eerola, T. & Anderson, C. J. (2026)
 - **Peran / Klaster:** `Meta-Analisis & Metodologi SOTA MER`
-- **Dataset:** `Meta-analisis terhadap 120+ studi empiris MER (melibatkan DEAM, PMEmo, AMG1608)`
-- **Fitur Audio / Input:** `Perbandingan komparatif fitur Hand-crafted (openSMILE) vs Deep SSL audio representations`
-- **Metode Utama:** `Hierarchical Bayesian Meta-Regression Modeling`
-- **Metrik Evaluasi:** `Effect size (Cohen's d), Fisher's z-transformed correlation coefficient`
+- **Dataset:** `Meta-analisis terhadap 34 studi empiris MER (290 model: 86 klasifikasi, 204 regresi)`
+- **Fitur Audio / Input:** `Perbandingan komparatif fitur akustik dan representasi audio pada studi MER`
+- **Metode Utama:** `Meta-analisis sistematis (553 studi teridentifikasi -> 96 full-text -> 34 studi final)`
+- **Metrik Evaluasi:** `Korelasi gabungan regresi (r)`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
 | **1. Masalah & Tujuan** | Terdapat disparitas hasil dan inkonsistensi pelaporan performa yang sangat tinggi dalam literatur Music Emotion Recognition selama dua dekade terakhir. Riset ini bertujuan mengevaluasi faktor-faktor metodologis yang secara objektif menentukan keberhasilan model MER. |
-| **2. Metodologi Utama** | Penulis melakukan meta-analisis sistematis terhadap lebih dari 120 publikasi terindeks, membedah dampak ukuran korpus data, strategi validasi (cross-validation vs split artis), jenis anotasi (dinamis vs statis), dan representasi fitur terhadap performa akhir. |
-| **3. Temuan Kunci** | Fitur representasi Self-Supervised Learning (MERT, HuBERT) melampaui fitur akustik konvensional dengan peningkatan efek rata-rata 18-22% pada dimensi Valence. Selain itu, anotasi dinamis terbukti memiliki korelasi yang jauh lebih tinggi terhadap persepsi kepuasan pendengar manusia. |
+| **2. Metodologi Utama** | Penulis melakukan meta-analisis sistematis dari 553 studi teridentifikasi hingga 34 studi final (290 model: 86 klasifikasi, 204 regresi), membandingkan performa dimensi Valence dan Arousal serta strategi evaluasi. |
+| **3. Temuan Kunci** | Korelasi gabungan regresi pada model terbaik mencapai Arousal r = 0,809 (95% CI [0,740; 0,860]; seluruh 102 model r = 0,791), lebih tinggi dibandingkan Valence r = 0,669 (tanpa outlier: r = 0,686, 95% CI [0,635; 0,731]). *(Catatan jeda reaksi anotator 1 sampai 3 detik dirujuk terpisah ke Mariooryad & Busso 2015, bukan ke meta-analisis ini).* |
 | **4. Kekuatan (Strengths)** | Studi meta-analisis paling komprehensif, mutakhir, dan berstandar tertinggi (ACM Computing Surveys) di bidang komputasi emosi musik saat ini. |
 | **5. Kelemahan (Weaknesses)** | Merupakan studi kajian literatur sekunder tanpa mengusulkan implementasi algoritma sequencing playlist baru secara praktis. |
 | **6. Relevansi & Gap TA** | **LANDASAN KAJIAN PUSTAKA BAB 2. Menjustifikasi secara ilmiah alasan pemilihan dataset DEAM, pilihan metrik evaluasi (Pearson, RMSE, CCC), serta limitasi fitur akustik konvensional dalam proposal TA Andryano.** |
@@ -148,7 +148,7 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **OPSI EKSTRAKSI FITUR LANJUTAN DI BAB 3. Menjadi acuan pembanding representasi fitur audio modern terhadap fitur konvensional Librosa untuk tahap penyaringan akustik pada playlist.** |
 
 ---
-### 📌 [P-08] Known Music, Unknown Response: Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music (wen2025leakage / arXiv:2610.23063v1)
+### 📌 [P-08] Known Music, Unknown Response: Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music (wen2026leakage / arXiv:2610.23063v1)
 - **Penulis & Tahun:** Wen, B., Zhang, D.-Q., & Tan, T.-P. (2026)
 - **Peran / Klaster:** `Dynamic Emotion Forecasting`
 - **Dataset:** `DEAM (1.802 lagu) dan PMEmo (794 lagu)`
@@ -166,7 +166,7 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **VALIDASI HIPOTESIS TRAJECTORY DI BAB 1. Membuktikan secara matematis bahwa trajektori emosi dalam sebuah lagu memiliki sinyal arah yang nyata dan prediktif, mendukung asumsi dasar TA Andryano bahwa vektor trajektori DEAM valid digunakan sebagai kriteria sekuensing.** |
 
 ---
-### 📌 [P-09] Towards Unified Music Emotion Recognition across Dimensional and Categorical Models (kang2025unified / ISMIR 2025)
+### 📌 [P-09] Towards Unified Music Emotion Recognition across Dimensional and Categorical Models (kang2025unified / arXiv:2502.03979v3)
 - **Penulis & Tahun:** Kang, J. & Herremans, D. (2025)
 - **Peran / Klaster:** `Unified MER Framework`
 - **Dataset:** `DEAM (dimensi kontinu V-A) dan Emotify / AMG1608 (kategori emosi diskret)`
@@ -205,16 +205,16 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 ### 📌 [P-11] Multi-Modal Song Mood Detection with Deep Learning (pyrovolakis2022multimodal / Sensors 2022)
 - **Penulis & Tahun:** Pyrovolakis, K., Tzouveli, P., & Stamou, G. (2022)
 - **Peran / Klaster:** `Multimodal Emotion Detection`
-- **Dataset:** `Dataset 2.500 lagu berlabel audio dan lirik`
-- **Fitur Audio / Input:** `VGGish pretrained audio embeddings + BERT sentence transformer representations`
-- **Metode Utama:** `Cross-Modal Attention Dual-Branch Deep Neural Network`
-- **Metrik Evaluasi:** `Accuracy, Macro F1-score, Area Under ROC Curve (AUC)`
+- **Dataset:** `MoodyLyrics (4 kelas diskrit, segmen audio 10 detik)`
+- **Fitur Audio / Input:** `Fitur audio berbasis librosa dan teks lirik`
+- **Metode Utama:** `Klasifikasi multimodal 4 kuadran diskrit dengan agregasi arithmetic mean prediksi segmen`
+- **Metrik Evaluasi:** `Accuracy, Macro F1-score`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
-| **1. Masalah & Tujuan** | Menjawab kelemahan model univariat dalam mendeteksi mood pada lagu-lagu kompleks di mana aransemen musik dan lirik membawa emosi yang bertolak belakang (misal: musik ceria tapi lirik sedih). |
-| **2. Metodologi Utama** | Mengekstrak fitur representasi mendalam dari audio menggunakan VGGish dan dari teks lirik menggunakan BERT. Mengintegrasikan kedua modalitas menggunakan mekanisme atensi silang (cross-modal attention) yang secara adaptif menentukan bobot modalitas terpenting. |
-| **3. Temuan Kunci** | Mekanisme cross-attention menghasilkan akurasi 86.4%, melampaui metode fusi klasik sebesar 9.2%, dan sangat tangguh dalam mendeteksi emosi kompleks multi-dimensi. |
+| **1. Masalah & Tujuan** | Mendeteksi mood lagu pada skema 4 kelas diskrit secara multimodal dari audio dan lirik. |
+| **2. Metodologi Utama** | Memotong lagu menjadi segmen audio 10 detik, memprediksi kelas mood tiap segmen, lalu merata-ratakan prediksi melalui arithmetic mean menjadi satu label tunggal per lagu. |
+| **3. Temuan Kunci** | Mengilustrasikan praktik agregasi rata-rata segmen yang menghilangkan variasi emosi antarsegmen di dalam representasi akhir lagu (tanpa analisis variansi statis vs dinamis). |
 | **4. Kekuatan (Strengths)** | Analisis ablasi yang sangat mendalam membuktikan bahwa mekanisme atensi krusial untuk menangani ketidaksesuaian afektif antar-modalitas. |
 | **5. Kelemahan (Weaknesses)** | Terbatas pada klasifikasi kuadran diskret 4 kelas dan tidak menyediakan pemodelan numerik time-series untuk interpolasi kurva transisi. |
 | **6. Relevansi & Gap TA** | **TINJAUAN PUSTAKA BAB 2. Memperkaya tinjauan pustaka mengenai model deep learning kontemporer untuk pemahaman mood musik dan mekanisme atensi audio.** |
@@ -223,34 +223,34 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 ### 📌 [P-12] Musical Audio Similarity with Self-supervised Convolutional Neural Networks (thome2022musical / arXiv 2022)
 - **Penulis & Tahun:** Thomé, C., Piwell, S., & Utterbäck, O. (2022)
 - **Peran / Klaster:** `Audio Metric Learning & Similarity`
-- **Dataset:** `Million Song Dataset (MSD) subset + Free Music Archive (FMA)`
-- **Fitur Audio / Input:** `Log-mel spectrograms dengan augmentasi audio kontras`
-- **Metode Utama:** `Siamese Convolutional Neural Network berbasis Barlow Twins dan SimCLR contrastive loss`
-- **Metrik Evaluasi:** `Mean Average Precision (MAP@R), Triplet Retrieval Accuracy, t-SNE Clustering`
+- **Dataset:** `40.000 trek audio untuk pencarian kemiripan musik`
+- **Fitur Audio / Input:** `Representasi audio untuk CNN swa-supervisi`
+- **Metode Utama:** `Self-supervised Convolutional Neural Network berbasis triplet loss`
+- **Metrik Evaluasi:** `mAP genre (0,7095), mood (0,5087), trek (0,8490), dan MOS 7,8/10 (5 produser video)`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
-| **1. Masalah & Tujuan** | Metrik jarak konvensional (Euclidean/Cosine) pada fitur MFCC sering gagal menangkap kesamaan persepsi manusia terkait timbre dan tekstur instrumen musik. Studi ini merancang metrik kemiripan audio berbasis self-supervised learning. |
-| **2. Metodologi Utama** | Jaringan siamese dilatih menggunakan objective fungsi kontras: transformasi audio dari lagu yang sama didekatkan representasi vektornya, sedangkan pasangan lagu berbeda dipisahkan dalam ruang metrik. |
-| **3. Temuan Kunci** | Model SSL mengungguli representasi MFCC konvensional sebesar 34% pada tugas retrieval lagu serupa dan menghasilkan pemisahan klaster genre/timbre yang sangat jelas. |
+| **1. Masalah & Tujuan** | Merancang pencarian kemiripan audio musik secara otomatis bagi kebutuhan produksi video tanpa bergantung penuh pada anotasi manual. |
+| **2. Metodologi Utama** | Melatih CNN swa-supervisi berbasis triplet loss pada 40.000 trek audio dan mengevaluasinya melalui mAP retrieval serta wawancara lima produser video. |
+| **3. Temuan Kunci** | Mencapai mAP genre 0,7095, mood 0,5087, dan trek 0,8490, dengan skor opini rata-rata 7,8/10; menegaskan evaluasi kemiripan musik tetap sulit tanpa validasi manusia. |
 | **4. Kekuatan (Strengths)** | Ruang metrik kemiripan yang dihasilkan sangat tangguh terhadap variasi mixing dan kualitas kompresi audio. |
 | **5. Kelemahan (Weaknesses)** | Hanya mengukur kesamaan tekstur akustik statis global dan mengabaikan arah perubahan emosi atau kecocokan transisi sekuensial. |
 | **6. Relevansi & Gap TA** | **JUSTIFIKASI FILOSOFIS TAHAP FILTERING BAB 3. Menjelaskan mengapa kemiripan akustik murni saja TIDAK CUKUP untuk menyusun playlist yang koheren jika tidak dipadukan dengan keselarasan trajektori mood.** |
 
 ---
 ### 📌 [P-13] Agreement Among Human and Automated Estimates of Similarity in a Global Music Sample (daikoku2022agreement / FMA 2022)
-- **Penulis & Tahun:** Daikoku, H., Ding, S., Sanne, U. S., Benetos, E., Wood, A., dkk. (2022)
+- **Penulis & Tahun:** Daikoku, H., Ding, S., Benetos, E., Wood, A. L. C., Shimizono, T., Sanne, U. S., Fujii, S., & Savage, P. E. (2022)
 - **Peran / Klaster:** `Studi Persepsi Human vs Algorithmic MIR`
-- **Dataset:** `Global Music Sample (koleksi musik etnik dan kontemporer dari 6 benua)`
-- **Fitur Audio / Input:** `100+ fitur ekstraksi MIR (Timbre, Rhythm, Harmony via Essentia & Librosa)`
-- **Metode Utama:** `Uji Korelasi Matriks Multivariat (Mantel Test, Spearman Rank Correlation)`
-- **Metrik Evaluasi:** `Correlation coefficient (r) dan Krippendorff's alpha (inter-rater agreement)`
+- **Dataset:** `Sampel musik tradisional global (30 lagu, 62 partisipan Jepang)`
+- **Fitur Audio / Input:** `Fitur ekstraksi MIR otomatis dibanding penilaian persepsi manusia`
+- **Metode Utama:** `Uji korelasi estimasi kemiripan otomatis terhadap ground-truth manusia`
+- **Metrik Evaluasi:** `Correlation coefficient (r) dan Cohen's Kappa`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
-| **1. Masalah & Tujuan** | Banyak algoritma MIR mengklaim mengukur kemiripan musik namun belum pernah divalidasi silang terhadap persepsi pendengar manusia lintas budaya. Studi ini menguji tingkat keselarasan antara algoritma otomatis dan manusia nyata. |
-| **2. Metodologi Utama** | Penulis mengumpulkan matriks penilaian kemiripan dari 50 pendengar manusia terhadap sampel musik global, lalu mengorelasikannya dengan matriks jarak yang dihasilkan oleh berbagai algoritma MIR terpopuler. |
-| **3. Temuan Kunci** | Ditemukan korelasi moderat (r = 0.42) antara algoritma dan pendengar manusia. Algoritma otomatis cukup baik dalam menangkap tempo dan ritme, namun sangat buruk dalam menangkap kesamaan nuansa afektif dan transisi emosional. |
+| **1. Masalah & Tujuan** | Menguji tingkat keselarasan antara metrik kemiripan audio otomatis MIR dan persepsi pendengar manusia pada sampel musik global. |
+| **2. Metodologi Utama** | Membandingkan matriks penilaian kemiripan dari 62 partisipan manusia terhadap estimasi otomatis algoritma MIR pada 30 lagu tradisional. |
+| **3. Temuan Kunci** | Korelasi metrik otomatis MIR terhadap ground-truth manusia lemah (r < 0,2), meskipun kesepakatan antarpenilai manusia lebih tinggi (rerata Cohen's Kappa = 0,29; rentang moderat 0,41 sampai 0,60). *(Catatan: angka r = 0,49 sampai 0,63 untuk mood pop lintas budaya berasal dari Lee et al. 2021, bukan Daikoku et al. 2022).* |
 | **4. Kekuatan (Strengths)** | Membuka fakta empiris mengenai 'semantic gap' antara representasi numerik fitur audio dan pengalaman subjektif pendengar musik. |
 | **5. Kelemahan (Weaknesses)** | Sampel lagu terbatas pada koleksi etnomusikologi pendek dan tidak menguji algoritma pada skenario penyusunan daftar putar komersial. |
 | **6. Relevansi & Gap TA** | **JUSTIFIKASI GAP RISET BAB 1. Menjadi landasan kuat bahwa metrik akustik konvensional memiliki blindspot emosional, sehingga penambahan kriteria trajektori dinamis mood mutlak diperlukan untuk meningkatkan kualitas transisi playlist.** |
@@ -275,18 +275,18 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 
 ---
 ### 📌 [P-15] The Impact of Playlist Characteristics on Coherence in User-Curated Music Playlists (schweiger2025impact / EPJ Data Science 2025)
-- **Penulis & Tahun:** Schweiger, H., Parada-Cabaleiro, E., Schedl, M., & Zangerle, E. (2025)
+- **Penulis & Tahun:** Schweiger, H., Parada-Cabaleiro, E., & Schedl, M. (2025)
 - **Peran / Klaster:** `Evaluasi Koherensi Sekuensial Playlist`
-- **Dataset:** `Spotify Million Playlist Dataset (MPD, 50.000 playlist kurasi manusia pilihan)`
-- **Fitur Audio / Input:** `Variansi deskriptor audio (energy, valence, danceability, tempo variance) dan entropi urutan`
-- **Metode Utama:** `Multilevel Linear Modeling & Sequential Clustering`
-- **Metrik Evaluasi:** `Coherence Index, Transition Smoothness Variance, User Save/Follow Rate`
+- **Dataset:** `Spotify Million Playlist Dataset (MPD, 1 juta playlist kurasi pengguna)`
+- **Fitur Audio / Input:** `10 fitur audio (termasuk valence dan energy) + 1 fitur metadata artis`
+- **Metode Utama:** `Analisis korelasi dan inferensi kausal koherensi sekuensial`
+- **Metrik Evaluasi:** `Sequential Transition Coherence`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
-| **1. Masalah & Tujuan** | Meneliti apa yang secara psikologis membuat playlist kurasi manusia dinilai berkualitas tinggi: apakah keseragaman total (monoton) atau dinamika perubahan yang teratur? |
-| **2. Metodologi Utama** | Menganalisis variansi transisi lagu berturutan pada 50.000 playlist kurasi manusia, mengidentifikasi pola gradien energi dan valensi, serta mengorelasikannya dengan metrik engagement publik. |
-| **3. Temuan Kunci** | Playlist terbaik bukanlah yang memiliki variansi transisi nol (monoton), melainkan yang memiliki progresi perubahan gradual dan konsisten (smooth gradient) sepanjang durasi playlist. |
+| **1. Masalah & Tujuan** | Meneliti bagaimana karakteristik kurasi playlist (panjang, jumlah suntingan, popularitas trek, kurasi kolaboratif) memengaruhi koherensi urutan trek berturutan. |
+| **2. Metodologi Utama** | Memformalkan koherensi transisi sekuensial pada 1 juta playlist MPD dan menguji dampak atribut kurasi secara kausal. |
+| **3. Temuan Kunci** | Playlist yang lebih panjang cenderung lebih koheren, sedangkan jumlah suntingan dan popularitas trek menurunkan koherensi. *(Studi ini tidak menganalisis skip rate atau katalog Deezer).* |
 | **4. Kekuatan (Strengths)** | Divalidasi pada ribuan playlist nyata kurasi manusia, memberikan konfirmasi empiris mengenai estetika transisi musik. |
 | **5. Kelemahan (Weaknesses)** | Menggunakan data fitur tertutup Spotify API yang bersifat agregat per lagu, tanpa akses ke file audio mentah atau anotasi emosi kontinu berfrekuensi tinggi. |
 | **6. Relevansi & Gap TA** | **DUKUNGAN TEORITIS KONSEP MOOD ARC. Memvalidasi secara objektif bahwa penyusunan playlist berbasis 'Mood Arc' (lintasan transisi gradual) adalah pola ideal yang disukai manusia, memperkuat tujuan metrik Smoothness dan Evenness di TA Andryano.** |
@@ -364,8 +364,8 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **RUJUKAN MUTAKHIR BAB 2. Memperkuat argumentasi dalam kajian pustaka mengenai pergeseran paradigma ekstraksi fitur audio dari handcrafted menuju representasi deep SSL.** |
 
 ---
-### 📌 [P-20] Emotion Manipulation Through Music -- A Deep Learning Interactive Visual Approach (abdalla2024emotion / IEEE ICASSP 2024)
-- **Penulis & Tahun:** Abdalla, A. N., Osborne, J., & Marinescu, R. (2024)
+### 📌 [P-20] Emotion Manipulation Through Music -- A Deep Learning Interactive Visual Approach (abdalla2024emotion / arXiv:2406.08623)
+- **Penulis & Tahun:** Abdalla, A. N., Osborne, J., & Andonie, R. (2024)
 - **Peran / Klaster:** `Interactive Visual & Dynamic Mood Steering`
 - **Dataset:** `MediaEval Emotion in Music & DEAM`
 - **Fitur Audio / Input:** `Dynamic Valence-Arousal trajectory series + interactive user input vector`
@@ -384,7 +384,8 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 ---
 
 ---
-### 📌 [P-21] SynthesizRR: Generating Diverse Datasets with Retrieval Augmentation (divekar2023synthesizrr / NeurIPS 2023)
+### 📌 [P-21] [DIHAPUS / TIDAK RELEVAN] SynthesizRR: Generating Diverse Datasets with Retrieval Augmentation (divekar2023synthesizrr / NeurIPS 2023)
+- **Status:** Sudah dihapus dari `references.bib` karena berada di luar domain playlist/MER (disimpan hanya sebagai arsip audit).
 - **Penulis & Tahun:** Divekar, A. & Durrett, G. (2023)
 - **Peran / Klaster:** `Retrieval Diversity & Anti-Redundancy`
 - **Dataset:** `Large-Scale Unlabeled Corpora & Dense Retrieval Benchmarks`
@@ -402,13 +403,13 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **Landasan mekanisme *artist repetition penalty* pada tahap seleksi kandidat KNN Bab 3 agar daftar putar tidak monoton.** |
 
 ---
-### 📌 [P-22] REMAST: Real-Time Emotion-Based Music Arrangement With Soft Transition (wang2024remast / IEEE TAC 2024)
-- **Penulis & Tahun:** Wang, Z., Ma, L., Zhang, C., Han, B., Xu, Y., dkk. (2024)
+### 📌 [P-22] REMAST: Real-Time Emotion-Based Music Arrangement With Soft Transition (wang2025remast / IEEE TAC 2025, early access 2024)
+- **Penulis & Tahun:** Wang, Z., Ma, L., Zhang, C., Han, B., Xu, Y., dkk. (2025)
 - **Peran / Klaster:** `Soft Emotion Transition & Boundary Jump`
 - **Dataset:** `VGMIDI (3.099 MIDI), DEAM (1.680 klip), PMEmo, Pop1K7`
 - **Fitur Audio / Input:** `Four Music Theory Features + Emotion Trajectory Direction`
-- **Metode Utama:** `REMAST: Fused Emotion Conditioning + Trajectory Direction Correction`
-- **Metrik Evaluasi:** `Transition Smoothness, Abrupt Transition Reduction (-34,2%), Human Listening Score`
+- **Metode Utama:** `REMAST: Fused Emotion Conditioning (Median Emotion, Emotion Concat, Features Concat) + Trajectory Direction Correction`
+- **Metrik Evaluasi:** `Chord Entropy Coherence (CEC) turun 50,6% vs TG-Muhamed (7,51 ± 0,66 -> 3,71 ± 0,31), softness 3,79/5,00 (p < 0,03)`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
@@ -420,7 +421,7 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **6. Relevansi & Gap TA** | **Rujukan otoritatif SOTA untuk formulasi *Boundary Jump Cost* ($\mathcal{BJC}$) pada Bab 2 dan Bab 3.** |
 
 ---
-### 📌 [P-23] Data-Driven Decoding of Russell's Circumplex Model of Affect (belaref2024datadriven / arXiv:2606.16843v1)
+### 📌 [P-23] Data-Driven Decoding of Russell's Circumplex Model of Affect (belaref2026datadriven / arXiv:2606.16843v1)
 - **Penulis & Tahun:** Belaref, A., Sadok, S., Noumir, Z., & Séguier, R. (2026)
 - **Peran / Klaster:** `Revalidasi Geometri Sirkumpleks Russell`
 - **Dataset:** `CoLiTec, TESS (2.800 audio), MSP-Podcast (9.673 turns), Synthetic LLM`
@@ -432,7 +433,7 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | :--- | :--- |
 | **1. Masalah & Tujuan** | Menguji apakah ruang laten model *deep learning* modern secara alami merekonstruksi topologi sirkumpleks Russell tanpa paksaan label. |
 | **2. Metodologi Utama** | Menganalisis geometri ruang laten Transformer audio dan teks menggunakan statistik melingkar. |
-| **3. Temuan Kunci** | Model Transformer modern secara inheren membentuk topologi lingkaran *Valence-Arousal* Russell. |
+| **3. Temuan Kunci** | Model fusi audio-teks wicara merekonstruksi urutan sirkular 8 emosi primer tanpa ketidaksesuaian siklik (Task 1), dan pengujian teks RoBERTa-base + frasa LLM memetakan 21/28 istilah emosi (75%) dalam deviasi sudut delta theta < 30 derajat terhadap rujukan Russell (Task 2). |
 | **4. Kekuatan (Strengths)** | Membuktikan secara empiris bahwa model Russell (1980) tetap relevan dan menjadi geometri alami audio modern. |
 | **5. Kelemahan (Weaknesses)** | Berfokus pada sinyal wicara dan teks, bukan perankingan sekuensial playlist musik. |
 | **6. Relevansi & Gap TA** | **Perisai ilmiah Bab 2 untuk menjawab pertanyaan penguji mengenai relevansi Model Sirkumpleks Russell (1980).** |
@@ -458,11 +459,11 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 ---
 ### 📌 [P-25] A Scalable Framework for Automatic Playlist Continuation on Music Streaming Services (bendada2023scalable / ACM SIGIR 2023)
 - **Penulis & Tahun:** Bendada, W., Salha-Galvan, G., Bouabça, T., & Cazenave, T. (2023)
-- **Peran / Klaster:** `Playlist Continuation & Ablation Benchmark`
+- **Peran / Klaster:** `Two-Stage Playlist Continuation`
 - **Dataset:** `Spotify Million Playlist Dataset (MPD) & Deezer Catalog`
 - **Fitur Audio / Input:** `Track Metadata + Audio/Interaction Embeddings`
-- **Metode Utama:** `Represent-then-Aggregate Scalable APC Framework`
-- **Metrik Evaluasi:** `R-Precision, NDCG, Clicks, Ablation Delta`
+- **Metode Utama:** `Two-Stage Scalable APC Framework (Candidate Retrieval + Reranking)`
+- **Metrik Evaluasi:** `R-Precision, NDCG, Clicks`
 
 | Dimensi Telaah | Uraian Analitis |
 | :--- | :--- |
@@ -472,6 +473,54 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 | **4. Kekuatan (Strengths)** | Standar industri terkini (SIGIR 2023) untuk validasi modular *pipeline* playlist. |
 | **5. Kelemahan (Weaknesses)** | Berfokus pada *continuation* berbasis histori interaksi, bukan kurva *mood-arc* berbasis trajektori audio. |
 | **6. Relevansi & Gap TA** | **Memperkuat kebaruan ($\ge 2022$) dan desain evaluasi modular serta uji ablasi pada Bab 3.** |
+
+---
+### 📌 [P-26] Correcting Time-Continuous Emotional Labels by Modeling the Reaction Lag of Evaluators (mariooryad2015correcting / IEEE TAC 2015, early access 2014)
+- **Penulis & Tahun:** Mariooryad, S. & Busso, C. (2015)
+- **Peran / Klaster:** `Metodologi Anotasi Kontinu & Reaction Lag`
+- **DOI:** `10.1109/TAFFC.2014.2334294`
+- **Temuan Kunci:** Mengidentifikasi jeda waktu reaksi penilai (*evaluator reaction lag*) sekitar 1 sampai 3 detik pada anotasi emosi kontinu akibat proses observasi, penilaian, dan respons motorik.
+- **Relevansi TA:** Mendukung pilihan desain jendela *moving average* 3 *timestamp* (1,5 detik) pada Bab II Subbab `2.1.2` dan Bab III Subbab `3.2`.
+
+---
+### 📌 [P-27] 1000 Songs for Emotional Analysis of Music (soleymani20131000songs / CrowdMM '13)
+- **Penulis & Tahun:** Soleymani, M., Caro, M. N., Schmidt, E. M., Sha, C.-Y., & Yang, Y.-H. (2013)
+- **Peran / Klaster:** `Dataset Pendahulu DEAM`
+- **DOI:** `10.1145/2506364.2506365`
+- **Temuan Kunci:** Memperkenalkan korpus *1000 Songs* beranotasi *Valence-Arousal* urun daya yang kemudian diperluas menjadi korpus DEAM (`1.802` klip) oleh Aljanaki et al. (2017).
+- **Relevansi TA:** Menjelaskan asal-usul protokol anotasi dan pemotongan awal korpus DEAM pada Bab III Subbab `3.2`.
+
+---
+### 📌 [P-28] Controllable Embedding Transformation for Mood-Guided Music Retrieval (wilkins2025controllable / arXiv:2510.20759v3)
+- **Penulis & Tahun:** Wilkins, J., Kim, J., Davies, M. E. P., Bello, J. P., & McCallum, M. C. (2025; v3 Okt 2026)
+- **Peran / Klaster:** `Mood-Guided Retrieval & Embedding Transformation`
+- **DOI:** `10.48550/arXiv.2510.20759`
+- **Temuan Kunci:** Transformasi *embedding* MULE terkendali dengan pencuplikan target proksi mencapai *Mood* P@1 `0,83`, *Genre* P@1 `0,29`, dan *Inst.* J@1 `0,45` di MTG-Jamendo (*Mood* P@1 `0,96` di korpus skala besar).
+- **Relevansi & Keterbatasan:** Menunjukkan relevansi riset transisi *mood* terkini (2025-2026), namun masih terbatas pada 4 kelas *mood* diskrit dan belum memodelkan trajektori kontinu 2 Hz atau batas *outro-intro*.
+
+---
+### 📌 [P-29] Mood-Aware Music Recommendation: Integrating User Affective Signals into Ranking Systems (zeng2026moodaware / arXiv:2606.13858v1)
+- **Penulis & Tahun:** Zeng, T. & Umrawal, A. K. (2026)
+- **Peran / Klaster:** `Affective Ranking & User Study`
+- **DOI:** `10.48550/arXiv.2606.13858`
+- **Temuan Kunci:** Kombinasi pengambilan kandidat kemiripan dan penyaringan emosi berbobot *softmax* di bidang *energy-valence* meningkatkan rerata penilaian studi buta dari `2,67` menjadi `3,59` pada skala Likert 1-5 (`27` pasangan, `6` partisipan, Mann-Whitney $z = -2{,}56$, $p \approx 0{,}01$).
+- **Relevansi & Keterbatasan:** Memperkuat kerangka rekomendasi dua tahap sadar-*mood* dan evaluasi pengguna buta; sampel masih kecil dan belum menangani lintasan kurva *mood-arc*.
+
+---
+### 📌 [P-30] Personalized Dynamic Music Emotion Recognition with Dual-Scale Attention-Based Meta-Learning (zhang2025personalized / AAAI-25)
+- **Penulis & Tahun:** Zhang, D., You, W., Liu, Z., Sun, L., & Chen, P. (2025)
+- **Peran / Klaster:** `Personalized Dynamic MER (PDMER)`
+- **DOI:** `10.1609/aaai.v39i2.32155` (`arXiv:2412.19200`)
+- **Temuan Kunci:** Metode DSAML memisahkan tugas meta-pembelajaran per anotator pada DEAM dan PMEmo; pada DEAM meraih *Arousal* `CCC 0,390 / PCC 0,675 / RMSE 0,202` dan *Valence* `CCC 0,104 / PCC 0,221 / RMSE 0,260`.
+- **Relevansi & Keterbatasan:** Memperkuat argumen subjektivitas persepsi emosi dinamis antar-individu pada Bab II Subbab `2.1.5` dan Tabel `2.1`; tidak menyusun daftar putar *mood-arc*.
+
+---
+### 📌 [P-31] Predicting Music Valence and Arousal via Textual and Multimodal In-Context Learning in Large Language Models (dai2026predicting / arXiv:2610.31202v1)
+- **Penulis & Tahun:** Dai, C.-E., Tan, C.-P., & Yang, Y.-H. (2026)
+- **Peran / Klaster:** `LLM In-Context Learning & Cross-Dataset MER`
+- **DOI:** `10.48550/arXiv.2610.31202`
+- **Temuan Kunci:** Model dasar 91M yang dilatih di DEAM meraih $R^2_V = 0{,}542$ dan $R^2_A = 0{,}529$ dalam korpus, tetapi turun menjadi $R^2_V = -0{,}127$ ($R^2_A = 0{,}660$) di MER60 sebelum diperbaiki via ICL tekstual/multimodal menjadi $R^2_V = 0{,}354\text{--}0{,}427$ dan $R^2_A = 0{,}870\text{--}0{,}874$.
+- **Relevansi & Keterbatasan:** Mempertegas sulitnya generalisasi *Valence* dan variabilitas anotasi *crowdsourcing* DEAM pada Bab II Subbab `2.1.2` dan Tabel `2.1`; evaluasi masih *offline* skala kecil.
 
 ---
 

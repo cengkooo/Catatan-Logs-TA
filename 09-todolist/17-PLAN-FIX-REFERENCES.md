@@ -8,9 +8,9 @@ tags:
   - audit-naskah
   - sempro
   - pedoman-ta
-status: "IN_PROGRESS"
+status: "DONE_WITH_ADVISOR_CHECK"
 target_output: "references.bib bersih & terverifikasi + Bab I-III akurat sesuai PDF asli + daftar pustaka lengkap (Primer/Sekunder/Tersier)"
-last_updated: "2026-12-28"
+last_updated: "2026-12-30"
 source_ref: "proposal-penelitian-andryano-123140205/references.bib"
 aliases:
   - Plan Fix References
@@ -30,7 +30,10 @@ aliases:
 
 ---
 
-## 📊 0. Snapshot Baseline Audit (28 Desember 2026)
+> [!SUCCESS] Pembaruan Akhir `Padat-2B` (30 Desember 2026)
+> Audit & perbaikan `references.bib` sudah selesai dijalankan pada base `b0979c0`: **`55` referensi aktif** (`0` *orphan*, `0` *missing*, `0` warning BibTeX), **`44/55 (80,0%)` ber-DOI**, **`2022-2026 = 28/55 (50,9%)` (LULUS Tabel 5.9)**, **`2024-2026 = 18/55 (32,7%)`**, **`2025-2026 = 13/55 (23,6%)`**, serta 3 *citekey* sudah diseragamkan (`wen2026leakage`, `belaref2026datadriven`, `wang2025remast`). Bug penulis/venue `abdalla2024emotion` (`Răzvan Andonie`, `arXiv:2406.08623`), `month={11}` `spotify2024webapi`, dan TikZ `chapter-3.tex:19` (`55 referensi akademik`) sudah dibereskan. Sisa satu agenda non-teknis: konfirmasi kebijakan **70% (Subbab 8.7) vs 50% (Tabel 5.9)** ke Pak Hafiz lewat **Q4** di [[02-Bank-Pertanyaan-Dosen]].
+
+## 📊 0. Snapshot Baseline Audit (28 Desember 2026 — Historis)
 
 | Metrik Audit | Kondisi Saat Ini | Target / Ketentuan | Status |
 | :--- | :--- | :--- | :---: |

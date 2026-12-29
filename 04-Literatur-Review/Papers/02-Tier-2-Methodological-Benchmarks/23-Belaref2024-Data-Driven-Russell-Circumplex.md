@@ -3,7 +3,7 @@ tier: "Tier 2: Methodological Benchmarks & Audio Similarity"
 title: "Bedah Kritis: Data-Driven Decoding of Russell's Circumplex Model of Affect (Belaref et al., 2026)"
 author: "Amdjed Belaref, Samir Sadok, Zineb Noumir, & Renaud Séguier"
 year: 2026
-citekey: "belaref2024datadriven"
+citekey: "belaref2026datadriven"
 venue: "Submitted to IEEE Transactions on Affective Computing / arXiv:2606.16843v1"
 quartile: "Top-Tier Affective Computing / AI Foundation Models Preprint (Under IEEE Review)"
 dataset: "CoLiTec, TESS (2.800 audio), MSP-Podcast (9.673 speaking turns), & Synthetic Controlled LLM (1.400 phrases)"
