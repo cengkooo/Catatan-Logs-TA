@@ -24,13 +24,13 @@ Pertama, distribusi statistik DMDD yang digunakan pada penelitian ini (18.644 la
 
 ## 2. Audit Validitas Eksekusi W&B *Cloud* dan Lingkungan Komputasi
 
-Proyek W&B `andryanoshevchenkolimbong-itera/TA-123140205-KNN-GAUR-DEAM` mencatat total sembilan *run* hingga 29 Desember 2026. Tabel 1 memetakan seluruh *run* tersebut beserta status validitasnya agar pelacakan eksperimen dapat dipertanggungjawabkan pada saat bimbingan maupun sidang.
+Proyek W&B `andryanoshevchenkolimbong-itera/TA-123140205-KNN-GAUR-DEAM` semula mencatat sembilan *run* hingga 29 Desember 2026. Setelah *run dummy* `lfbhhn5f` (CIFAR-100) dihapus beserta artefaknya pada 29 Desember 2026, tersisa **delapan *run* aktif** pada proyek tersebut. Tabel 1 memetakan seluruh riwayat *run* beserta status validitasnya agar pelacakan eksperimen dapat dipertanggungjawabkan pada saat bimbingan maupun sidang.
 
-**Tabel 1. Audit Sembilan Eksekusi W&B *Cloud* pada Proyek Tugas Akhir**
+**Tabel 1. Audit Riwayat Sembilan Eksekusi W&B *Cloud* (8 Aktif, 1 *Dummy* Dihapus)**
 
 | Run ID | Nama *Run* | Tanggal (UTC) | Commit / Perangkat | Tipe Pekerjaan dan Status Validitas |
 | :--- | :--- | :---: | :--- | :--- |
-| [`lfbhhn5f`](https://forge.coreweave.com/wandb/andryanoshevchenkolimbong-itera/TA-123140205-KNN-GAUR-DEAM/runs/lfbhhn5f) | `legendary-shadow-1` | 19 Nov 2026 | `e7112c1` / CPython 3.11.18 (tanpa GPU) | **Tidak valid (*dummy*).** Sisa templat uji CIFAR-100 (`acc = 0,796302`; `loss = 0,150908`). Tidak terkait data tugas akhir. |
+| `lfbhhn5f` | `legendary-shadow-1` | 19 Nov 2026 | `e7112c1` / CPython 3.11.18 (tanpa GPU) | **Dihapus (*dummy*).** Sisa templat uji CIFAR-100 (`acc = 0,796302`; `loss = 0,150908`). Dihapus permanen beserta artefaknya via API W&B pada 29 Des 2026. |
 | [`ogwewjyr`](https://forge.coreweave.com/wandb/andryanoshevchenkolimbong-itera/TA-123140205-KNN-GAUR-DEAM/runs/ogwewjyr) | `rose-violet-2` | 29 Des 2026 | `7c3dcdd` / `Tesla T4`, Python 3.13.18 | Pemeriksaan lingkungan (`env-check`) dari `colab_runner.ipynb`. Bukan data evaluasi. |
 | [`0ispu2jl`](https://forge.coreweave.com/wandb/andryanoshevchenkolimbong-itera/TA-123140205-KNN-GAUR-DEAM/runs/0ispu2jl) | `comfy-puddle-3` | 29 Des 2026 | `7c3dcdd` / `Tesla T4`, Python 3.13.18 | **Sah.** Analisis dinamika intra-lagu korpus DEAM (`338/1.802 = 18,76%`, Artifact `deam-intra-song-stats:v0`). |
 | [`vljfq95r`](https://forge.coreweave.com/wandb/andryanoshevchenkolimbong-itera/TA-123140205-KNN-GAUR-DEAM/runs/vljfq95r) | `hardy-tree-4` | 29 Des 2026 | `6c6fd3f` / `Tesla T4`, Python 3.13.18 | Pemeriksaan lingkungan (`env-check`) sebelum perbaikan `test_baseline.py`. |
@@ -46,7 +46,7 @@ Terdapat tiga catatan keterbukaan mengenai integritas data lintas perangkat. Per
 
 Kedua, cabang eksperimen irisan DMDD dengan MSD Subset (`224` lagu dan `78` fitur) belum tercatat di W&B *cloud*. Notebook Colab melewati cabang tersebut karena berkas `millionsongsubset.zip` belum tersedia di direktori Google Drive yang terpasang (*mount*). Seluruh angka MSD-224 dalam dokumen ini bersumber dari eksekusi CPU lokal dengan berkas hasil ekstraksi `Eksperimen/src/data/processed/dmdd_msd_subset_78features.csv` (nilai hash SHA-256 `280a8414e6e0b82ca381649144f9f8a250cef6c4d1909ead97ad0d3e5f887db6`).
 
-Ketiga, log notebook Colab melaporkan bahwa arsip hasil tersimpan pada `/content/drive/MyDrive/Tugas Akhir/03_EKSPERIMEN_DAN_METRIK/gaur_dmdd_replication`. Pada pemeriksaan lokal di `G:\My Drive\`, folder tersebut belum terlihat akibat potensi jeda sinkronisasi Google Drive for Desktop. Pengujian otomatis unit (`pytest src/tests/test_baseline.py`) pada Colab mencatat `7 passed, 12 skipped, 2 warnings` dalam 2,94 detik karena korpus DEAM tidak dipasang pada runtime DMDD-only.
+Ketiga, log notebook Colab melaporkan bahwa arsip hasil tersimpan pada `/content/drive/MyDrive/Tugas Akhir/03_EKSPERIMEN_DAN_METRIK/gaur_dmdd_replication`. Pengecekan langsung pada `G:\My Drive\Tugas Akhir\03_EKSPERIMEN_DAN_METRIK\` maupun peramban Google Drive pengguna memastikan folder tersebut tidak ditemukan. Karena Sel 5 notebook juga gagal menemukan `deezer.zip` padahal cabang `if Path("/content/drive/MyDrive").exists()` di Sel 8 bernilai benar, kemungkinan besar Google Colab terpasang ke akun Google berbeda atau ke direktori `/content/drive/MyDrive` lain. Pengujian otomatis unit (`pytest src/tests/test_baseline.py`) pada Colab mencatat `7 passed, 12 skipped, 2 warnings` dalam 2,94 detik karena korpus DEAM tidak dipasang pada runtime DMDD-only.
 
 ---
 
@@ -166,7 +166,7 @@ Untuk memahami keluaran nyata algoritma pada skala satu daftar putar, Tabel 5 me
 
 *Sumber: `Eksperimen/results/playlists/baseline_euclidean_dmdd_playlist.csv` (`PCC = 0,998551`; variansi langkah `3,20e-5`; rerata panjang langkah `0,094498`).*
 
-Daftar putar tersebut memperlihatkan secara jelas kekuatan sekaligus kelemahan struktural model acuan. Di bidang koordinat rata-rata statis, lintasan bergerak hampir membentuk garis lurus dari `(-0,6425; -0,2246)` menuju `(+0,7430; +0,2500)`. Pada kenyataan musikal, daftar putar tanpa penyaring audio ini menempatkan lagu *Misty* (Johnny Mathis, balada jazz klasik) tepat di antara *Shiver* (Coldplay, rock alternatif) dan *Smell The Flowers* (Jerry Reed, *country*) lalu berlanjut ke *Let It Go* (The Ataris, *punk rock*). Ketiadaan anotasi emosi deret waktu internal juga menghalangi pengukuran apakah segmen penutup (*outro*) lagu sebelumnya benar-benar menyambung secara emosional ke segmen pembuka (*intro*) lagu berikutnya (*The Boundary Jump Problem*).
+Daftar putar tersebut memperlihatkan secara jelas kekuatan sekaligus kelemahan struktural model acuan. Di bidang koordinat rata-rata statis, lintasan bergerak hampir membentuk garis lurus dari `(-0,6425; -0,2246)` menuju `(+0,7430; +0,2500)`. Pada kenyataan musikal, daftar putar tanpa penyaring fitur audio ini menyusun urutan lintas katalog yang kontras secara berurutan, yaitu *Shiver* (Coldplay), *Misty* (Johnny Mathis), *Smell The Flowers* (Jerry Reed), dan *Let It Go* (The Ataris), semata-mata karena jarak titik rata-ratanya berdekatan terhadap *waypoint*. Ketiadaan anotasi emosi deret waktu internal juga menghalangi pengukuran apakah segmen penutup (*outro*) lagu sebelumnya benar-benar menyambung secara emosional ke segmen pembuka (*intro*) lagu berikutnya (*The Boundary Jump Problem*).
 
 ---
 
@@ -209,7 +209,7 @@ Daftar tindak lanjut yang dicatat untuk sesi penyuntingan terpisah (belum diubah
 1. **Sinkronisasi `chapter-1.tex` (baris 13):** memperbarui angka replikasi awal pra-perbaikan DEAM (`0,9894`, `0,9916`, `0,6720`, `0,7011`) setelah *re-run* penuh DEAM pada `colab_runner.ipynb` selesai.
 2. **Sinkronisasi `chapter-3.tex` (baris 97):** memperjelas lingkungan eksekusi aktual (`Tesla T4` Google Colab Python 3.13.18 dan CPU lokal Python 3.11.15) dibandingkan spesifikasi rencana awal (`RTX 3070 Ti` / Python 3.10.x).
 3. **Penambahan `references.bib`:** memasukkan entri `bertinmahieux2011msd` (Bertin-Mahieux et al., ISMIR 2011, DOI `10.7916/D8NZ8J07`) serta referensi resmi kebijakan pembatasan API Spotify jika keduanya dikutip pada naskah LaTeX.
-4. **Pembersihan manual:** mengarsipkan atau menghapus *run dummy* `lfbhhn5f` (`legendary-shadow-1`) pada antarmuka web W&B dan memverifikasi sinkronisasi folder Google Drive `Tugas Akhir/03_EKSPERIMEN_DAN_METRIK/gaur_dmdd_replication/`.
+4. **Pembersihan dan sinkronisasi lanjutan:** *run dummy* `lfbhhn5f` (`legendary-shadow-1`) telah dihapus dari W&B *cloud* (tersisa 8 *run* aktif), dan commit `7b458b4` telah didorong ke `origin/main` repositori `Eksperimen-TA`. Penyalinan lokal `Eksperimen/results/` ke `G:\My Drive\Tugas Akhir\03_EKSPERIMEN_DAN_METRIK\gaur_dmdd_replication` dapat dilakukan bila diperlukan sebagai cadangan luring.
 
 ---
 
