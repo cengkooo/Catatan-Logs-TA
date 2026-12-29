@@ -523,6 +523,38 @@ Tabel ini merangkum komparasi menyeluruh terhadap 25 artikel ilmiah pilihan yang
 - **Relevansi & Keterbatasan:** Mempertegas sulitnya generalisasi *Valence* dan variabilitas anotasi *crowdsourcing* DEAM pada Bab II Subbab `2.1.2` dan Tabel `2.1`; evaluasi masih *offline* skala kecil.
 
 ---
+### 📌 [P-32] Content-driven Music Recommendation: Evolution, State of the Art, and Challenges (deldjoo2024content / Computer Science Review 2024)
+- **Penulis & Tahun:** Deldjoo, Y., Schedl, M., & Knees, P. (2024)
+- **Peran / Klaster:** `Survei Content-Driven & Sequential Music Recommendation`
+- **DOI:** `10.1016/j.cosrev.2024.100618` (`arXiv:2107.11803v2`)
+- **Temuan Kunci:** Meninjau 55 studi rekomendasi musik berbasis konten melalui *onion model* 5 lapis (sinyal, EMD, konten pakar, konten pengguna, fitur turunan) dan memetakan 6 tantangan utama termasuk *context-awareness* dan *sequence recommendation*.
+- **Relevansi TA:** Menutup celah survei *automatic playlist generation* / rekomendasi sekuensial pada Bab I dan Bab II Subbab `2.1.6` serta Tabel `2.1`.
+
+---
+### 📌 [P-33] "Beyond the past": Leveraging Audio and Human Memory for Sequential Music Recommendation (tran2025beyond / ACM RecSys '25)
+- **Penulis & Tahun:** Tran, V.-A., Sguerra, B., Meseguer-Brocal, G., Briand, L., & Moussallam, M. (2025)
+- **Peran / Klaster:** `Sequential Music Recommendation (Audio + Cognitive Memory)`
+- **DOI:** `10.1145/3705328.3748018` (`arXiv:2507.17356v2`)
+- **Temuan Kunci:** Model **REACTA** mengestimasi aktivasi memori ACT-R untuk trek baru melalui kemiripan audio pada katalog 50.000 lagu (2023), meraih `NDCG_Exp = 3,30%` pada rekomendasi trek belum didengar (`REACTA-P`).
+- **Relevansi & Keterbatasan:** Menunjukkan relevansi fitur audio pada rekomendasi sekuensial modern, namun berfokus pada aktivasi memori dan eksplorasi trek baru, bukan lintasan *Valence-Arousal* kontinu.
+
+---
+### 📌 [P-34] Text2Playlist: Generating Personalized Playlists from Text on Deezer (delcluze2025text2playlist / arXiv:2501.05894v1)
+- **Penulis & Tahun:** Delcluze, M., Khoury, A., Vast, C., Arnaudo, V., Briand, L., Bendada, W., & Bouabça, T. (2025)
+- **Peran / Klaster:** `Industrial Playlist Generation`
+- **DOI:** `10.48550/arXiv.2501.05894`
+- **Temuan Kunci:** Diterapkan pada layanan produksi Deezer (5% pengguna premium Jul 2024, diperluas ke 20% Okt 2024); `45%` playlist hasil pembangkitan kembali didengarkan pada hari berikutnya dibanding `27%` playlist manual.
+- **Relevansi & Keterbatasan:** Bukti adopsi industri pembangkitan daftar putar modern berbasis *mood*/kueri teks; belum mengendalikan kontinuitas emosi *outro-intro*.
+
+---
+### 📌 [P-35] Sample Size Requirements for the Central Limit Theorem for Skewed Distributions: A simulation study (aziz2025sample / JOSMA 2025)
+- **Penulis & Tahun:** Aziz, S., Nayem, H. M., & Kibria, B. M. G. (2025)
+- **Peran / Klaster:** `Metodologi Statistik & Justifikasi Uji Non-Parametrik`
+- **DOI:** `10.22452/josma.vol7no2.2`
+- **Temuan Kunci:** Simulasi Monte Carlo menunjukkan ambang klasik `n >= 30` tidak menjamin normalitas pada distribusi miring (*skewed*).
+- **Relevansi TA:** Mendampingi `kwak2017central` di Bab III Subbab `3.6.3` dan memperkuat alasan pemilihan uji non-parametrik Wilcoxon Signed-Rank Test.
+
+---
 
 ## 📐 TAB 2: Kamus Notasi & Glosarium Matematis
 

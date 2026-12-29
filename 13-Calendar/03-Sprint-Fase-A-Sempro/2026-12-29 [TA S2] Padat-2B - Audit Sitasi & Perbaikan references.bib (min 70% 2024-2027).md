@@ -15,7 +15,7 @@ gcal_summary: "[TA S2] Padat-2B: Audit Sitasi & Perbaikan references.bib (>=70% 
 - **Tanggal:** `2026-12-29` | **Jam:** `13:30 - 15:30 WIB`
 - **Tautan Sprint:** [[Sprint-2-Bab2-Baseline]] | [[Kalender-Blok-Semester-8]] | [[Roadmap-Sempro]] | [[17-PLAN-FIX-REFERENCES]] | [[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]
 - **Google Event ID:** `kk7p7n6senm1hbejdchriur5e8`
-- **Status Eksekusi:** **SELESAI (30 Des 2026)** | **Hasil Live `thesis.bbl`:** `55` referensi aktif (`0` *orphan*, `0` *missing*, `0` warning BibTeX), **`44/55 (80,0%)` ber-DOI**, **`2022-2026 = 28/55 (50,9%)` (LULUS Tabel 5.9)**, **`2023-2026 = 22/55 (40,0%)`**, **`2024-2026 = 18/55 (32,7%)`**, **`2025-2026 = 13/55 (23,6%)`**. Subset SOTA (`28` paper): `2024-2026 = 16/28 (57,1%)`, `2022-2026 = 24/28 (85,7%)`. Agenda konfirmasi `70%` vs `50%` tercatat di **Q4** [[02-Bank-Pertanyaan-Dosen]].
+- **Status Eksekusi:** **SELESAI + OPSI 2 (30 Des 2026)** | **Hasil Live `thesis.bbl`:** `64` referensi aktif (`0` *orphan*, `0` *missing*, `0` warning BibTeX), **`51/64 (79,7%)` ber-DOI**, **`2022-2026 = 33/64 (51,6%)` (LULUS Tabel 5.9, buffer +2)**, **`2023-2026 = 26/64 (40,6%)`**, **`2024-2026 = 22/64 (34,4%)`**, **`2025-2026 = 16/64 (25,0%)`**. Penambahan Opsi 2: 3 klasik Bab III (`yeo2000new`, `tukey1977exploratory`, `cover1967nearest`), 3 pendukung CLT/dB SPL (`kwak2017central`, `aziz2025sample`, `whoitu2022h870`), dan 3 PDF baru `2024-2025` (`deldjoo2024content`, `tran2025beyond`, `delcluze2025text2playlist`; kedua folder `referensi/` berisi **51 PDF**). Agenda konfirmasi `70%` vs `50%` tercatat di **Q4** [[02-Bank-Pertanyaan-Dosen]].
 
 ## Catatan / Deliverable
 
@@ -132,7 +132,7 @@ flowchart TD
 | [x] | `ifpi2025global` | Portal resmi IFPI | Ganti URL umum `/resources/` ke `https://www.ifpi.org/our-industry/global-music-report/` (atau siaran pers resmi laporan 2025 + `urldate={2026-12-30}`) |
 | [x] | `gaur2024smooth` | Verifikasi Springer | `LNCS 14633`, `pages={162--178}`, `doi={10.1007/978-3-031-56992-0_11}` sudah benar (tidak diubah) |
 | [ ] | `cardoso2011moodetector`, `likert1932technique`, 4 buku teks | Spot-check opsional | Tambah ISBN/URL/DOI hanya jika terverifikasi dari halaman penerbit; biarkan kosong daripada menebak |
-
+	
 - **Exit Gate:** seluruh koreksi metadata bersumber dari PDF lokal atau laman resmi penerbit.
 
 ---
@@ -173,12 +173,12 @@ flowchart TD
 > [!note] Guardrail `AGENTS.md`
 > Dilarang menambahkan entri `.bib` sebelum PDF terunduh ke `referensi/` dan abstrak/metodologi/hasil kuantitatifnya dibaca. Jika ada kandidat gagal diakses atau kurang relevan, ganti dengan kandidat cadangan arXiv/ISMIR/RecSys sebelum masuk Fase 4.
 
-| Done | File Target di `referensi/` | Kandidat Paper | ID / Sumber | Titik Sitasi Rencana |
-| :---: | :--- | :--- | :--- | :--- |
-| [x] | `45_artikel_2025_Controllable Embedding Transformation for Mood-Guided Music Retrieval.pdf` | Wilkins, J., Kim, J., Davies, M. E. P., Bello, J. P., & McCallum, M. C. (Okt 2025) | `arXiv:2510.20759` | Bab `1.1`, Bab `2.1.6`, Tabel `2.1` |
-| [x] | `46_artikel_2026_Mood-Aware Music Recommendation Integrating User Affective Signals into Ranking Systems.pdf` | Zeng, T. & Umrawal, A. K. (Jun 2026) | `arXiv:2606.13858` | Bab `1.1`, Bab `2.1.6`, Tabel `2.1`, Bab `3.3` |
-| [x] | `47_artikel_2024_Personalized Dynamic Music Emotion Recognition with Dual-Scale Attention-Based Meta-Learning.pdf` | Zhang, D., You, W., Liu, Z., Sun, L., & Chen, P. (**AAAI-25**, vol. 39 no. 2 hal. 1629-1637, `doi:10.1609/aaai.v39i2.32155`) | `arXiv:2412.19200` / AAAI-25 | Bab `2.1.5`, Tabel `2.1` |
-| [x] | `48_artikel_2026_Predicting Music Valence and Arousal via Textual and Multimodal In-Context Learning in Large Language Models.pdf` | Dai, C.-E., Tan, C.-P., & Yang, Y.-H. (Okt 2026) | `arXiv:2610.31202` | Bab `2.1.2`, Tabel `2.1` |
+| Done | File Target di `referensi/`                                                                                                        | Kandidat Paper                                                                                                               | ID / Sumber                  | Titik Sitasi Rencana                           |
+| :--: | :--------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------- | :--------------------------- | :--------------------------------------------- |
+| [x]  | `45_artikel_2025_Controllable Embedding Transformation for Mood-Guided Music Retrieval.pdf`                                        | Wilkins, J., Kim, J., Davies, M. E. P., Bello, J. P., & McCallum, M. C. (Okt 2025)                                           | `arXiv:2510.20759`           | Bab `1.1`, Bab `2.1.6`, Tabel `2.1`            |
+| [x]  | `46_artikel_2026_Mood-Aware Music Recommendation Integrating User Affective Signals into Ranking Systems.pdf`                      | Zeng, T. & Umrawal, A. K. (Jun 2026)                                                                                         | `arXiv:2606.13858`           | Bab `1.1`, Bab `2.1.6`, Tabel `2.1`, Bab `3.3` |
+| [x]  | `47_artikel_2024_Personalized Dynamic Music Emotion Recognition with Dual-Scale Attention-Based Meta-Learning.pdf`                 | Zhang, D., You, W., Liu, Z., Sun, L., & Chen, P. (**AAAI-25**, vol. 39 no. 2 hal. 1629-1637, `doi:10.1609/aaai.v39i2.32155`) | `arXiv:2412.19200` / AAAI-25 | Bab `2.1.5`, Tabel `2.1`                       |
+| [x]  | `48_artikel_2026_Predicting Music Valence and Arousal via Textual and Multimodal In-Context Learning in Large Language Models.pdf` | Dai, C.-E., Tan, C.-P., & Yang, Y.-H. (Okt 2026)                                                                             | `arXiv:2610.31202`           | Bab `2.1.2`, Tabel `2.1`                       |
 
 - [x] Unduh PDF langsung dari `https://arxiv.org/pdf/<id>.pdf`.
 - [x] Ekstrak header halaman 1, abstrak, metodologi, dataset, metrik, dan kesimpulan menggunakan `pypdf`; seluruh author, tahun, dan angka kunci eksak terverifikasi.
