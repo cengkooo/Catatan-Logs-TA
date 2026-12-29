@@ -36,6 +36,7 @@ Seluruh modul diurutkan secara kronologis berdasarkan tahapan pengembangan riset
 ├── 09-Peta-Kode-Code-Walkthrough.md                 ◄── (23 Nov) Peta modul Python untuk bobot 10% sidang (Lampiran 4)
 ├── 10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur.md  ◄── (28 Des) Audit & perbaikan baseline Gaur pada DEAM
 ├── 11-Log-Replikasi-Murni-Gaur-DMDD.md              ◄── (29 Des) Replikasi murni Gaur (2023) pada DMDD & MSD Subset 224
+├── 12-Bedah-Hasil-Replikasi-Gaur-2023.md            ◄── (29 Des) Bedah hasil Colab T4, 9 run W&B, & CSV lokal (bahasa akademik)
 └── README.md                                        ◄── Indeks navigasi modul eksperimen
 ```
 
@@ -56,6 +57,7 @@ Seluruh modul diurutkan secara kronologis berdasarkan tahapan pengembangan riset
 | **09** | **Peta Kode Code Walkthrough** | 23 Nov 2026 | Pemetaan file Python (`generate_playlist.py`, `metrics.py`, dll.) terhadap rumus matematika untuk membidik nilai sempurna 10% sidang. | [[09-Peta-Kode-Code-Walkthrough]] |
 | **10** | **Rencana Perbaikan Baseline DEAM** | 28 Des 2026 | Audit bug `NaN` `sample_45000ms` (`98,11% -> 18,76%`), *off-by-one* Pers. 5, dan persiapan re-run. | [[10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur]] |
 | **11** | **Log Replikasi Murni Gaur (DMDD & MSD)** | 29 Des 2026 | Replikasi ketat algoritma Gaur §6.2–§8.2 pada `DMDD` (`18.644` lagu, cocok persis Tabel 2 & 3) + irisan `MSD Subset` (`224 × 78` fitur). | [[11-Log-Replikasi-Murni-Gaur-DMDD]] |
+| **12** | **Bedah Hasil Replikasi Gaur (2023)** | 29 Des 2026 | Audit 9 run W&B *cloud* (peringatan dummy `lfbhhn5f`), perbandingan GPU `Tesla T4` vs CPU lokal, 5 grafik 300 dpi, dan pembahasan akademik selaras naskah LaTeX. | [[12-Bedah-Hasil-Replikasi-Gaur-2023]] |
 
 ---
 
