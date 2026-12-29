@@ -11,7 +11,9 @@ date: 2026-11-24
 
 # 📚 Tutorial 03: Review Paper & Matriks Sintesis Literatur Otomatis
 
-Pedoman Tugas Akhir ITERA mewajibkan minimal **15 referensi primer** dengan minimal **70% berasal dari 3 tahun terakhir**. Di vault ini, Anda tidak perlu lagi membuat tabel rangkuman literatur secara manual di Word atau Excel. Sistem telah menggunakan mesin **Dataview** yang otomatis membuat tabel perbandingan dari setiap catatan paper yang Anda tulis.
+Pedoman Tugas Akhir ITERA memuat dua rujukan kebaruan: **Subbab 8.7** (min. **70% dalam 3 tahun terakhir**) dan **Tabel 5.9** (min. **50% dalam 5 tahun terakhir**). Laporkan keduanya secara terpisah (status konfirmasi ada di Q4 pada [[02-Bank-Pertanyaan-Dosen]]). Aturan teknis highlight 5 warna, path `referensi/highlighted/`, dan QA otomatis diatur di [[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]].
+
+Di vault ini, tabel perbandingan disusun otomatis memakai **Dataview** dari frontmatter setiap catatan paper.
 
 ---
 
@@ -38,18 +40,23 @@ Di bagian paling atas catatan paper, terdapat blok metadata di antara tanda `---
 title: "The Impact of Playlist Characteristics on Coherence"
 author: "Schweiger et al."
 year: 2025
-dataset: "Spotify Millions User Playlists"
+venue: "EPJ Data Science"
+citekey: "schweiger2025impact"
+tier: "tier-1"
+doc_type: "paper"
+dataset: "Spotify Million Playlist Dataset (MPD)"
 metode: "Sequential Transition Coherence Analysis"
+gap_utama: "Belum menguji koherensi lintasan intra-lagu dinamis 2 Hz"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/15_artikel_2025_..._BONGKAR.pdf"
 tags:
+  - literatur
   - paper-review
-  - playlist-coherence
-  - spotify
 ---
 ```
 
 > [!IMPORTANT]
-> **Aturan Wajib:**
-> Selalu pastikan tag **`- paper-review`**, nama **`author`**, tahun **`year`**, **`dataset`**, dan **`metode`** terisi dengan benar. Properti inilah yang dibaca oleh mesin Dataview untuk dimasukkan ke tabel master.
+> **Aturan wajib:** isi `author`, `year`, `venue`, `citekey`, `tier`, `dataset`, `metode`, `gap_utama`, `highlight_status`, serta tag `paper-review` agar tabel Dataview di [[Matriks-Sintesis]] dan validator `scripts/validate_paper_highlights.py` terbaca lengkap.
 
 ---
 
@@ -71,9 +78,9 @@ Setelah Anda menyimpan catatan paper baru:
 2. Anda akan melihat tabel komparasi otomatis yang disusun oleh Dataview:
 
 ```dataview
-TABLE author AS "Penulis", year AS "Tahun", dataset AS "Dataset", metode AS "Metode"
-FROM #paper-review
-SORT year DESC
+TABLE author AS "Penulis", year AS "Tahun", dataset AS "Dataset", metode AS "Metode", highlight_status AS "Highlight"
+FROM "04-Literatur-Review/Papers/02-Tier-2-Methodological-Benchmarks"
+SORT file.name ASC
 ```
 
 3. Tanpa perlu mengetik satu baris tabel pun, paper baru Anda langsung muncul di posisi teratas (terurut dari tahun terbaru), lengkap dengan link yang bisa diklik menuju catatan lengkapnya!

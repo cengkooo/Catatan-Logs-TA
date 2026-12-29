@@ -8,12 +8,16 @@ tags:
   - research-gap
   - audit-forensik
 date: 2026-11-24
-status: "COMPLETED (21/21 Papers Audited)"
+status: "SUPERSEDED_BY_51_PDF_SOP (Wave 1: 21/21 Audited)"
 framework_ref: "[[07-Tutorial-Bedah-Paper]]"
+sop_ref: "[[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]]"
 target_dir: "04-Literatur-Review/Papers/"
 ---
 
-# 📋 Task: Bedah Kritis 21 Paper Referensi Riset (Framework 11 Langkah)
+# 📋 Task: Bedah Kritis Paper Referensi Riset (Wave 1: 21 Paper, Diperluas ke 51 PDF)
+
+> [!INFO] Pembaruan cakupan (30 Desember 2026)
+> Daftar 21 paper di bawah merupakan **Wave 1 (historis)**. Korpus `referensi/` kini berisi **51 PDF** (50 aktif + `21_` arsip `archived_skip`). Pelacakan aktif Batch 0 sampai Batch 9, highlight 5 warna di `referensi/highlighted/`, dan QA otomatis kini mengikuti **[[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]]**, **[[PLAN-2026-12-28-02-plan-highlight-referensi-pdfcraft]]**, serta skrip `scripts/validate_paper_highlights.py`.
 
 Dokumen ini adalah lembar kerja eksekusi operasional (*Action Checklist*) untuk membedah secara forensik seluruh 21 berkas jurnal/prosiding pada folder [referensi](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/referensi) menggunakan metodologi 11 langkah dari [[07-Tutorial-Bedah-Paper]].
 
@@ -84,7 +88,7 @@ flowchart TD
 
 - [x] **Paper 01: Gaur (2023)**
   * **Berkas PDF:** `01_artikel_2023_Mood-Dynamic Playlist Interpolating a Path of Emotions Using a KNN Algorithm.pdf`
-  * **Catatan Target:** `04-Literatur-Review/Papers/Gaur2023-Mood-Dynamic.md`
+  * **Catatan Target:** `04-Literatur-Review/Papers/01-Tier-1-Core-Foundation/01-Gaur2023-Mood-Dynamic.md`
   * **Fokus Audit:** Evaluasi Two-Stage KNN, metrik Smoothness/Evenness, dan akar struktural *boundary jump problem* akibat nilai rata-rata statis.
 - [x] **Paper 02: Aljanaki et al. (2017)**
   * **Berkas PDF:** `02_artikel_2017_Developing a Benchmark for Emotional Analysis of Music.pdf`
@@ -153,7 +157,7 @@ flowchart TD
 - [x] **Paper 18: Yang et al. (2007)** — `Yang2007-MER-Role-of-Individuality.md` (Variasi individual persepsi mood)
 - [x] **Paper 19: Sun et al. (2025)** — `Sun2025-HuBERT-Music-Mood.md` (Model transformer HuBERT untuk audio)
 - [x] **Paper 20: Abdalla et al. (2024)** — `Abdalla2024-Emotion-Manipulation-Music.md` (Manipulasi emosi interaktif)
-- [x] **Paper 21: Divekar et al. (2023)** — `Divekar2023-Synthesizrr-Diverse-Datasets.md` (Data augmentation sintesis)
+- [x] **Paper 21: Divekar et al. (2023)** — `03-Tier-3-Contextual-Auxiliary/21-Divekar2023-Synthesizrr-Diverse-Datasets.md` *(Status saat ini: **arsip / dilewati**, dihapus dari `references.bib`)*
 
 ---
 

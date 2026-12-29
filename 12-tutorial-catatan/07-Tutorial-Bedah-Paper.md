@@ -13,6 +13,9 @@ date: 2026-11-24
 
 Dokumen ini memuat protokol baku audit forensik karya ilmiah untuk menyaring substansi, memverifikasi klaim empiris, mendeteksi cacat eksperimental (*red flags*), dan merumuskan *research gap* 3 lapis untuk Tugas Akhir Teknik Informatika ITERA.
 
+> [!INFO] Peraturan highlight 5 warna, path resmi, dan QA
+> Untuk aturan teknis penyorotan PDF di `referensi/highlighted/`, skema log JSON v2, ambang kepadatan per Tier, verifikasi anti-halusinasi, dan guardrail *Open Data*, ikuti **[[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]]**.
+
 ---
 
 ## 🧭 Langkah Operasional Bedah Paper

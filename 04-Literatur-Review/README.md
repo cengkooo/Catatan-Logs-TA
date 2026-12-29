@@ -5,18 +5,19 @@ tags:
   - index
   - matriks-sintesis
   - state-of-the-art
-date: 2026-12-28
+date: 2026-12-30
 ---
 
 # Pusat Studi Literatur & Matriks Riset (04-Literatur-Review)
 
-Direktori ini disinkronkan langsung dengan folder `referensi/` (**44 berkas PDF**: `01_`–`44_`) dan naskah LaTeX (`proposal-penelitian-andryano-123140205/references.bib`: **47 sitasi aktif**).
+Direktori ini disinkronkan dengan folder `referensi/` (**51 berkas PDF**: `01_` sampai `51_`, 50 aktif + `21_` arsip `archived_skip`) dan naskah LaTeX (`proposal-penelitian-andryano-123140205/references.bib`: **64 sitasi aktif** per 30 Desember 2026).
 
-> **Sinkronisasi Terakhir:** 28 Desember 2026
-> **Distribusi PDF di `Papers/` (44 berkas unik + 2 catatan ringkas `00a`/`00b`):**
+> **Acuan wajib bedah paper & highlight 5 warna:** [[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]] (output tunggal di `referensi/highlighted/`, validator `scripts/validate_paper_highlights.py`).
+> **Sinkronisasi Terakhir:** 30 Desember 2026
+> **Distribusi PDF di `Papers/` (target 53 berkas: 51 PDF + `00a`/`00b`):**
 > - **Tier 1 (`01-Tier-1-Core-Foundation/`):** 8 catatan PDF + `00a`/`00b` (10 berkas)
-> - **Tier 2 (`02-Tier-2-Methodological-Benchmarks/`):** 18 catatan PDF
-> - **Tier 3 (`03-Tier-3-Contextual-Auxiliary/`):** 18 catatan PDF *(termasuk `21-Divekar2023` yang ditandai arsip/tidak digunakan)*
+> - **Tier 2 (`02-Tier-2-Methodological-Benchmarks/`):** 18 catatan PDF lama + **7 catatan baru `45_` sampai `51_`** (25 berkas)
+> - **Tier 3 (`03-Tier-3-Contextual-Auxiliary/`):** 18 catatan PDF *(termasuk `21-Divekar2023` berstatus arsip/dihapus dari `.bib`)*
 
 ---
 
@@ -42,7 +43,7 @@ Direktori ini disinkronkan langsung dengan folder `referensi/` (**44 berkas PDF*
 
 ---
 
-## Klasifikasi & Filterisasi 44 Berkas `referensi/`
+## Klasifikasi & Filterisasi 51 Berkas `referensi/`
 
 ### Tier 1 — Core Foundation & Baseline Acuan (8 PDF + `00a`/`00b`)
 Inti teori, dataset DEAM, model acuan KNN, audit kebocoran data, koherensi playlist, dan *reaction lag* anotator:
@@ -53,11 +54,12 @@ Inti teori, dataset DEAM, model acuan KNN, audit kebocoran data, koherensi playl
 Metodologi evaluasi, *foundation model*, *soft transition*, uji ablasi, standar *listening test*, regulasi etika, dan buku teks fitur audio:
 - `07` (`06_` PDF) Eerola & Anderson (2026) · `08` (`07_` PDF) Li et al. / MERT (2024) · `09` Kang & Herremans (2025) · `10` (`12_` PDF) Thomé et al. (2022) · `11` (`13_` PDF) Daikoku et al. (2022) · `12` (`14_` PDF) Tomasi et al. (2023) · `13` (`16_` PDF) Cardoso et al. (2011) · `22` Wang et al. / REMAST (2024) · `23` Belaref et al. (2026) · `24` Meyes et al. (2019) · `25` Bendada et al. (2023)
 - **Baru disinkronkan:** `27` Jolliffe & Cadima (2016) · `29` ITU-R BS.1116-3 (2015) · `31` Lee et al. (2021) · `33` Liyanarachchi et al. (2025) · `34` Montecchio et al. (2020) · `40` UU RI No. 27 Tahun 2022 · `44` Lerch (2012, *edisi ke-1, belum masuk `.bib`*)
+- **Batch 9 (`2024 sampai 2026`, sudah aktif di `.bib`):** `45` Wilkins et al. (2025) · `46` Zeng et al. (2026) · `47` Zhang et al. (2025) · `48` Dai et al. (2026) · `49` Deldjoo et al. (2024) · `50` Tran et al. (2025) · `51` Delcluze et al. (2025)
 
 ### Tier 3 — Contextual, Auxiliary & Toolchain (18 PDF)
 Konteks dataset/metode pendamping, paper primer *toolchain* Python, dan dasar fitur klasik:
 - `14` (`04_` PDF) Delbouys et al. (2018) · `15` (`10_` PDF) Liu et al. (2024) · `16` (`11_` PDF) Pyrovolakis et al. (2022) · `17` Defferrard et al. / FMA (2017) · `18` Yang et al. (2007) · `19` Sun (2025) · `20` Abdalla et al. (2024)
-- **Arsip / Tidak Digunakan di Naskah:** `21` Divekar & Durrett (2023, *dihapus dari `references.bib`*) · `28` Brost et al. / MSSD (2019) · `30` ITU-R BS.1534-3 / MUSHRA (2015)
+- **Arsip / Dilewati (`archived_skip`):** `21` Divekar & Durrett (2023, *dihapus dari `references.bib`*) · **Pendamping belum di `.bib`:** `28` Brost et al. / MSSD (2019) · `30` ITU-R BS.1534-3 / MUSHRA (2015)
 - **Baru disinkronkan (Toolchain & Fitur Klasik):** `32` librosa (2015) · `35` NumPy (2020) · `36` pandas (2010) · `37` PyTorch (2019) · `38` SciPy (2020) · `39` scikit-learn (2011) · `42` Logan (2000, *belum masuk `.bib`*) · `43` Scheirer (1998, *belum masuk `.bib`*)
 
 > **Catatan:** Sumber di `references.bib` yang berformat buku/paper klasik tanpa berkas PDF lokal (seperti `wilcoxon1945individual`, `cronbach1951coefficient`, `spearman1904proof`, `likert1932technique`, `yang2011music`, `muller2021fundamentals`, `knees2016music`, `ricci2022recommender`, `panda2023audio`, `ifpi2025global`) tetap aktif disitasi di naskah.

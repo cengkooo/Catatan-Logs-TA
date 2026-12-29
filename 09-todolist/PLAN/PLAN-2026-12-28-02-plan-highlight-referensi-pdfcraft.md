@@ -20,14 +20,13 @@ related_folders:
   - "Eksperimen/"
   - "referensi/"
   - "referensi/XX_/"
-  - "referensi/highlighted_bongkar/"
-  - "referensi/jurnal/"
+  - "referensi/highlighted/"
+  - "referensi/jurnal as md/"
 related_files:
   - "Catatan-Memori/Catatan-Memori-Logs/09-todolist/17-PLAN-FIX-REFERENCES.md"
   - "Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/07-Tutorial-Bedah-Paper.md"
-  - "referensi/XX_"
-  - "referensi/highlighted_bongkar/_ringkasan/Ringkasan_Batch_"
-  - "referensi/jurnal"
+  - "Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight.md"
+  - "scripts/validate_paper_highlights.py"
 tags:
   - todolist
   - plan-artifact
@@ -107,10 +106,10 @@ Contoh konkret:
 
 ### 2.3 Konvensi Penyimpanan Non-Destruktif
 
-- **Folder output:** `referensi/highlighted_bongkar/` (terpisah dari `referensi/*.pdf` asli dan `referensi/audit_highlighted/*_AUDIT.pdf`).
+- **Folder output resmi tunggal:** `referensi/highlighted/` (terpisah dari `referensi/*.pdf` asli dan `referensi/audit_highlighted/*_AUDIT.pdf`; salinan `proposal-penelitian-andryano-123140205/referensi/` tidak diubah oleh workflow ini).
 - **Nama file output:** `<nama_asli_tanpa_ext>_BONGKAR.pdf` (contoh: `01_artikel_2023_Mood-Dynamic Playlist..._BONGKAR.pdf`).
-- **Laporan ringkasan per batch:** gunakan `comments_summarize` ke `referensi/highlighted_bongkar/_ringkasan/Ringkasan_Batch_<N>.pdf` (diurutkan per halaman/warna untuk bahan baca cepat jelang Sempro).
-- **Catatan indeks terstruktur (opsional saat eksekusi):** simpan log JSON per PDF di `referensi/highlighted_bongkar/_logs/<no>.json` berisi daftar halaman, kutipan, warna, Step, dan status sinkron ke `04-Literatur-Review/Papers/`.
+- **Laporan ringkasan per PDF:** gunakan `comments_summarize(sort="page")` ke `referensi/highlighted/_ringkasan/Ringkasan_<No>_<PenulisTahun>.pdf`.
+- **Log indeks terstruktur skema v2:** simpan di `referensi/highlighted/_logs/batch_<N>_summary.json` sesuai [[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]] dan validasi dengan `scripts/validate_paper_highlights.py`.
 
 ---
 
@@ -226,7 +225,7 @@ Fokus 11 langkah difokuskan ke **Step 0, 4, 5, 6, 7, 10** (+ abstrak/kesimpulan 
 
 ---
 
-### Batch 4: Tier 2 Transisi, Playlist & Evaluasi Manusia (5 PDF | 69 hal.)
+### Batch 4: Tier 2 Transisi, Playlist & Evaluasi Manusia (5 PDF | 59 hal.)
 
 | No. PDF | Berkas / Ringkas | Hal. / Ukuran | Catatan `.md` Padanan | Status Awal | Est. Highlight | Fokus Utama |
 | :---: | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -238,7 +237,7 @@ Fokus 11 langkah difokuskan ke **Step 0, 4, 5, 6, 7, 10** (+ abstrak/kesimpulan 
 
 ---
 
-### Batch 5: Tier 2 Konteks Playlist, Skip, PCA & Survei (5 PDF | 77 hal.)
+### Batch 5: Tier 2 Konteks Playlist, Skip, PCA & Survei (5 PDF | 81 hal.)
 
 | No. PDF | Berkas / Ringkas | Hal. / Ukuran | Catatan `.md` Padanan | Status Awal | Est. Highlight | Fokus Utama |
 | :---: | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -263,7 +262,7 @@ Fokus 11 langkah difokuskan ke **Step 0, 4, 5, 6, 7, 10** (+ abstrak/kesimpulan 
 
 ---
 
-### Batch 7: Tier 3 Kontekstual & Pendamping MER (8 PDF | 126 hal.; `21` arsip di luar hitung aktif)
+### Batch 7: Tier 3 Kontekstual & Pendamping MER (8 PDF | 121 hal.; `21` arsip dilewati)
 
 Fokus ringkas: **Step 0, 1, 6 (angka utama), 7 (1 limitasi), 9, 10**.
 
@@ -300,6 +299,23 @@ Mode ringkas (8 sampai 15 highlight/paper):
 
 ---
 
+### Batch 9: Tambahan `2024 sampai 2026` (7 PDF | 74 hal., ditambahkan 30 Des 2026)
+
+| No. PDF | Berkas / Ringkas | Hal. | Citekey `.bib` | Status Awal | Fokus Utama |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| `45` | Wilkins et al. (2025) Controllable Embedding | 5 | `wilkins2025controllable` | Bersih | Transformasi embedding mood-guided, P@1 `0,83` / `0,96`. |
+| `46` | Zeng et al. (2026) Mood-Aware Music Rec | 13 | `zeng2026moodaware` | Bersih | Studi buta `2,67 -> 3,59` (`27` pasang, `p ≈ 0,01`). |
+| `47` | Zhang et al. (2025) Personalized Dynamic MER | 9 | `zhang2025personalized` | Bersih | AAAI-25, DEAM Arousal PCC `0,675`, Valence `0,221`. |
+| `48` | Dai et al. (2026) Predicting V-A via LLM ICL | 5 | `dai2026predicting` | Bersih | DEAM base & generalisasi lintas korpus MER60. |
+| `49` | Deldjoo et al. (2024) Content-driven Rec Survey | 29 | `deldjoo2024content` | Bersih | 55 artikel, *onion model* 5 lapis, tantangan *sequence rec*. |
+| `50` | Tran et al. (2025) Beyond the Past (REACTA) | 6 | `tran2025beyond` | Bersih | ACM RecSys '25, 50.000 trek, `NDCG_Exp = 3,30%`. |
+| `51` | Delcluze et al. (2025) Text2Playlist Deezer | 7 | `delcluze2025text2playlist` | Bersih | Retensi playlist sistem `45%` vs manual `27%`. |
+
+> [!INFO] Pembaruan status aturan (30 Desember 2026)
+> Aturan operasional terbaru, ambang kepadatan per Tier, skema JSON v2, dan validator otomatis kini dipusatkan di **[[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]]**. Total korpus saat ini adalah **51 PDF (1.089 halaman)**: **50 PDF aktif (1.061 halaman)** + `21_` arsip (28 halaman, `archived_skip`).
+
+---
+
 ## 6. SOP Operasional Per PDF dengan MCP PdfCraft
 
 Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
@@ -321,10 +337,10 @@ Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
    - Panggil `render_preview` minimal pada 3 halaman sampel (hal. 1 abstrak, 1 halaman tabel/hasil hijau, 1 halaman limitasi/kesimpulan merah/ungu).
    - Pastikan tidak ada highlight meleset ke kolom sebelah (pada PDF 2 kolom), tidak ada teks tertutup warna pekat, dan tidak ada tumpang tindih tak sengaja. Bila salah, pakai `edit_undo` atau `comment_delete` lalu perbaiki.
 6. **Simpan Non-Destruktif & Ekspor Ringkasan:**
-   - `doc_save(doc=..., path=".../referensi/highlighted_bongkar/<nama>_BONGKAR.pdf")`.
+   - `doc_save(doc=..., path=".../referensi/highlighted/<nama>_BONGKAR.pdf")`.
    - Verifikasi jumlah anotasi dengan `comment_list(doc=...)`.
    - `doc_close(doc=...)` agar RAM/sesi PdfCraft tetap ringan.
-   - Di akhir setiap batch, buat PDF rangkuman batch dengan `comments_summarize`.
+   - Ekspor ringkasan per PDF dengan `comments_summarize(sort="page")` ke `referensi/highlighted/_ringkasan/Ringkasan_<No>_<PenulisTahun>.pdf`.
 7. **Sinkronisasi Catatan & Audit Silang:**
    - Perbarui catatan `.md` di `04-Literatur-Review/Papers/` hanya jika ditemukan fakta baru, angka terkoreksi, *red flag* baru, atau calon sitasi baru.
    - Tandai temuan yang berhubungan dengan [17-PLAN-FIX-REFERENCES.md](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/Catatan-Memori/Catatan-Memori-Logs/09-todolist/17-PLAN-FIX-REFERENCES.md) (mis. `26_Mariooryad` untuk *reaction lag*, `34_Montecchio` untuk *skip*, `31_Lee` untuk lintas budaya).
@@ -334,7 +350,7 @@ Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
 ## 7. Checklist Quality Assurance (QA) & Definition of Done
 
 ### Kriteria Lolos Per PDF
-- [ ] File output tersimpan di `referensi/highlighted_bongkar/*_BONGKAR.pdf` (PDF asli tidak berubah).
+- [ ] File output tersimpan di `referensi/highlighted/*_BONGKAR.pdf` (PDF asli tidak berubah).
 - [ ] Seluruh 5 kategori warna terpakai secara proporsional (pengecualian wajar untuk standar/regulasi/toolchain bila tidak ada *future work* akademik).
 - [ ] *Yellow-Only Acid Test* lolos: membaca highlight 🟨 Kuning saja sudah menjelaskan masalah, metode, hasil inti, dan kesimpulan dokumen.
 - [ ] Setiap angka 🟩 Hijau sudah diverifikasi langsung di PDF asli (tanpa pembulatan/interpretasi salah).
@@ -343,9 +359,9 @@ Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
 - [ ] Seluruh field `contents` memakai format `[KATEGORI | Step X] ... -> Kaitan: ...`.
 
 ### Kriteria Lolos Keseluruhan
-- [ ] **43/43 PDF aktif** selesai di-highlight (plus keputusan final untuk arsip `21_Synthesizrr`).
+- [ ] **50/50 PDF aktif** selesai di-highlight (`21_Synthesizrr` tercatat `archived_skip`).
 - [ ] `03_Russell1980` berhasil di-OCR dengan `ocrs` dan seluruh teks pentingnya sudah *searchable* + ter-highlight.
-- [ ] Seluruh **9 file `Ringkasan_Batch_<N>.pdf`** tersedia di `referensi/highlighted_bongkar/_ringkasan/`.
+- [ ] Seluruh **50 file `Ringkasan_<No>_<PenulisTahun>.pdf`** tersedia di `referensi/highlighted/_ringkasan/`.
 - [ ] Tidak ada peringatan *faux redaction* yang muncul akibat highlight baru saat dicek dengan `doc_audit_redactions` (sample check).
 - [ ] Indeks progres (tabel status 44 berkas) selesai terisi 100% dan temuan baru tersinkron ke `04-Literatur-Review/Papers/`.
 

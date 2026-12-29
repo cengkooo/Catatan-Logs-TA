@@ -71,7 +71,7 @@ LIMIT 5
 - ✍️ **Draf Naskah:** [[Bab-1-Pendahuluan]] | [[Bab-2-Tinjauan-Pustaka]] | [[Bab-3-Metodologi]] | [[Turnitin-Similarity-Ledger|Turnitin Similarity & Parafrase]]
 - 💬 **Riwayat Prompt AI:** [[README|08-Prompt-History]] | [[Prompt-2026-12-29]] | [[Prompt-2026-12-28]] | [[Prompt-2026-12-27]] | [[Prompt-2026-12-12]] | [[Prompt-2026-12-11]]
 - 📜 **Pedoman Resmi IF ITERA:** [[09-pedoman-ta-itera-lengkap|Buku Pedoman Lengkap]] | [[07-format-isi-naskah-ta|format-isi-ta]] | [[04b-cheatsheet-format-unesco|format-penulisan-unesco]] | [[08-checklist-dokumen-wajib|dokumen-wajib]]
-- 📖 **Pusat Panduan & Tutorial:** [[00-Index-Tutorial|12-Tutorial-Catatan (Indeks Master Tutorial Vault)]]
+- 📖 **Pusat Panduan & Tutorial:** [[00-Index-Tutorial|12-Tutorial-Catatan (Indeks Master Tutorial Vault)]] | [[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight|SOP Bedah Paper & Highlight 5 Warna]]
 - 🛠️ **Panduan Sistem & Tooling:** [[tutorial-catatan|Panduan Vault & Hotkeys]] | [[obsidian-connect-google|Integrasi Google Workspace]]
 
 ---
