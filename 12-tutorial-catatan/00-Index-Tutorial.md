@@ -27,6 +27,7 @@ flowchart TD
     T0 --> T5["05: Persiapan Bimbingan & TASYS"]
     T0 --> T6["06: Cheatsheet Hotkeys & Plugin"]
     T0 --> T7["07: Framework Bedah Paper (11 Step)"]
+    T0 --> T8["08: SOP Workflow Bedah Paper & 5 Warna"]
 ```
 
 | Modul | Judul Panduan | Kapan Harus Membaca Modul Ini? |
@@ -38,6 +39,7 @@ flowchart TD
 | **[[05-Tutorial-Persiapan-Bimbingan-dan-TASYS]]** | **Persiapan Bimbingan Dosen & Syarat TASYS** | Sebelum & sesudah bimbingan: mencatat notulensi, membawa lembar diskusi, dan mengawal syarat 4 pertemuan TASYS. |
 | **[[06-Tutorial-Hotkeys-dan-Cheatsheet-Plugin]]** | **Cheatsheet Tombol Pintas & Solusi Kendala** | Kartu contekan tombol cepat (`Alt+T`, `Alt+C`, `Alt+S`, `Alt+Y`, `Alt+K`) dan penanganan token expired. |
 | **[[07-Tutorial-Bedah-Paper]]** | **Framework Bedah Paper Ilmiah (11 Langkah)** | Saat membaca & mereview paper referensi: audit forensik klaim vs bukti, deteksi red flags, dan gap 3 lapis. |
+| **[[08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight]]** | **SOP & Peraturan Workflow Bedah Paper dan Highlight 5 Warna** | Acuan wajib sebelum dan selama membedah PDF di `referensi/`: konvensi warna, JSON v2, QA, lisensi Open Data, dan sinkronisasi 4 titik. |
 
 ---
 
