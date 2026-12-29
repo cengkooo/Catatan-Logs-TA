@@ -48,6 +48,8 @@ flowchart TD
 | **[[14-Task-Generate-Slides-Typst-dari-Naskah]]** | Fundamental TA + Coding Typst Slide (`metadata.toml`, *relative path*, auto-build `Ctrl+S`) | Slide Bimbingan & Sempro Selaras 100% dengan Naskah LaTeX | 1–2 Jam |
 | **[[15-Task-Struktur-LaTeX-Dokumen-Administrasi]]** | Sistem SSOT LaTeX (`metadata.tex` & `build.ps1`) untuk 10 Form Administrasi TA | PDF Form Sempro & Sidang Akhir Siap Cetak | 2–3 Jam |
 | **[[16-Task-Checklist-Dokumen-Bimbingan-Pak-Hafiz]]** | Berkas yang Cukup Dibawa untuk Bimbingan Pertama (12 Des) + Plan TA 1–TA 2 Semester 8 | 4 Berkas Wajib + Timeline Des–Jun & Alur Bicara 5 Menit | 15 Menit |
+| **[[17-PLAN-FIX-REFERENCES]]** | Perbaikan Metadata `references.bib`, Audit Klaim Sitasi Bab I–III, & Pelengkapan Sumber Primer–Sekunder–Tersier | `references.bib` terverifikasi + `thesis.pdf` akurat + analisis rasio kebaruan | 4–6 Jam |
+| **[[18-PLAN-LANJUTAN-2026-12-29-MANUAL-DAN-EKSEKUSI]]** | Rencana Lanjutan 29 Des 2026: Prioritas Aksi Manual (`M1`–`M8`) + Eksekusi Fase 0–5 (Colab Web, Sinkronisasi Angka, Referensi, & Handoff Bab II) | Baseline re-run bersih + backup Drive + sinkron 18,76% + 2022–2026 ≥ 50% | 2–3 Jam *(+ tunggu ekstraksi)* |
 
 ---
 
