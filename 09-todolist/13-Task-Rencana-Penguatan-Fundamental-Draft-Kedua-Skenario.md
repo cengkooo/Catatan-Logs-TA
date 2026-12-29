@@ -78,7 +78,7 @@ flowchart TD
   - Bedah kelemahan inheren baseline Gaur & Donnelly (2020/2023) pada dataset DMDD yang hanya memiliki satu nilai rata-rata per lagu.
   - Rujuk pembuktian Wang et al. (2024 / *REMAST*, IEEE TAC) \cite{wang2024remast} bahwa mengejar kecocokan emosi seketika (*real-time fit*) tanpa peredaman inersia transisi selalu memicu sentakan struktural (*jarring boundary shock*).
 - [x] **A.1.4 — Injeksi Profil Kuantitatif Keras Dataset DEAM:**
-  - Sajikan data konkret: korpus DEAM (Aljanaki et al., 2017) memuat 1.802 lagu dengan anotasi dinamis 2 Hz manusia; **98,11% trek mengalami pergeseran emosi internal nyata** (jarak Euclidean rata-rata $\Delta = 0,1937$ hingga $0,5950$).
+  - Sajikan data konkret: korpus DEAM (Aljanaki et al., 2017) memuat 1.802 klip dengan anotasi dinamis 2 Hz manusia; **18,76% (338/1.802) klip berpindah kuadran emosi** pada segmen stabil `15,0s–44,5s` (jarak Euclidean rata-rata $\Delta = 0,1261$, maks. $0,6004$, rentang *Arousal* hingga $0,5950$).
   - Nyatakan *Research Gap Statement* secara tegas dalam satu kalimat di akhir Subbab 1.1.
 - [x] **A.1.5 — Penyelarasan 3 Rumusan Masalah, 3 Tujuan, dan 5 Batasan Penelitian:**
   - Pastikan RM 1 (desain arsitektur dua tahap), RM 2 (evaluasi metrik Smoothness & Evenness komparatif terhadap Gaur 2020), dan RM 3 (magnitudo intra-song shift & penalti Boundary Jump Cost) memiliki target indikator kuantitatif yang terukur secara operasional pada Subbab 1.3 dan batasan ketat pada Subbab 1.4.
@@ -198,7 +198,7 @@ flowchart TD
 
 | Dokumen Sasaran | Fokus Pembaruan Utama | Status Saat Ini | Aksi Berikutnya |
 | :--- | :--- | :---: | :---: |
-| `01-Skenario-Murni/Bab-1-Pendahuluan.md` | Injeksi Opsi A (Russell+Belaref), DEAM 98.11%, REMAST 2024, 3 RM/Tujuan | `COMPLETED` | Siap dikompilasi / disinkronkan ke LaTeX |
+| `01-Skenario-Murni/Bab-1-Pendahuluan.md` | Injeksi Opsi A (Russell+Belaref), DEAM 18,76%, REMAST 2024, 3 RM/Tujuan | `COMPLETED` | Siap dikompilasi / disinkronkan ke LaTeX |
 | `01-Skenario-Murni/Bab-2-Tinjauan-Pustaka.md` | Teori Sirkumpleks Modern, Lag Eerola, SOTA Table 14 Paper, Kerangka Pemikiran | `COMPLETED` | Siap dikompilasi / disinkronkan ke LaTeX |
 | `01-Skenario-Murni/Bab-3-Metodologi.md` | Protokol Wen 2025, Formulasi Matematika Lengkap $\mathcal{BJC}$, 540 Batch Run | `COMPLETED` | Siap dikompilasi / disinkronkan ke LaTeX |
 | `02-Skenario-User/Bab-1-Pendahuluan.md` | Injeksi Fondasi Teori + Justifikasi Psikoakustik, RM 4 & Tujuan 4 User Study | `COMPLETED` | Siap dikompilasi / disinkronkan ke LaTeX |

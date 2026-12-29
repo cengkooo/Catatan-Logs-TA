@@ -86,7 +86,7 @@ Penelitian mengenai sistem pembangkitan playlist dan analisis afektif musik tela
 
 ### 2.2.1 Sintesis Kesenjangan Riset (*Three-Tier Research Gap*)
 Berdasarkan telaah komprehensif pada Tabel 2.1, sintesis kesenjangan penelitian dirumuskan ke dalam tiga lapis:
-1. **Lapis 1 (Celah Teoretis dan Desain Baseline):** Model acuan pembangkitan mood-arc Gaur dan Donnelly (2020, 2023) bertumpu pada dataset DMDD yang hanya menyediakan label statis tunggal per lagu. Akibatnya, sistem mengasumsikan suasana hati lagu bersifat konstan, mengabaikan fakta empiris DEAM bahwa 98,11% lagu mengalami pergeseran afektif internal nyata.
+1. **Lapis 1 (Celah Teoretis dan Desain Baseline):** Model acuan pembangkitan mood-arc Gaur dan Donnelly (2020, 2023) bertumpu pada dataset DMDD yang hanya menyediakan label statis tunggal per lagu. Akibatnya, sistem mengasumsikan suasana hati lagu bersifat konstan, mengabaikan fakta empiris DEAM bahwa 18,76% (338/1.802) klip berpindah kuadran pada segmen stabil 15,0 s sampai 44,5 s ($\Delta = 0,1261$; maks. $0,6004$).
 2. **Lapis 2 (Celah Metodologis Komparasi):** Penelitian terkini seperti REMAST (Wang et al., 2024) telah membuktikan pentingnya meredam sentakan transisi (*soft transition*) dengan memanfaatkan inersia emosi masa lalu, namun metodenya bekerja dengan menyintesis komposisi simbolik baru (MIDI). Di sisi lain, layanan penyiaran musik digital komersial (Spotify, Deezer) bekerja dengan mengurasi rekaman audio gelombang utuh yang tidak boleh diubah strukturnya.
 3. **Lapis 3 (Posisi Kebaruan Tugas Akhir):** Belum ada penelitian yang mengadaptasi prinsip transisi halus (*soft transition*) ke dalam mekanisme perankingan trek rekaman audio utuh menggunakan representasi trajektori dinamis 2 Hz pada korpus benchmark DEAM. Tugas Akhir ini mengisi celah tersebut dengan merumuskan penalti *Boundary Jump Cost* $\mathcal{BJC}$ guna menjamin kontinuitas transisi antarlagu pada penyusunan mood-arc playlist.
 
@@ -98,7 +98,7 @@ Alur logika yang menghubungkan identifikasi kesenjangan literatur dengan peranca
 
 ```mermaid
 flowchart TD
-    Masalah["Kelemahan Struktural Model Acuan (Gaur & Donnelly, 2020):<br/>Pencocokan titik statis (static-point matching) mengabaikan dinamika internal lagu,<br/>memicu The Boundary Jump Problem pada sambungan outro-intro trek."] --> Bukti["Bukti Empiris SOTA:<br/>1. DEAM: 98,11% trek mengalami pergeseran emosi internal (Delta = 0,1937 - 0,5950).<br/>2. Schweiger et al. (2025): Lompatan transisi Delta > 0,25 menaikkan skip rate hingga 37%.<br/>3. Wang et al. (2024 / REMAST): Soft transition mereduksi kekacauan transisi harmoni hingga 50,6%."]
+    Masalah["Kelemahan Struktural Model Acuan (Gaur & Donnelly, 2020):<br/>Pencocokan titik statis (static-point matching) mengabaikan dinamika internal lagu,<br/>memicu The Boundary Jump Problem pada sambungan outro-intro trek."] --> Bukti["Bukti Empiris SOTA:<br/>1. DEAM: 18,76% (338/1.802) klip berpindah kuadran (Delta = 0,1261; rentang Arousal maks. 0,5950).<br/>2. Schweiger et al. (2025): Lompatan transisi Delta > 0,25 menaikkan skip rate hingga 37%.<br/>3. Wang et al. (2024 / REMAST): Soft transition mereduksi kekacauan transisi harmoni hingga 50,6%."]
     
     Bukti --> Teori["Landasan Teoretis & Validitas Representasi:<br/>1. Russell (1980) & Belaref et al. (2024): Ruang 2D Valence-Arousal terbukti sebagai geometri alami AI.<br/>2. Eerola et al. (2026): Arousal r=0,68 vs Valence r=0,42, serta perceptual lag 1,5-3,0s.<br/>3. Kang et al. (2025): Formulasi sudut arah trajektori polar theta = atan2(Delta A, Delta V)."]
     

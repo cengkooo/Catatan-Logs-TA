@@ -49,7 +49,7 @@ date: 2026-11-25
   - **Urgensi Industri:** Transisi antarlagu yang melompat kasar di ruang emosi ($\Delta > 0,25$) menaikkan tingkat pembatalan dengar (*skip rate*) hingga **37%**.
   - **Baseline Gaur (2023):** Pembangkitan *mood-arc* 2 tahap (KNN di sekitar *waypoint* + penyaringan akustik) memakai titik rata-rata statis $(\bar{v}, \bar{a})$ per lagu.
 - **Kolom Kanan — Akar Masalah DEAM (`chapter-1.tex:15-17`):**
-  - **98,11% dari 1.802 klip DEAM** (anotasi 2 Hz) mengalami pergeseran emosi internal ($\Delta = 0,1937$, rentang dinamis $0,5950$).
+  - **18,76% (338 dari 1.802) klip DEAM** (anotasi 2 Hz, `15,0s–44,5s`, `0` NaN) berpindah kuadran emosi ($\Delta = 0,1261$, maks. `0,6004`, rentang *Arousal* maks. `0,5950`).
   - **The Boundary Jump Problem:** *Outro* lagu $i$ melompat tajam saat bertemu *intro* lagu $i+1$, meskipun rata-rata statis keduanya berdekatan.
 - **Penutup Slide 3 (Kalimat Gap Riset):**
   - *Gap:* Belum ada studi yang menguji apakah pemanfaatan trajektori dinamis *mood* internal lagu menghasilkan transisi *mood-arc* yang lebih koheren dibanding *static-point matching*.
@@ -59,16 +59,17 @@ date: 2026-11-25
 ### Slide 4: Bukti Empiris Replikasi Baseline pada Korpus DEAM
 - **Komponen Typst:** `#slide-header(...)` + `#grid(columns: (1.12fr, 1fr))` berisi `#image(...)` dan `#table(...)` + `#memory-recall(...)`
 - **Aset Visual Kiri:** [`Slides/assets/experiments/baseline_deam_traversal_plot.png`](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/Slides/assets/experiments/baseline_deam_traversal_plot.png)
-- **Tabel Metrik Kanan (sumber: `metrics_comparison_deam.csv`):**
+- **Tabel Metrik Kanan (replikasi bersih DMDD `4.500` daftar putar; lihat `chapter-3.tex` Tabel 3.1):**
 
-| Metrik Jarak | PCC | Evenness V-A | Step Audio |
-| :--- | :---: | :---: | :---: |
-| Cosine | `0,9781` | `0,000349` | `0,3506` |
-| Euclidean | `0,9876` | `0,000238` | `0,3106` |
-| Manhattan | `0,9762` | `0,000290` | `0,2895` |
+| Metrik Jarak | PCC | Evenness V-A | Catatan |
+| :--- | :---: | :---: | :--- |
+| Euclidean | `0,9593` | `0,000121` | Paling merata |
+| Manhattan | `0,9551` | `0,000126` | Setara p-norm |
+| Jaccard | `0,9429` | `0,000186` | Lemah di audio MSD-224 |
+| Cosine | `0,9613` | `0,000832` | Variansi `6,9×` lebih buruk |
 
-- **Interpretasi & Catatan Teknis DEAM (`chapter-1.tex:17, 49`):**
-  - PCC $> 0,97$ merupakan artefak rute diagonal buatan (Q3–Q1 hingga `0,9950`); pada rute lintas kuadran (Q1–Q2/Q4) turun ke `0,6628`–`0,7189`.
+- **Interpretasi & Catatan Teknis (`chapter-1.tex:17, 49`):**
+  - Skor PCC tinggi terutama muncul pada rute diagonal (`0,9979` DMDD; `0,8892` MSD-224); pada rute lintas kuadran turun ke `0,8828` (DMDD `Vertical Q3–Q2`) dan `0,4078–0,4481` (MSD-224 `Vertical Q3–Q2`). Re-run komparatif DEAM dijadwalkan di TA 2.
   - **Catatan Prapemrosesan DEAM (Batasan 1.4):** 15 detik awal klip diabaikan (adaptasi anotator), sehingga analisis bertumpu pada **30 detik segmen stabil (60 timestamp)**.
 
 ---

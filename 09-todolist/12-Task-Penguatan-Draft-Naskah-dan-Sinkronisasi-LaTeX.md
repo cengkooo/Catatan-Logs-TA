@@ -51,7 +51,7 @@ flowchart TD
 
     subgraph S2["2. Ekstraksi Bukti & Formulasi Matematis"]
         direction TB
-        E1["Angka Konkret: Asimetri V-A (r=0.68 vs 0.42), Lag 1.5-3.0s, Shift DEAM 98.11%"]
+        E1["Angka Konkret: Asimetri V-A (r=0.809 vs 0.669), Window 1.5s, Shift DEAM 18.76%"]
         E2["Audit Metodologi: Song-Level Holdout Anti-Leakage (Wen 2025)"]
         E3["Formulasi: Boundary Jump Cost, Trajectory Angle, Composite Ranking"]
     end
@@ -95,7 +95,7 @@ Target Berkas:
   - Masukkan data komparasi rute baseline Gaur: nilai *smoothness* tinggi (0,9950) hanya terjadi pada rute buatan diagonal (Q3 ke Q1), sedangkan pada rute lintas kuadran realistis (Q1 ke Q2 dan Q1 ke Q4), performa *smoothness* jatuh ke rentang 0,6628 hingga 0,7189.
 - [ ] **Langkah 1.1.4 — Injeksi Profil Kuantitatif Dataset DEAM (Aljanaki et al., 2017):**
   - Paparkan data konkret korpus benchmark DEAM \cite{aljanaki2017developing}: 1.802 klip musik berdurasi 45 detik dengan anotasi dinamis 2 Hz (dinilai setiap 0,5 detik oleh manusia).
-  - Tampilkan data statistik: **98,11% lagu pada DEAM mengalami pergeseran emosi internal nyata** (jarak Euclidean rata-rata pergeseran awal ke akhir $\Delta = 0,1937$ dan rentang dinamis hingga $0,5950$).
+  - Tampilkan data statistik: **18,76% (338/1.802) klip pada DEAM berpindah kuadran emosi** pada segmen stabil `15,0s–44,5s` (jarak Euclidean rata-rata $\Delta = 0,1261$, maks. $0,6004$, dan rentang dinamis *Arousal* hingga $0,5950$).
   - Nyatakan *Research Gap Statement* secara tegas dalam satu kalimat lugas.
 
 ### 1.2 Penajaman Rumusan Masalah, Tujuan, & Batasan (Subbab 1.2 – 1.6)

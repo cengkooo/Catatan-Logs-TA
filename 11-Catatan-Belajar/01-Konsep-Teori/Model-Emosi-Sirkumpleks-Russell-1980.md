@@ -67,7 +67,7 @@ Setiap keadaan emosi musik merupakan satu titik koordinat $(v, a)$ dalam lingkar
 
 ### 2. Akar Masalah Baseline Gaur & Donnelly (2020):
 - Model acuan Gaur & Donnelly hanya mengambil **satu nilai rata-rata statis $(\bar{v}, \bar{a})$** untuk seluruh durasi lagu.
-- **Fakta di dataset DEAM:** 98,11% lagu mengalami fluktuasi mood dinamis signifikan dari detik ke-15 hingga detik ke-45.
+- **Fakta di dataset DEAM:** 18,76% (`338/1.802`) klip berpindah kuadran emosi pada segmen stabil detik ke-15,0 sampai 44,5 (`0` NaN; $\Delta = 0,1261$, maks. `0,6004`).
 - Akibatnya, lagu yang di awal tenang $(v=0.7, a=0.2)$ namun di akhir menjadi sangat keras/menghentak $(v=0.7, a=0.85)$ akan diwakili oleh titik tengah $(v=0.7, a=0.525)$. Saat disambungkan dengan lagu berikutnya, terjadi *boundary jump shock* yang merusak pengalaman pendengar.
 
 ### 3. Solusi Tugas Akhir Kita:

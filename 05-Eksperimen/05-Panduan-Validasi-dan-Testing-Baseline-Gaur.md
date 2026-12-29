@@ -105,9 +105,9 @@ python "EXPERIMENT/Code/baseline_gaur/experiments/run_experiment.py" --playlist_
 ```
 
 **Hasil yang Harus Anda Periksa:**
-1. **Ringkasan Tabel Metrik di Konsol:**
+1. **Ringkasan Tabel Metrik di Konsol *(arsip hasil awal DEAM pra-patch; lihat `12-Bedah-Hasil-Replikasi-Gaur-2023.md` untuk hasil replikasi bersih DMDD & MSD-224, sedangkan re-run DEAM dijadwalkan di TA 2)*:**
    ```text
-   === EXPERIMENTAL RESULTS SUMMARY ON DEAM (Gaur 2023 Metrics) ===
+   === EXPERIMENTAL RESULTS SUMMARY ON DEAM (Gaur 2023 Metrics - PRA-PATCH) ===
       Metric  Smoothness (PCC)  Evenness V-A Var  Evenness Audio Var  Mean V-A Step  Mean Audio Step
       Cosine          0.978100          0.000349            0.005409       0.043573         0.350620
    Euclidean          0.987591          0.000238            0.005082       0.044077         0.310623

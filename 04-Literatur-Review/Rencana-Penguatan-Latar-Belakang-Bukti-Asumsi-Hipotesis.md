@@ -38,9 +38,9 @@ flowchart TD
     end
 
     subgraph BuktiEmpiris ["🔬 Bukti Keras Dataset DEAM (1.802 Lagu)"]
-        DATA1["Mean Displacement Start(15s)->End(45s) = <b>0.1937</b>"]
+        DATA1["Mean Displacement Start(15s)->End(44.5s) = <b>0.1261</b>"]
         DATA2["Mean Intra-Song Range: V=<b>0.1178</b>, A=<b>0.1351</b>"]
-        DATA3["<b>98.11%</b> lagu mengalami pergeseran posisi afektif nyata!"]
+        DATA3["<b>18.76%</b> (338/1.802) klip berpindah kuadran emosi!"]
     end
 
     subgraph SolusiTA ["🚀 Solusi Tugas Akhir Andryano"]
@@ -62,7 +62,7 @@ Model Toulmin adalah standar tertinggi dalam filsafat sains untuk menyusun argum
 | Elemen Toulmin | Uraian Operasional dalam Tugas Akhir Ini |
 | :--- | :--- |
 | **1. Claim (Klaim Sentral)** | Mempertimbangkan *dynamic mood trajectory* internal lagu menghasilkan playlist dengan transisi antarlagu yang secara signifikan lebih koheren dan mulus dibanding pendekatan *static-point matching* (Gaur & Donnelly, 2024). |
-| **2. Grounds / Data (Bukti Empiris Keras)** | **(a) Profiling DEAM (1.802 lagu):** Lagu di DEAM memiliki rata-rata pergeseran jarak Euclidean awal-ke-akhir sebesar $\Delta = 0.1937$ (maks. $0.4823$) dan $98.11\%$ lagu mengalami pergeseran kuadran afektif nyata.<br/>**(b) Replikasi Baseline Gaur (540 Batch Run):** Nilai Smoothness Gaur yang tinggi ($0.9950$) hanya terjadi pada rute garis lurus diagonal Q3 $\to$ Q1. Pada rute kuadran minoritas (Q1 $\to$ Q2 dan Q1 $\to$ Q4), Smoothness baseline runtuh ke angka **$0.6628$ – $0.7189$** akibat ketiadaan informasi trajektori dan mekanisme look-ahead. |
+| **2. Grounds / Data (Bukti Empiris Keras)** | **(a) Profiling DEAM (1.802 klip, 15,0s–44,5s, 0 NaN):** Klip di DEAM memiliki rata-rata pergeseran jarak Euclidean awal-ke-akhir sebesar $\Delta = 0.1261$ (maks. $0.6004$) dan $18.76\%$ ($338/1.802$) klip berpindah kuadran emosi.<br/>**(b) Replikasi Mandiri Baseline Gaur (DMDD 4.500 & MSD-224 1.800):** Skor kelurusan tinggi hanya muncul pada rute diagonal (`0.9979` DMDD; `0.8892` MSD-224), sedangkan pada rute non-diagonal turun tajam (terendah `Vertical Q3–Q2` `0.8828` DMDD dan `0.4078–0.4481` MSD-224; rerata horizontal `0.5033` MSD-224). *(Re-run penuh DEAM dijadwalkan di TA 2.)* |
 | **3. Warrant (Prinsip Penghubung)** | Musik adalah seni temporal. Ketika dua lagu disambung dalam playlist, telinga manusia merespons transisi lokal pada *titik sambung* (detik-detik akhir lagu $i$ bertemu detik-detik awal lagu $i+1$). Menyamakan nilai rata-rata statis $(\bar{V}, \bar{A})$ mengabaikan posisi akhir lagu $i$, sehingga memicu lompatan perseptual tajam (*Boundary Jump*). |
 | **4. Backing (Landasan Literatur Primer)** | - **Eerola & Anderson (2026):** Meta-analisis 144 studi MER membuktikan inersia temporal Arousal sangat kuat dan pendengar memerlukan latensi adaptasi ~1-2 detik.<br/>- **Tomasi et al. (2023) & Schweiger et al. (2025):** Menunjukkan bahwa diskontinuitas sekuensial antarlagu menurunkan kepuasan pendengar secara drastis.<br/>- **Russell (1980):** Membuktikan ruang emosi kontinu ortogonal 2D (Valence-Arousal) memungkinkan kalkulasi lintasan vektor diferensial. |
 | **5. Qualifier (Derajat Kepastian)** | Berlaku secara signifikan pada korpus musik yang memiliki dinamika afektif internal dengan durasi pemutaran $\ge 30$ detik. |
@@ -111,7 +111,7 @@ quadrantChart
 1. **Tantangan Subjektivitas Anotasi Valence:** Anotasi Valence memiliki *inter-rater agreement* lebih rendah dibanding Arousal (Aljanaki 2017, Eerola 2026).  
    *Mitigasi:* Menerapkan filter *moving average* peredam noise dan memberikan bobot adaptif pada komponen Arousal yang berinersia stabil.
 2. **Potensi Kritik 'Smoothness Gaur Sudah 0.995':** Penguji awam mungkin mengira Gaur sudah sempurna.  
-   *Mitigasi:* Kita memiliki data batch 540 eksperimen yang membuktikan angka 0.995 adalah artefak rute diagonal, sedangkan pada rute kuadran minoritas (Q1 $\to$ Q2), performa Gaur anjlok ke **0.6628**.
+   *Mitigasi:* Replikasi mandiri DMDD (`4.500`) dan MSD-224 (`1.800`) membuktikan skor tinggi hanya terjadi pada rute diagonal (`0.9979` / `0.8892`), sedangkan pada rute lintas kuadran turun ke `0.8828` (DMDD `Vertical Q3–Q2`) dan `0.4078–0.4481` (MSD-224 `Vertical Q3–Q2`).
 
 ---
 
@@ -187,13 +187,13 @@ Hasil eksekusi komputasional `analyze_intra_song_dynamics.py` pada 1.802 lagu DE
 | :--- | :---: | :---: | :---: | :--- |
 | **Rata-rata Rentang Intra-Lagu (Max - Min)** | **$0.1178$** | **$0.1351$** | — | Emosi berayun lebih dari 12–14% skala di dalam 30 detik! |
 | **Rentang Maksimum Intra-Lagu** | $0.5070$ | $0.5950$ | — | Pada lagu tertentu, ayunan emosi mencakup $>50\%$ total ruang! |
-| **Rata-rata Pergeseran Awal $\to$ Akhir** | — | — | **$0.1937$** | Jarak perpindahan titik awal ke akhir rata-rata mencapai hampir 0.2. |
+| **Rata-rata Pergeseran Awal $\to$ Akhir** | — | — | **$0.1261$** | Jarak perpindahan Euclidean dari `15.0s` ke `44.5s` (maks. `0.6004`, median `0.1039`). |
 | **Pergeseran Euclidean Maksimum** | — | — | **$0.4823$** | Lagu dapat berpindah sejauh setengah ruang koordinat emosi. |
-| **Persentase Lagu Berpindah Posisi Afektif** | — | — | **$\mathbf{98.11\%}$** | **1.768 dari 1.802 lagu** mengalami pergeseran posisi koordinat! |
+| **Persentase Lagu Berpindah Kuadran** | — | — | **$\mathbf{18.76\%}$** | **338 dari 1.802 klip** berpindah kuadran pada jendela valid `15.0s–44.5s` (`0` NaN). |
 
 > [!TIP]
 > **Argumen Mematikan untuk Bab 1:**  
-> *"Data empiris membuktikan bahwa 98.11% lagu pada dataset DEAM mengalami pergeseran koordinat afektif nyata sepanjang durasinya, dengan rata-rata perpindahan jarak Euclidean sebesar $0.1937$. Menyamakan lagu-lagu tersebut sebagai satu titik statis rata-rata sama saja dengan membuang $15\% - 35\%$ informasi afektif yang terkandung di dalamnya."*
+> *"Data empiris membuktikan bahwa 18.76% (338/1.802) klip pada dataset DEAM berpindah kuadran emosi pada jendela stabil 15.0s sampai 44.5s (0 NaN), dengan rata-rata perpindahan jarak Euclidean sebesar $0.1261$ (maks. $0.6004$) dan rentang Arousal maks. $0.5950$."*
 
 ---
 
@@ -255,9 +255,9 @@ Mendengarkan musik merupakan salah satu instrumen paling efektif yang digunakan 
 
 Di ranah akademis \textit{Music Information Retrieval} (MIR), perancangan playlist dinamis berakar pada model sirkumpleks Russell~\cite{russell1980circumplex} yang memetakan spektrum emosi pada bidang dwidimensi ortogonal kontinu: \textit{Valence} (derajat valensi positif-negatif) dan \textit{Arousal} (derajat aktivasi energi). Upaya awal memfasilitasi navigasi kurva mood telah dirintis melalui sistem interaktif seperti MOODetector~\cite{cardoso2011moodetector}. Sebagai acuan metodologis mutakhir, Gaur dan Donnelly~\cite{gaur2024smooth} merumuskan pipeline dua tahap: tahap pertama menerapkan algoritma \textit{K-Nearest Neighbors} (KNN) untuk menjaring $K$ trek kandidat terdekat dari titik-titik interpolasi (\textit{waypoints}) pada ruang V-A, kemudian tahap kedua menyaring kandidat terpilih berdasarkan kemiripan fitur akustik (\textit{cosine similarity} pada MFCC, tempo, dan chroma). Evaluasi dilakukan menggunakan Deezer Mood Detection Dataset (DMDD)~\cite{delbouys2018mood} yang memuat 18.644 trek dan diukur melalui metrik kelancaran (\textit{smoothness}) berbasis korelasi Pearson ($|\text{PCC}|$) serta kemerataan langkah (\textit{evenness}). \par
 
-Kendati demikian, telaah analitis mendalam terhadap pendekatan \textit{static-point matching} tersebut mengungkap adanya kelemahan struktural mendasar, yaitu fenomena \textbf{\textit{Boundary Jump Problem}} (diskontinuitas titik sambung antarlagu). Pendekatan Gaur dan Donnelly~\cite{gaur2024smooth} merepresentasikan setiap trek audio berdurasi utuh hanya sebagai satu titik koordinat rata-rata $(\bar{V}, \bar{A})$ statis. Pada kenyataannya, musik merupakan karya seni temporal yang emosinya berfluktuasi sepanjang waktu pemutaran. Analisis komputasional empiris yang kami lakukan terhadap anotasi dinamis 2 Hz pada dataset DEAM~\cite{aljanaki2017developing} (1.802 lagu) membuktikan bahwa $\mathbf{98{,}11\%}$ lagu mengalami pergeseran posisi afektif nyata sepanjang durasinya, dengan rata-rata pergeseran jarak Euclidean dari detik ke-15 hingga detik ke-45 sebesar $\mathbf{0{,}1937}$ (mencapai batas maksimum $0{,}4823$), serta rentang ayunan emosi intra-lagu rata-rata mencapai $\Delta V = 0{,}1178$ dan $\Delta A = 0{,}1351$. \par
+Kendati demikian, telaah analitis mendalam terhadap pendekatan \textit{static-point matching} tersebut mengungkap adanya kelemahan struktural mendasar, yaitu fenomena \textbf{\textit{Boundary Jump Problem}} (diskontinuitas titik sambung antarlagu). Pendekatan Gaur dan Donnelly~\cite{gaur2024smooth} merepresentasikan setiap trek audio berdurasi utuh hanya sebagai satu titik koordinat rata-rata $(\bar{V}, \bar{A})$ statis. Pada kenyataannya, musik merupakan karya seni temporal yang emosinya berfluktuasi sepanjang waktu pemutaran. Analisis komputasional empiris yang kami lakukan terhadap anotasi dinamis 2 Hz pada dataset DEAM~\cite{aljanaki2017developing} (1.802 klip, segmen stabil detik ke-15,0 hingga 44,5, 0 NaN) membuktikan bahwa $\mathbf{18{,}76\%}$ (338 dari 1.802) klip berpindah kuadran emosi antara awal dan akhir segmen stabil, dengan rata-rata pergeseran jarak Euclidean sebesar $\mathbf{0{,}1261}$ (maksimum $0{,}6004$), serta rentang ayunan emosi intra-lagu rata-rata mencapai $\Delta V = 0{,}1177$ dan $\Delta A = 0{,}1350$ (maks. *Arousal* $0{,}5950$). \par
 
-Akibat pergeseran internal tersebut, dua lagu berurutan dapat memiliki nilai rata-rata statis yang hampir identik ($\Delta \bar{V} \approx 0{,}05$), namun apabila lagu pertama berakhir pada valensi puncak ($V = 0{,}75$) dan lagu kedua diawali dengan intro muram ($V = 0{,}15$), telinga pendengar akan menangkap lompatan diskontinuitas emosional yang sangat tajam sebesar $|\Delta V_{\text{boundary}}| = 0{,}60$. Lebih jauh lagi, metrik \textit{Smoothness} Gaur yang bernilai tinggi ($0{,}9950$) terbukti merupakan artefak matematis dari perumusan titik target garis lurus diagonal; pengujian komparatif 540 playlist batch yang kami replikasi pada DEAM menunjukkan bahwa performa kelancaran baseline Gaur runtuh ke angka $\mathbf{0{,}6628}$ pada rute kuadran minoritas (Q1 $\to$ Q2). Kelemahan ini tidak dapat diselesaikan oleh Gaur dan Donnelly bukan karena cacat algoritmik, melainkan karena dataset DMDD~\cite{delbouys2018mood} secara struktural memang hanya menyediakan label statis turunan Last.fm tanpa rekaman deret waktu dinamis. \par
+Akibat pergeseran internal tersebut, dua lagu berurutan dapat memiliki nilai rata-rata statis yang hampir identik ($\Delta \bar{V} \approx 0{,}05$), namun apabila lagu pertama berakhir pada valensi puncak ($V = 0{,}75$) dan lagu kedua diawali dengan intro muram ($V = 0{,}15$), telinga pendengar akan menangkap lompatan diskontinuitas emosional yang sangat tajam sebesar $|\Delta V_{\text{boundary}}| = 0{,}60$. Lebih jauh lagi, replikasi mandiri model Gaur pada DMDD (4.500 daftar putar) dan irisan MSD-224 (1.800 daftar putar) membuktikan bahwa skor \textit{Smoothness} tinggi hanya muncul pada rute diagonal ($0{,}9979$ DMDD; $0{,}8892$ MSD-224), sedangkan pada rute lintas kuadran turun drastis ke $0{,}8828$ (DMDD \textit{Vertical} Q3 ke Q2) dan $0{,}4078$--$0{,}4481$ (MSD-224 \textit{Vertical} Q3 ke Q2). Kelemahan ini tidak dapat diselesaikan oleh Gaur dan Donnelly bukan karena cacat algoritmik, melainkan karena dataset DMDD~\cite{delbouys2018mood} secara struktural memang hanya menyediakan label statis tunggal tanpa rekaman deret waktu dinamis. \par
 
 Celah informasi tersebut secara empiris dapat dijembatani menggunakan MediaEval Database for Emotional Analysis in Music (DEAM)~\cite{aljanaki2017developing}. Dataset ini menyediakan 1.802 klip musik berlisensi terbuka yang dianotasi secara kontinu setiap 0,5 detik (2 Hz) oleh evaluator manusia. Mengacu pada meta-analisis 144 studi emosi musik oleh Eerola dan Anderson~\cite{eerola2026meta}, dimensi Arousal terbukti memiliki korelasi akustik yang stabil terhadap tempo dan energi, sementara latensi persepsi adaptasi pendengar (~1--2 detik) membenarkan pembuangan 15 detik pertama anotasi guna menjamin kestabilan vektor lintasan emosi~\cite{aljanaki2017developing}. Kendati demikian, hingga saat ini anotasi deret waktu 2 Hz pada DEAM hanya dieksploitasi untuk tugas regresi emosi berkelanjutan~\cite{wen2025leakage,sun2025hubert}, dan belum pernah dimanfaatkan sebagai sinyal pemandu perankingan sekuensial antarlagu dalam pembentukan playlist. \par
 
@@ -269,7 +269,7 @@ Berdasarkan telaah kritis di atas, kesenjangan penelitian (\textit{research gap}
 ## 📌 Kesimpulan & Rekomendasi Langkah
 
 Dokumen ini telah secara paripurna menyajikan:
-1. **Bukti Kuantitatif Keras:** Data variansi intra-lagu DEAM ($\Delta = 0.1937$, $98.11\%$ pergeseran) dan bukti kelemahan batch Gaur (rute Q1 $\to$ Q2 anjlok ke 0.6628).
+1. **Bukti Kuantitatif Keras:** Data variansi intra-lagu DEAM ($\Delta = 0.1261$, $18.76\%$ perpindahan kuadran valid `15.0s–44.5s`) dan bukti hierarki rute replikasi Gaur (DMDD diagonal `0.9979` vs `Vertical Q3–Q2` `0.8828`; MSD-224 diagonal `0.8892` vs `Vertical Q3–Q2` `0.4078–0.4481`).
 2. **Konsep Formal:** Perumusan matematis *Boundary Jump Problem* sebagai pembeda utama riset Anda.
 3. **Analisis Strategis:** SWOT dan SMART framework yang membuktikan kelayakan dan urgensi riset.
 4. **Hipotesis Falsifiable:** $H_1, H_2, H_3$ yang siap diuji secara statistik saat sidang.

@@ -51,7 +51,7 @@ updated: 2026-12-27
   - Koreksi salah tulis `90 timestamp` menjadi `60 timestamp` untuk segmen 30 detik pada laju 2 Hz (baris 56).
   - Perbarui Persamaan `(3.3)` mengikuti waypoint adaptif Gaur (`calculate_target_waypoint`) dan Persamaan `(3.7)` mengikuti fungsi maksimasi `composite_rerank_score` ($w_{\mathrm{audio}} \mathrm{Sim}_{\mathrm{audio}} + w_{\mathrm{traj}} \mathrm{Sim}_{\mathrm{traj}} - w_{\mathrm{bjc}} \mathcal{BJC}$).
   - Perbarui deskripsi rentang segmen intro/outro (6 timestamp: 15,0–17,5 s dan 42,0–44,5 s) serta nama direktori kode aktual (`baseline_gaur/src/` dan `proposed_trajectory/src/`).
-- [ ] **S1-03** Sinkronisasi kode `EXPERIMENT/Code/proposed_trajectory/src/trajectory_extractor.py` *(Sen, 14 Des)*
+- [x] **S1-03** Sinkronisasi kode `EXPERIMENT/Code/proposed_trajectory/src/trajectory_extractor.py` *(Sen, 14 Des)*
   - Terapkan *moving average filter* 1D jendela 3-timestamp sesuai Persamaan `(3.2)` pada 60 timestamp stabil.
   - Seragamkan `INTRO_COLS` menjadi 6 kolom (`15000ms` sampai `17500ms`) agar simetris dengan `OUTRO_COLS`.
   - Jalankan `python EXPERIMENT/Code/proposed_trajectory/experiments/smoke_test.py` dan pastikan hasil komparasi Baseline vs Ablation OFF vs Trajectory ON berjalan tanpa error.
@@ -60,7 +60,7 @@ updated: 2026-12-27
 - [ ] **S1-04** Pengiriman Draf H-1 & Permohonan Asistensi *(Sel, 15 Des — H-1 Bimbingan)*
   - Kompilasi `thesis.pdf` sementara; unggah draf Bab I + Bab III + Kartu Kendali ke folder Drive Dosen Pembimbing.
   - Kirim email H-1 ke `hafiz.budi@if.itera.ac.id` mengikuti format [[05-Mekanisme-dan-Persiapan-Email-Asistensi]] (konfirmasi jam negosiasi Desember).
-- [ ] **S1-05** **Bimbingan #1** bersama Pak Hafiz *(Rab, 16 Des, 14.00–15.30 WIB atau slot negosiasi)*
+- [x] **S1-05** **Bimbingan #1** bersama Pak Hafiz *(Rab, 16 Des, 14.00–15.30 WIB atau slot negosiasi)*
   - Agenda: Validasi judul final, urgensi masalah, 3 Rumusan Masalah Bab I, dan kesepakatan formulasi Tahap 2 Bab III.
   - Luaran: Catat seluruh arahan di [[01-Notulensi-Bimbingan]] dan ajukan centang pertemuan #1 di TASYS / [[03-Tracker-Prasyarat-Sempro]].
 

@@ -110,7 +110,9 @@ Karena DEAM tidak menyediakan file fitur audio pra-hitung, kita harus mengekstra
 Gaur (2023) menetapkan aturan ketat untuk menangani pencilan agar tidak merusak estimasi matriks kovariansi pada tahap PCA berikutnya:
 * **Ambang Batas Pencilan:** Nilai fitur yang melampaui $5.5 \times \text{IQR}$ di atas Q3 atau di bawah Q1:
   $$\text{Upper Bound} = Q_3 + 5.5 \times (Q_3 - Q_1), \quad \text{Lower Bound} = Q_1 - 5.5 \times (Q_3 - Q_1)$$
-* **Tindakan:** Fitur yang memiliki pencilan ekstrem dikelompokkan ke dalam 20 interval diskrit menggunakan `sklearn.preprocessing.KBinsDiscretizer(n_bins=20, encode='ordinal', strategy='uniform')`, lalu nilainya di-clip pada rentang batas aman.
+* **Tindakan (`preprocessing.py`):** Tersedia dua mode bebas kebocoran data yang dikendalikan lewat parameter `outlier_mode`:
+  1. `outlier_mode="iqr_clip"` (rekomendasi fitur kontinu Gaur §9.4, dipakai untuk DEAM): memotong (*clip*) nilai fitur di luar batas `[Q1 - 5.5× IQR, Q3 + 5.5× IQR]` menggunakan batas hasil `fit_transform()` pada data latih.
+  2. `outlier_mode="kbins"` (Gaur §6.2 ketat, dipakai untuk irisan MSD-224): diskretisasi 20 interval melalui `sklearn.preprocessing.KBinsDiscretizer(n_bins=20, encode='ordinal', strategy='uniform')` khusus fitur yang memiliki pencilan `> 5.5× IQR` dari median, disimpan per kolom (`kbins_transformers_`) dari data latih.
 
 ---
 

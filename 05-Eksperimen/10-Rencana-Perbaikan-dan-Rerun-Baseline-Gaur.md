@@ -8,7 +8,7 @@ tags:
   - rencana
   - code-walkthrough
 date: 2026-12-28
-status: planned
+status: in_progress
 ---
 
 # 🛠️ Rencana Perbaikan & Re-Run Baseline Gaur (2023)
@@ -93,10 +93,10 @@ flowchart LR
 ### Fase 1 — Perbaikan Bug Kode di Lokal (*Tanpa Menjalankan Eksperimen*)
 **Target:** Seluruh kode bersih, benar secara matematis, dan bebas leakage sebelum dibawa ke Colab.
 
-- [ ] **`Eksperimen/code/analyze_intra_song.py`** *(Fix K1)*
+- [x] **`Eksperimen/code/analyze_intra_song.py`** *(Fix K1)*
   - Ubah rentang kolom waktu dari `range(15000, 45500, 500)` menjadi `range(15000, 45000, 500)` (60 frame valid: `sample_15000ms` s/d `sample_44500ms`, `0 NaN`).
   - Tambahkan pengecekan eksplisit `assert not np.isnan(v_mat).any()` dan `assert not np.isnan(a_mat).any()` sebelum menghitung `get_quadrant()` dan metrik perpindahan.
-- [ ] **`Eksperimen/src/models/baseline_gaur/playlist_generator.py`** *(Fix K2)*
+- [x] **`Eksperimen/src/models/baseline_gaur/playlist_generator.py`** *(Fix K2)*
   - Perbaiki pemanggilan Persamaan 5 di dalam loop `for current_step in range(1, playlist_length - 1)`:
     ```python
     target_va = calculate_target_waypoint(
@@ -109,10 +109,10 @@ flowchart LR
 - [ ] **`Eksperimen/src/models/baseline_gaur/preprocessing.py`** *(Fix M1)*
   - Hapus kode mati `KBinsDiscretizer` yang hasilnya tidak dipakai; ubah komentar/docstring menjadi *IQR Outlier Clipping (5.5× IQR)*.
   - Simpan `self.iqr_bounds_[col] = (lower_bound, upper_bound)` saat `fit_transform()` dan pakai kembali saat `transform()` (tanpa recompute IQR di data val/test).
-- [ ] **`Eksperimen/src/models/baseline_gaur/dataset.py`** *(Fix M3)*
+- [x] **`Eksperimen/src/models/baseline_gaur/dataset.py`** *(Fix M3)*
   - Ganti `np.random.seed(seed)` global menjadi `rng = np.random.default_rng(seed)` lokal di `get_random_song()` dan `get_song_in_quadrant()`.
   - Catat dengan tegas di docstring batas `±0.1` pada pemilihan kuadran seed.
-- [ ] **`Eksperimen/code/run_quadrant_batch.py`** *(Fix M4)*
+- [x] **`Eksperimen/code/run_quadrant_batch.py`** *(Fix M4)*
   - Tambahkan `'manhattan'` ke `metrics_options` agar konsisten dengan single run (`6 rute × 3 K × 3 N × 3 metrik × 5 trial = 810 evaluasi`).
   - Tambahkan perhitungan `mean ± std` dan **uji Wilcoxon signed-rank** berpasangan antar metrik.
 - [ ] **`Eksperimen/src/configs/params_deam.json`**
@@ -127,15 +127,15 @@ flowchart LR
 ### Fase 2 — Penguatan Test Suite & Baseline Trivial (*Tanpa Menjalankan Eksperimen Penuh*)
 **Target:** Bug yang sama mustahil muncul kembali dan angka Smoothness punya pembanding yang adil.
 
-- [ ] **`Eksperimen/src/tests/test_baseline.py`**
+- [x] **`Eksperimen/src/tests/test_baseline.py`**
   - Tambah unit test **waypoint off-by-one**: pastikan untuk `N=4`, langkah 1 mendapat `1/3` jarak menuju tujuan dan langkah 2 mendapat `1/2` dari sisa jarak (tidak pernah `remaining_steps == 1` sebelum langkah terakhir `N-1`).
   - Tambah unit test **IQR bounds anti-leakage**: pastikan `preprocessor.transform(df_val)` menggunakan bounds dari `fit_transform(df_train)`.
-- [ ] **`Eksperimen/code/run_trivial_baselines.py`** *[NEW]*
+- [x] **`Eksperimen/code/run_trivial_baselines.py`** *[NEW]*
   - Siapkan 3 baseline pembanding ringan (tanpa *run* dulu):
     1. `random_walk`: urutan acak antara `S_0` dan `S_N`.
     2. `stage1_only`: waypoint KNN tanpa re-ranking akustik Stage 2.
     3. `valence_sorted`: urutan monoton berdasarkan Valence saja.
-- [ ] **`Eksperimen/src/notebooks/colab_runner.ipynb`** *[NEW]*
+- [x] **`Eksperimen/src/notebooks/colab_runner.ipynb`** *[NEW]*
   - Siapkan notebook Colab bersih dengan cell berurutan:
     1. Cek runtime (`lscpu`, `ffmpeg -version`, `torch.cuda.is_available()`).
     2. Mount Google Drive + set `DEAM_ROOT` & path backup Drive.

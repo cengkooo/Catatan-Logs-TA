@@ -46,7 +46,7 @@ created: 2026-12-12
 ## Bagian II: Checklist Poin Komunikasi Saat Pertemuan #0 (15.00–16.00 WIB)
 
 - [ ] Sampaikan kondisi Semester 8: bebas MK wajib & bebas asdos/asprak mulai pertengahan Desember 2026 (fokus TA 4–5 jam/hari), SKS $\ge 100$, IPK $\ge 2,00$, hadir Sempro 1/2.
-- [ ] Paparkan progres riil: EDA DEAM 1.802 klip (`98,11%` bergeser kuadran), replikasi 540 batch run baseline Gaur & Donnelly, serta PoC `smoke_test.py`.
+- [ ] Paparkan progres riil: EDA DEAM 1.802 klip (`18,76%` = `338/1.802` berpindah kuadran pada `15,0s–44,5s`), replikasi bersih baseline Gaur DMDD (`4.500`) & MSD-224 (`1.800`), serta PoC `smoke_test.py`.
 - [ ] Konfirmasikan target keras: daftar Sempro maks **25 Jan 2027**, sidang Sempro **Februari 2027**, daftar Semhas **25 Mei 2027**, sidang akhir **Juni 2027**.
 - [ ] Ajukan & sepakati slot bimbingan Rabu 14.00–15.30 WIB untuk **#1 (16 Des)**, **#2 (23 Des / cek libur Natal)**, **#3 (6 Jan)**, **#4 (13 Jan — genap TASYS 4/4)**, dan **#5 (20 Jan — Buffer ACC)**.
 - [ ] Pastikan mekanisme pencatatan Kartu Kendali / TASYS untuk Desember–Januari disetujui.

@@ -121,15 +121,15 @@ Sebagai pembuktian kelayakan teknis sebelum tahap implementasi penuh, algoritma 
 
 <div align="center">
 
-Tabel 3.1 Hasil Pengujian Awal Replikasi Model Acuan pada Korpus DEAM
+Tabel 3.1 Hasil Pengujian Awal Replikasi Model Acuan pada Korpus DEAM *(Arsip Pra-Patch; Lihat `12-Bedah-Hasil-Replikasi-Gaur-2023.md` untuk Replikasi Bersih DMDD/MSD-224)*
 
 | Metrik Jarak | Linearity Smoothness (PCC) | Evenness V-A | Evenness Audio | Langkah V-A | Langkah Audio |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Cosine | 0,9781 | 0,000349 | 0,005409 | 0,0436 | 0,3506 |
-| Euclidean | 0,9876 | 0,000238 | 0,005082 | 0,0441 | 0,3106 |
-| Manhattan | 0,9762 | 0,000290 | 0,004930 | 0,0435 | 0,2895 |
+| Cosine *(pra-patch)* | 0,9781 | 0,000349 | 0,005409 | 0,0436 | 0,3506 |
+| Euclidean *(pra-patch)* | 0,9876 | 0,000238 | 0,005082 | 0,0441 | 0,3106 |
+| Manhattan *(pra-patch)* | 0,9762 | 0,000290 | 0,004930 | 0,0435 | 0,2895 |
 
-<small><i>Sumber: Hasil komputasi pengujian awal replikasi model acuan pada repositori lokal (2026).</i></small>
+<small><i>Sumber: Arsip komputasi awal DEAM pra-patch (2026); eksekusi ulang bersih DEAM dijadwalkan di TA 2. Replikasi terverifikasi DMDD (`n = 4.500`, Euclidean PCC `0,959330`, variansi `0,000121`) dan MSD-224 (`n = 1.800`) terdokumentasi pada `chapter-3.tex` dan `12-Bedah-Hasil-Replikasi-Gaur-2023.md`.</i></small>
 
 </div>
 

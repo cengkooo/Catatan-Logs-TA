@@ -57,10 +57,10 @@ python analyze_intra_song_dynamics.py
 ---
 
 ## 📁 Struktur Berkas Repositori Eksperimen
-* `EXPERIMENT/Code/baseline_gaur/`:
-  * `src/`: Modul inti (data loader, ekstraksi trajektori, model KNN, metrik evaluasi).
-  * `experiments/`: Skrip eksekusi batch benchmark 540 playlist.
-  * `analyze_intra_song_dynamics.py`: Analisis empiris bukti dinamika 98,11% lagu DEAM.
+* `Eksperimen/` *(sebelumnya `EXPERIMENT/Code/baseline_gaur/`)*:
+  * `src/models/baseline_gaur/`: Modul inti (pemuat DEAM/DMDD, ekstraktor MSD, prapemrosesan dual-mode `iqr_clip`/`kbins`, stage 1 KNN, stage 2 selektor, metrik evaluasi).
+  * `code/`: Skrip eksekusi (`run_baseline.py`, `run_quadrant_batch.py`, `run_trivial_baselines.py`).
+  * `code/analyze_intra_song.py`: Analisis empiris bukti dinamika **`18,76%` (`338 / 1.802` klip)** DEAM pada jendela valid `15,0s` sampai `44,5s` (`60` *frame*, `0` NaN).
   * `pyproject.toml` & `requirements.txt`: Ketergantungan dependensi reproducible.
 
 ---

@@ -122,7 +122,7 @@ flowchart TD
 
 ### 📌 Fase 4: Restrukturisasi & Pemutakhiran Bab Substansi (*Main Matter*) di `chapters/`
 - [x] **4.1 Penyelarasan Bab I Pendahuluan (`chapters/chapter-1.tex`)**
-  - [x] 1.1 Latar Belakang (argumen Toulmin, data DEAM 98,11%, boundary jump, gap riil).
+  - [x] 1.1 Latar Belakang (argumen Toulmin, data DEAM 18,76% [338/1.802], boundary jump, gap riil).
   - [x] 1.2 Rumusan Masalah (3 pertanyaan penelitian terukur).
   - [x] 1.3 Tujuan Penelitian (sinkronisasi 1:1 terhadap rumusan masalah + indikator keberhasilan).
   - [x] 1.4 Batasan Penelitian (korpus DEAM, 2D AV Russell, regresi linear lereng, evaluasi komputasional).

@@ -25,7 +25,7 @@ tags:
 | :--- | :--- | :---: | :--- |
 | **Tercapai (Done)** | 1. Bedah forensik 23 paper primer dan klasifikasi 3 Tier | Selesai | `04-Literatur-Review/Papers/` (Tier 1, 2, 3) |
 | | 2. Revalidasi modern teori Russell 1980 (Opsi A: *Golden Pairing*) | Selesai | Wang et al. (2024) REMAST & Belaref et al. (2024) ($r > 0,82$) |
-| | 3. Integrasi hasil replikasi baseline Gaur ke Bab III Subbab 3.5.4 (Tabel 3.1) | Selesai | Cosine PCC 0,9781; Euclidean 0,9876; Manhattan 0,9762 |
+| | 3. Integrasi hasil replikasi baseline Gaur ke Bab III Subbab 3.5.4 (Tabel 3.1 & 3.2) | Selesai | Diperbarui ke replikasi DMDD (`4.500`, Euclidean `0,9593`) & MSD-224 (`1.800`, Euclidean `0,6646`) |
 | | 4. Penyusunan lengkap draf Bab I, II, dan III untuk kedua skenario | Selesai | `06-Naskah-Draft/01-Skenario-...` & `02-Skenario-...` |
 | **Sedang Berjalan (In Progress)** | 1. Persiapan transfer naskah skenario terpilih ke LaTeX UNESCO | Berjalan | `proposal-penelitian-andryano-123140205/` |
 | | 2. Penyusunan dan latihan slide Seminar Proposal 10 menit (14 slide) | Berjalan | `Slides/01-Sempro/sempro_slides.typ` |
@@ -35,10 +35,11 @@ tags:
 
 ## 2. Bukti Teknis & Temuan Literatur (Deep Dive)
 
-- **Benchmark Awal Baseline Gaur (Tabel 3.1 pada Bab III Subbab 3.5.4):**
-  - *Cosine* PCC: `0,9781`
-  - *Euclidean* PCC: `0,9876`
-  - *Manhattan* PCC: `0,9762`
+- **Benchmark Replikasi Baseline Gaur (Tabel 3.1 DMDD *mood-only* pada Bab III Subbab 3.5.4):**
+  - *Euclidean* PCC: `0,9593` (variansi V-A `0,000121`)
+  - *Manhattan* PCC: `0,9551` (variansi V-A `0,000126`)
+  - *Cosine* PCC: `0,9613` (variansi V-A `0,000832`, `6,9×` lebih tidak rata dari *Euclidean*)
+  - *(Angka awal DEAM pra-patch `0,9781 / 0,9876 / 0,9762` ditahan menunggu re-run TA 2.)*
 - **Landasan Teori Mutakhir (Memenuhi Syarat Kebaruan $\ge 70\%$ 3 Tahun Terakhir):**
   - **Belaref et al. (2024):** Membuktikan secara matematis bahwa representasi AI audio modern membentuk struktur sirkumpleks Russell ($r > 0,82$), sehingga pemilihan model 2D $V-A$ memiliki landasan kontemporer.
   - **Wang et al. (2024 - REMAST, IEEE TAC):** Menunjukkan bahwa peredaman lonjakan transisi emosi (*Soft Transition*) mereduksi kekacauan progresi akor hingga 50,6% ($p < 0,03$), menjadi landasan metrik *Boundary Jump Cost* ($\mathcal{BJC}$).

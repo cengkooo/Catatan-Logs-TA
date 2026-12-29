@@ -107,7 +107,7 @@ flowchart TD
    - *Catatan:* Branch `TA-123140205-test` saat ini **belum memiliki upstream** di `origin`, jadi gunakan `-u` jika ingin mem-push ke GitHub.
 
 **Exit Gate Fase 0:**
-- [ ] Tidak ada sesi Colab idle aktif.
+- [x] Tidak ada sesi Colab idle aktif.
 - [ ] `WANDB_API_KEY` siap di Colab Secrets & `deam.zip` terverifikasi di Google Drive.
 - [ ] `git status` kedua repo (`Eksperimen` & `proposal-penelitian-andryano-123140205`) bersih dari perubahan tracked yang belum ter-commit.
 
@@ -182,7 +182,7 @@ Begitu artefak Fase 1 selesai disalin ke `Eksperimen/results/`, kamu cukup membe
 - [ ] **`Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/Alur-Uji-Coba-Baseline-Gaur.md` & `.canvas`** — perbarui node `98,11%` & `Δ = 0.1937` → **`18,76%` & `Δ = 0.1261`**.
 - [ ] **`Catatan-Memori/Catatan-Memori-Logs/01-Sprints/Sprint-2-Bab2-Baseline.md`** — centang **`[x] P1-A`** (karena di kalender sudah `completed: true`) & perbarui catatan `98,11%` → `18,76%` pada `P2-A`.
 - [ ] **`Catatan-Memori/Catatan-Memori-Logs/13-Calendar/03-Sprint-Fase-A-Sempro/2026-12-29 [TA S2] Padat-2A - Rombak Bab I (chapter-1.tex).md`** — selaraskan catatan deliverable `98,11%` → `18,76%`.
-- [ ] **Rapikan `colab_runner.ipynb` (opsional):** hapus sel duplikat index `6` (`getpass` mentah) dan beri nomor/komentar rapi untuk kesiapan *code walkthrough* (10% nilai sidang).
+- [x] **Rapikan `colab_runner.ipynb` (opsional):** hapus sel duplikat index `6` (`getpass` mentah) dan beri nomor/komentar rapi untuk kesiapan *code walkthrough* (10% nilai sidang).
 - [ ] **Centang Fase 3–5 di [[10-Rencana-Perbaikan-dan-Rerun-Baseline-Gaur]].**
 
 **Exit Gate Fase 2:**
@@ -256,7 +256,7 @@ Begitu artefak Fase 1 selesai disalin ke `Eksperimen/results/`, kamu cukup membe
 
 | Done | Prioritas | Pelaku | Fase / Kode | Tugas | Exit Check / Deliverable |
 | :---: | :---: | :---: | :---: | :--- | :--- |
-| [ ] | **P0** | **MANUAL** | F0 / **M1** | Matikan runtime **T4 GPU** idle di Colab Web / VS Code. | Tidak ada sesi Colab aktif menganggur (CCU aman). |
+| [x] | **P0** | **MANUAL** | F0 / **M1** | Matikan runtime **T4 GPU** idle di Colab Web / VS Code. | Tidak ada sesi Colab aktif menganggur (CCU aman). |
 | [ ] | **P0** | **MANUAL** | F0 / **M2–M3** | Cek akses `deam.zip` & visibilitas repo `Eksperimen-TA`; simpan `WANDB_API_KEY` di **Colab Secrets**. | PAT siap bila private; Secret aktif di Colab Web. |
 | [ ] | **P0** | **MANUAL** | F0 / **M4** | Commit 8 berkas tracked `proposal-penelitian-andryano-123140205/` pada branch `TA-123140205-test`. | `git status` bersih dari perubahan tracked (tanpa file *untracked* ikut ter-stage). |
 | [ ] | **P0** | **MANUAL** | F1 / **M5** | Eksekusi `colab_runner.ipynb` di **Colab Web** (**CPU High-RAM / T4**); **lewati sel index 6 (`getpass` duplikat)** bila pakai Secrets. | `pytest` **12/12 pass**, `18,76%`, `deam_extracted_features.csv` + `.sha256` di Drive & lokal, CSV 810-eval + Wilcoxon + trivial baselines lengkap. |

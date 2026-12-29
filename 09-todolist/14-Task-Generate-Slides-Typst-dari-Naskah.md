@@ -40,7 +40,7 @@ Untuk memperkuat urgensi di depan dosen pembimbing sebelum masuk ke masalah tekn
 ### Slide F1 — Urgency, Akar Masalah, & Gap Riset (Pilar 1–4)
 - **Topik & Judul (Pilar 1–2):** *Music Information Retrieval* (MIR) / *Sequential Music Recommendation* — *"Mood-Arc Playlist Generation Berbasis Dynamic Mood Trajectory Menggunakan K-Nearest Neighbors dan Trajectory Alignment"*.
 - **Urgensi Industri & Akar Masalah (Pilar 3):** Layanan *streaming* butuh playlist yang mengalir mengikuti aktivitas; lompatan mood kasar ($\Delta > 0{,}25$) menaikkan *skip rate* hingga **37%**.
-- **Kritik Baseline & Bukti Empiris (Pilar 4):** Model acuan Gaur & Donnelly (2023) masih memakai *static-point matching* $(\bar{v}, \bar{a})$ per lagu, padahal **98,11%** (1.768/1.802) klip DEAM bergeser kuadran secara internal ($\Delta = 0{,}1937$).
+- **Kritik Baseline & Bukti Empiris (Pilar 4):** Model acuan Gaur & Donnelly (2023) masih memakai *static-point matching* $(\bar{v}, \bar{a})$ per lagu, padahal **18,76%** (`338/1.802`) klip DEAM berpindah kuadran pada `15,0s–44,5s` ($\Delta = 0{,}1261$, maks. `0,6004`).
 - **Kalimat Gap Tegas:** *"Belum ada studi yang menguji apakah mempertimbangkan trajectory dinamis mood dalam lagu menghasilkan transisi playlist mood-arc yang lebih koheren dibandingkan pendekatan static-point matching."*
 
 ### Slide F2 — Rumusan Masalah, Tujuan 1:1, & Batasan (Pilar 5–7)
@@ -87,7 +87,7 @@ Untuk memperkuat urgensi di depan dosen pembimbing sebelum masuk ke masalah tekn
 - [x] **2.2 Slide 1 (`#cover-slide`):** Isi `title` dan `subtitle: "Laporan Progress Bimbingan Tugas Akhir — Pertemuan #[x] — [Tanggal]"`, serta pertahankan `specialization: none, stage: none, meeting-date: none` agar hanya `Judul`, `Nama dan NIM`, dan `Pembimbing` yang tampil dari `metadata.toml`.
 - [x] **2.3 Blok Slide Fundamental TA (Slide F0–F4 — Penjelasan dari Paling Dasar):** Tambahkan 5 slide ringkas memakai `#slide-header`, `#grid`, dan `#card-box` sebelum masuk ke progres teknis:
   - **F0 (Slide 2):** Bedah kata per kata dari Judul TA (4 `#card-box`: `Mood-Arc Playlist Generation`, `Dynamic Mood Trajectory`, `K-Nearest Neighbors`, `Trajectory Alignment`).
-  - **F1 (Slide 3 — Urgency & Gap):** Masalah industri (*skip rate* 37%), kritik *static-point* Gaur, fakta 98,11% DEAM, & *Research Gap*.
+  - **F1 (Slide 3 — Urgency & Gap):** Masalah industri (*skip rate* 37%), kritik *static-point* Gaur, fakta 18,76% (`338/1.802`) DEAM, & *Research Gap*.
   - **F2 (Slide 4):** Peta 1:1 (3 RM $\leftrightarrow$ 3 TP) + 7 butir *Scope/Batasan*.
   - **F3 (Slide 5):** DEAM 2 Hz + Arsitektur 2-Tahap (*KNN* $K=20$ + *Dynamic Trajectory Alignment* & $\mathcal{BJC}$) + tabel **Replikasi vs Kontribusi Baru**.
   - **F4 (Slide 6):** Skema Uji (540 *batch run*, *Ablation ON vs OFF*, Wilcoxon, *Blind A/B* $N \ge 30$, UU PDP 27/2022, *Fallback Plan*).
@@ -105,7 +105,7 @@ Untuk memperkuat urgensi di depan dosen pembimbing sebelum masuk ke masalah tekn
 
 ### Tahap 3: Promosi Materi ke Slide Seminar Proposal (`Slides/01-Sempro/sempro_slides.typ`)
 - [ ] **3.1 Sinkronkan 15 Slide Sempro:** Setelah materi fundamental & progres disetujui pembimbing, petakan 16 pilar dari Fase 0 ke [`Slides/01-Sempro/sempro_slides.typ`](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/Slides/01-Sempro/sempro_slides.typ) (fokus presentasi Sempro: Slide 1, 4, 5, 6, 7, 8, dan 15 untuk durasi tepat 10 menit).
-- [ ] **3.2 Pastikan konsistensi angka:** Cek ulang bahwa seluruh angka di `sempro_slides.typ` (98,11% DEAM, 540 *batch run*, $\mathcal{S} \ge 15\%$, $N \ge 30$) sama persis dengan `chapters/chapter-1.tex` s.d. `chapter-3.tex`.
+- [ ] **3.2 Pastikan konsistensi angka:** Cek ulang bahwa seluruh angka di `sempro_slides.typ` (18,76% DEAM, DMDD 4.500 / MSD-224 1.800, 540 *batch run* TA 2, $\mathcal{S} \ge 15\%$, $N \ge 30$) sama persis dengan `chapters/chapter-1.tex` s.d. `chapter-3.tex`.
 
 ### Tahap 4: Kompilasi Otomatis (`Ctrl + S`) & Audit Visual PDF
 - [ ] **4.1 Uji Auto-Build VS Code:** Buka file `.typ` dan tekan `Ctrl + S` — pastikan Tinymist (`.vscode/settings.json`) langsung memperbarui PDF di folder yang sama.

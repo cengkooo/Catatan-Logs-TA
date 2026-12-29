@@ -55,7 +55,7 @@ Sebelum mengeksekusi setiap langkah, verifikasi pemenuhan parameter berikut:
 
 - [x] Langkah 1.1.4: Injeksi Bukti Empiris Keras dari Dataset DEAM
   - Aksi: Tampilkan profil komputasional dataset benchmark DEAM (Aljanaki et al., 2017) yang memuat 1.802 lagu dengan anotasi kontinu 2 Hz yang dinilai manusia setiap 0,5 detik.
-  - Data Kuantitatif Keras: Sajikan fakta empiris bahwa 98,11 persen lagu pada DEAM mengalami pergeseran posisi koordinat afektif nyata sepanjang durasinya, dengan rata-rata perpindahan jarak Euclidean awal ke akhir sebesar delta = 0,1937 dan rentang dinamis intra-lagu mencapai hingga 0,5950.
+  - Data Kuantitatif Keras: Sajikan fakta empiris bahwa 18,76% (338/1.802) klip pada DEAM berpindah kuadran emosi pada segmen stabil 15,0s sampai 44,5s (`0` NaN), dengan rata-rata perpindahan jarak Euclidean sebesar delta = 0,1261 (maks. 0,6004) dan rentang dinamis Arousal hingga 0,5950.
   - Penegasan Konsekuensi: Tuliskan argumen bahwa menyederhanakan lagu menjadi satu titik rata-rata statis sama dengan membuang 15 hingga 35 persen variansi informasi afektif yang terkandung di dalam rekaman musik.
   - Kriteria Selesai: Urgensi penelitian berdiri di atas data empiris terukur, bukan sekadar asumsi kualitatif.
 

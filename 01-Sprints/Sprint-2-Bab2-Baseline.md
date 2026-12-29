@@ -43,7 +43,7 @@ updated: 2026-12-28
 ### Hari 2 — Sel, 29 Des 2026: Rombak Bab I & Audit Sitasi Kritis
 - [ ] **P2-A** Rombak `chapters/chapter-1.tex` *(08:30–11:00)*
   - Tajamkan alur: urgensi industri → kelemahan struktural dataset statis DMDD → gap riset satu kalimat → 3 rumusan masalah, tujuan, dan batasan.
-  - Pastikan angka DEAM konsisten (`1.802` klip, `98,11%` trek bergeser internal).
+  - Pastikan angka DEAM konsisten (`1.802` klip, `18,76%` = `338/1.802` klip berpindah kuadran pada `15,0s–44,5s`, $\Delta = 0{,}1261$).
 - [ ] **P2-B** Audit & perbaiki rasio sitasi di `references.bib` *(13:30–15:30)*
   - **Temuan audit 27 Des:** dari 25 sitasi unik di Bab I–III, baru **9 sitasi (36%)** terbitan 2024–2027 (syarat ITERA **≥ 70%**, min. 15 primer).
   - Kurasi sitasi lama yang tidak esensial dan tambahkan rujukan primer 2024–2026 yang valid.

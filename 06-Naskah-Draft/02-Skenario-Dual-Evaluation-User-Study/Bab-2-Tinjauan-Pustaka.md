@@ -85,7 +85,7 @@ Tabel 2.1 Perbandingan Penelitian Terdahulu
 </div>
 
 ### 2.2.1 Sintesis Kesenjangan Riset
-Berdasarkan pemetaan pada Tabel 2.1, kesenjangan penelitian dirumuskan ke dalam tiga lapis. Pada lapis pertama (celah teoretis dan desain model acuan), model Gaur dan Donnelly (2023, 2024) bertumpu pada dataset DMDD yang hanya menyediakan label statis tunggal per lagu, sehingga mengabaikan pergeseran afektif internal yang terjadi pada 98,11% lagu di korpus DEAM (Aljanaki et al., 2017).
+Berdasarkan pemetaan pada Tabel 2.1, kesenjangan penelitian dirumuskan ke dalam tiga lapis. Pada lapis pertama (celah teoretis dan desain model acuan), model Gaur dan Donnelly (2023, 2024) bertumpu pada dataset DMDD yang hanya menyediakan label statis tunggal per lagu, sehingga mengabaikan pergeseran afektif internal yang terjadi pada 18,76% (338/1.802) klip di korpus DEAM (Aljanaki et al., 2017; segmen stabil 15,0 s sampai 44,5 s, $\Delta = 0{,}1261$).
 
 Pada lapis kedua (celah metodologis dan evaluasi), penelitian REMAST (Wang et al., 2024) telah membuktikan efektivitas peredaman lonjakan transisi menggunakan inersia emosi pada komposisi simbolik MIDI generatif, namun belum pernah diadaptasi untuk kurasi rekaman audio utuh. Di samping itu, temuan Daikoku et al. (2022) menunjukkan bahwa evaluasi komputasional murni belum memadai untuk mewakili persepsi pendengar.
 
@@ -99,7 +99,7 @@ Alur logika yang menjembatani kesenjangan literatur dengan perancangan metodolog
 
 ```mermaid
 flowchart TD
-    Masalah["Kelemahan Struktural Model Acuan (Gaur & Donnelly): pencocokan titik statis mengabaikan dinamika internal lagu (The Boundary Jump Problem) dan evaluasi murni matematis tanpa validasi dengar manusia."] --> Bukti["Bukti Empiris SOTA: 98,11% trek DEAM bergeser secara internal; keselarasan metrik MIR dan persepsi manusia moderat (r=0,42 hingga 0,58); lompatan emosi Delta > 0,25 menaikkan skip rate 37%; fusi inersia REMAST menekan kekacauan transisi 50,6%."]
+    Masalah["Kelemahan Struktural Model Acuan (Gaur & Donnelly): pencocokan titik statis mengabaikan dinamika internal lagu (The Boundary Jump Problem) dan evaluasi murni matematis tanpa validasi dengar manusia."] --> Bukti["Bukti Empiris SOTA: 18,76% (338/1.802) klip DEAM berpindah kuadran (Delta=0,1261); keselarasan metrik MIR dan persepsi manusia moderat (r=0,42 hingga 0,58); lompatan emosi Delta > 0,25 menaikkan skip rate 37%; fusi inersia REMAST menekan kekacauan transisi 50,6%."]
     
     Bukti --> Teori["Landasan Teoretis: ruang 2D Valence-Arousal Russell tervalidasi sebagai geometri alami representasi AI (r > 0,82); asimetri Arousal-Valence dan jeda persepsi 1,5 hingga 3,0 detik; kebutuhan kelancaran energi antartrek."]
     

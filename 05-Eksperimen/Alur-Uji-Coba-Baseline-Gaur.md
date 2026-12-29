@@ -45,7 +45,7 @@ flowchart TD
         J1["9A. Single-Run Q3 ke Q1\nN=12, K=7, 3 Metrik\n[Gaur Sec. 9.1, hal. 36-37]"]
         J2["9B. Batch 540 Playlist\n6 Rute Kuadran x K x N\n[Gaur Sec. 9.1-9.4, hal. 36-44]"]
         K["10. Evaluasi Metrik\nSmoothness PCC & Evenness\n[Gaur Sec. 8.2, Eq. 6-7, hal. 33-35]"]
-        L["11. Audit Intra-Song DEAM\n98,11% lagu lintas kuadran\n[Adaptasi Lokal - Gap Sec. 10.2]"]
+        L["11. Audit Intra-Song DEAM\n18,76% (338/1.802) lintas kuadran\n[Adaptasi Lokal - Gap Sec. 10.2]"]
         I --> J1 --> K
         I --> J2 --> K
         K --> L
@@ -58,7 +58,7 @@ flowchart TD
 
 > [!info] Tahap 1 — Persiapan Data & Preprocessing (`deam_loader.py`, `preprocessing.py`, `split_utils.py`, `dataset.py`)
 > 1. **Load DEAM (`[Adaptasi Lokal]`):** Memuat **1.802 klip audio** (45s) dengan anotasi statis $(\bar{v}, \bar{a})$ dan dinamis 2 Hz; normalisasi $[1, 9] \to [-1, +1]$ (menggantikan DMDD/Spotify di *Gaur Sec. 5, hal. 13–22*).
-> 2. **Preprocessing (`[Gaur 2023, Sec. 6.1–6.2, hal. 23–25]`):** `IQR Discretizer` (`5.5 × IQR`, `n_bins=20`) $\to$ `Yeo-Johnson PowerTransformer` $\to$ **12D PCA** $\to$ `MinMaxScaler [-1, 1]`.
+> 2. **Preprocessing (`[Gaur 2023, Sec. 6.1–6.2 & §9.4]`):** Dual-mode bebas kebocoran data: `outlier_mode="kbins"` (`KBinsDiscretizer(20)` untuk `> 5.5 × IQR` dari median, dipakai pada MSD-224) atau `outlier_mode="iqr_clip"` (*IQR clipping* kontinu, dipakai pada DEAM) $\to$ `Yeo-Johnson PowerTransformer` $\to$ **12D PCA** $\to$ `MinMaxScaler [-1, 1]`.
 > 3. **Stratified Split (`[Adaptasi Lokal]`):** Membagi 70% Train (**1.261**), 15% Val (**270**), 15% Test (**271**) per kuadran Q1–Q4; parameter fit hanya dari Train (anti *data leakage*).
 > 4. **KD-Tree Index (`[Gaur 2023, Sec. 6.3, hal. 26]`):** `SongDatasetClass` mengindeks koordinat unik $(V, A)$ 2D.
 
@@ -71,8 +71,8 @@ flowchart TD
 > [!warning] Tahap 3 — Protokol Uji Coba, Metrik, & Temuan Kritis (`run_experiment.py`, `run_quadrant_experiments.py`, `metrics.py`, `analyze_intra_song_dynamics.py`)
 > - **9A. Uji Single-Run (`[Gaur 2023, Sec. 8.1 & 9.1, hal. 32, 36–37]`):** Rute Q3 $\to$ Q1 ($N=12, K=7$), membandingkan Cosine vs Euclidean vs Manhattan. Output: [`metrics_comparison_deam.csv`](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/EXPERIMENT/Code/baseline_gaur/experiments/results/metrics_comparison_deam.csv).
 > - **9B. Uji Batch 540 Playlist (`[Gaur 2023, Sec. 9.1–9.4, hal. 36–44]`):** 6 rute kuadran $\times$ $K \in \{5,7,15\}$ $\times$ $N \in \{5,12,19\}$ $\times$ 2 metrik $\times$ 5 trial = **540 evaluasi**. Output: [`batch_quadrant_experiments_deam.csv`](file:///D:/Kuliah/Semester%207/Tugas%20Akhir/Proposal%20Tugas%20Akhir/EXPERIMENT/Code/baseline_gaur/experiments/results/batch_quadrant_experiments_deam.csv).
-> - **10. Evaluasi Metrik (`[Gaur 2023, Sec. 8.2.1–8.2.2, Eq. 6–7, hal. 33–35]`):** Smoothness PCC $\rho$ (Cosine `0.9781`, Euclidean `0.9876`, Manhattan `0.9762`) & Evenness $\text{Var}(\text{RMSE})$.
-> - **11. Temuan Gap (`[Adaptasi Lokal — mengisi gap Sec. 10.2, hal. 50]`):** **98,11%** (1.768/1.802) lagu DEAM melintasi kuadran secara internal ($\Delta = 0.1937$), membuktikan baseline titik statis buta terhadap transisi *outro-intro*.
+> - **10. Evaluasi Metrik (`[Gaur 2023, Sec. 8.2.1–8.2.2, Eq. 6–7, hal. 33–35]`):** Smoothness PCC $\rho$ & Evenness $\text{Var}(\text{RMSE})$. *(Catatan: angka DEAM awal pra-patch Cosine `0.9781` / Euclidean `0.9876` / Manhattan `0.9762` ditahan menunggu re-run TA 2; replikasi bersih DMDD `4.500` playlist mencatat Euclidean `0.9593`, Manhattan `0.9551`, Cosine `0.9613`, Jaccard `0.9429`, Random `0.8918` — lihat [[12-Bedah-Hasil-Replikasi-Gaur-2023]].)*
+> - **11. Temuan Gap (`[Adaptasi Lokal — mengisi gap Sec. 10.2, hal. 50]`):** **18,76%** (`338/1.802`) klip DEAM berpindah kuadran pada jendela valid `15,0s–44,5s` ($\Delta = 0{,}1261$, maks. `0,6004`), membuktikan baseline titik statis buta terhadap transisi *outro-intro*.
 
 ---
 
@@ -87,7 +87,7 @@ flowchart TD
 | **5–8** | `TwoStagePlaylistGenerator`: Algorithm 1, Eq. 5 Waypoint + Stage 1 KNN + Stage 2 Audio Distance | **Sec. 7 (Algorithm 1), Sec. 7.1–7.2, hal. 27–30** | Eq. 5 Waypoint & $K=7$ di Sec. 7.1 (hal. 29); Stage 2 distance di Sec. 7.2 (hal. 30) |
 | **9A–9B** | Uji Single-Run & Batch 6 Rute Kuadran (`run_experiment.py`, `run_quadrant_experiments.py`) | **Sec. 8.1 (hal. 32–33) & Sec. 9.1–9.4 (hal. 36–44)** | Variasi metrik jarak (Sec. 9.1 hal. 36), nilai $K$ (Sec. 9.3 hal. 42), panjang $N$ (Sec. 9.4 hal. 43) |
 | **10** | Metrik Evaluasi: Smoothness PCC (Eq. 6) & Evenness $\text{Var}(\text{RMSE})$ (Eq. 7) | **Sec. 8.2.1–8.2.2, hal. 33–35** | Rumus Eq. 6 (hal. 33–34) & Eq. 7 (hal. 34–35) |
-| **11** | Audit Dinamika Intra-Lagu 98,11% (`analyze_intra_song_dynamics.py`) | **Adaptasi Lokal** *(mengisi gap Sec. 10.2 Limitations, hal. 50)* | Bukti empiris lokal di DEAM untuk menguji limitasi titik statis Gaur |
+| **11** | Audit Dinamika Intra-Lagu 18,76% (`Eksperimen/code/analyze_intra_song.py`) | **Adaptasi Lokal** *(mengisi gap Sec. 10.2 Limitations, hal. 50)* | Bukti empiris lokal di DEAM (`338/1.802`, `15,0s–44,5s`, `0` NaN) untuk menguji limitasi titik statis Gaur |
 
 
 ---

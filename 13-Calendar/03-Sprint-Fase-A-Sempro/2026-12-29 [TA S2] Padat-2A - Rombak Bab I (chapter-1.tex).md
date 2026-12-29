@@ -17,4 +17,4 @@ gcal_summary: "[TA S2] Padat-2A: Rombak Bab I (chapter-1.tex)"
 - **Google Event ID:** `a2k5hurjrpbtslla66p0igodgg`
 
 ## Catatan / Deliverable
-Perbaiki alur urgensi industri -> kelemahan struktural DMDD -> gap riset satu kalimat -> 3 rumusan masalah, tujuan, dan batasan. Pastikan angka DEAM (1.802 klip, 98,11%) konsisten.
+Perbaiki alur urgensi industri -> kelemahan struktural DMDD -> gap riset satu kalimat -> 3 rumusan masalah, tujuan, dan batasan. Pastikan angka DEAM (1.802 klip, 18,76% = 338/1.802 berpindah kuadran pada 15,0s–44,5s, Δ = 0,1261) konsisten.

@@ -172,7 +172,7 @@ EXPERIMENT/Code/baseline_gaur/
 - [x] **Langkah 1.3 — Reduksi Dimensi Fitur Audio (PCA 12-D):**
   - Koordinat emosi $V-A$ dipertahankan murni, sedangkan 15 fitur audio akustik direduksi menjadi 12 komponen utama PCA (mempertahankan $>82-96\%$ variansi data).
 - [x] **Langkah 1.4 — Peredaman Outlier & Normalisasi Skala MinMax:**
-  - Implementasi diskritisasi outlier $> 5.5 \times \text{IQR}$ ke 20 bins via `KBinsDiscretizer`.
+  - Implementasi dual-mode bebas kebocoran data: `outlier_mode="kbins"` (`KBinsDiscretizer(20)` untuk fitur `> 5.5 × IQR` dari median, MSD-224) dan `outlier_mode="iqr_clip"` (*IQR clipping* kontinu, DEAM).
   - Penskalaan fitur Yeo-Johnson `PowerTransformer` dan `MinMaxScaler` ke rentang $[-1.0, +1.0]$.
 - [x] **Langkah 1.5 — Stratified Train/Val/Test Split Berbasis 4 Kuadran & Anti-Data Leakage (`src/split_utils.py`):**
   - Partisi Stratified 70% Train (1.261 lagu), 15% Val (270 lagu), dan 15% Test (271 lagu) berdasarkan kuadran emosi Russell.
@@ -222,7 +222,7 @@ EXPERIMENT/Code/baseline_gaur/
 ### 🔹 FASE 5: Eksperimen Penjelajahan 4-Kuadran pada Lagu DEAM (`run_experiment.py`, `run_quadrant_experiments.py`)
 
 - [x] **Langkah 5.1 — Single Run Experiment (Q3 Sad $\to$ Q1 Happy):**
-  - Menghasilkan playlist 12 lagu dengan Cosine Distance (Smoothness PCC: 0.9781, Evenness V-A Var: 0.000349).
+  - Menghasilkan playlist 12 lagu DEAM awal pra-patch *(Cosine PCC `0.9781`, Evenness V-A Var `0.000349`; lihat `12-Bedah-Hasil-Replikasi-Gaur-2023.md` untuk replikasi bersih DMDD `4.500` & MSD-224 `1.800`, sementara re-run DEAM dijadwalkan di TA 2)*.
   - Output visualisasi tersimpan di `experiments/results/baseline_deam_traversal_plot.png`.
 - [x] **Langkah 5.2 — Batch Generation 540 Playlist Lintas 6 Rute Kuadran:**
   - Pengujian 6 konfigurasi rute (Diagonal Q3 $\leftrightarrow$ Q1, Q2 $\leftrightarrow$ Q4; Horizontal Q1 $\leftrightarrow$ Q2, Q3 $\leftrightarrow$ Q4; Vertikal Q1 $\leftrightarrow$ Q4, Q2 $\leftrightarrow$ Q3).
@@ -250,11 +250,11 @@ EXPERIMENT/Code/baseline_gaur/
 Berikut ringkasan hasil kuantitatif resmi dari model baseline yang telah tereksekusi pada dataset DEAM:
 
 ```text
-=== HASIL EKSPERIMEN TUNGGAL (TRAVERSAL Q3 SAD -> Q1 HAPPY, N=12, K=7) ===
+=== HASIL EKSPERIMEN TUNGGAL DEAM AWAL PRA-PATCH (TRAVERSAL Q3 SAD -> Q1 HAPPY, N=12, K=7) ===
 +------------+--------------------+--------------------+--------------------+-----------------+-------------------+
 | Metrik     | Smoothness (PCC)   | Evenness V-A Var   | Evenness Audio Var | Mean V-A Step   | Mean Audio Step   |
 +------------+--------------------+--------------------+--------------------+-----------------+-------------------+
-| Cosine     | 0.978100 (Winner)  | 0.000349           | 0.005409           | 0.043573        | 0.350620          |
+| Cosine     | 0.978100 (arsip)   | 0.000349           | 0.005409           | 0.043573        | 0.350620          |
 | Euclidean  | 0.987591           | 0.000238           | 0.005082           | 0.044077        | 0.310623          |
 | Manhattan  | 0.976171           | 0.000290           | 0.004930           | 0.043540        | 0.289535          |
 +------------+--------------------+--------------------+--------------------+-----------------+-------------------+
