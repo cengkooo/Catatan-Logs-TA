@@ -11,7 +11,7 @@ tags:
   - slides
 window: "2026-12-28 → 2027-01-04"
 deadline: 2027-01-04
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 # 🔬 Sprint S2 (Fase A): Reschedule Padat 7 Hari (28 Des 2026 sampai 4 Jan 2027)
@@ -41,12 +41,12 @@ updated: 2026-12-28
   - Tambah `.env.example`, `.gitattributes` (LF), `ruff`, `pytest`, lalu jalankan `smoke_test.py` di CPU.
 
 ### Hari 2 — Sel, 29 Des 2026: Rombak Bab I & Audit Sitasi Kritis
-- [ ] **P2-A** Rombak `chapters/chapter-1.tex` *(08:30–11:00)*
+- [x] **P2-A** Rombak `chapters/chapter-1.tex` *(08:30–11:00)* — *Diverifikasi & lulus audit 30 Des 2026.*
   - Tajamkan alur: urgensi industri → kelemahan struktural dataset statis DMDD → gap riset satu kalimat → 3 rumusan masalah, tujuan, dan batasan.
   - Pastikan angka DEAM konsisten (`1.802` klip, `18,76%` = `338/1.802` klip berpindah kuadran pada `15,0s–44,5s`, $\Delta = 0{,}1261$).
-- [ ] **P2-B** Audit & perbaiki rasio sitasi di `references.bib` *(13:30–15:30)*
-  - **Temuan audit 27 Des:** dari 25 sitasi unik di Bab I–III, baru **9 sitasi (36%)** terbitan 2024–2027 (syarat ITERA **≥ 70%**, min. 15 primer).
-  - Kurasi sitasi lama yang tidak esensial dan tambahkan rujukan primer 2024–2026 yang valid.
+- [x] **P2-B** Audit & perbaiki rasio sitasi di `references.bib` *(13:30–15:30)* — *Selesai + Opsi 2 (30 Des 2026).*
+  - **Hasil akhir `thesis.bbl`:** `64` referensi aktif (`0` warning/missing BibTeX, DOI `51/64` = `79,7%`).
+  - **Dua rasio kebaruan terpisah (SOP Bagian 8):** `2022–2026 = 33/64 (51,6%)` (**lulus Tabel 5.9**); `2024–2026 = 22/64 (34,4%)` (konflik aturan `70%` Subbab 8.7 vs `50%` Tabel 5.9 dieskalasi ke **Q4** pada Bimbingan #2, 6 Jan 2027).
 
 ### Hari 3 — Rab, 30 Des 2026: Rombak Bab II *(pengganti slot bimbingan libur)*
 - [ ] **P3-A** Perdalam Subbab `2.1 Landasan Teori` di `chapter-2.tex` *(08:30–11:00)*

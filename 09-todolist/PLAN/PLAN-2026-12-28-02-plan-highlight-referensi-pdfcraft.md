@@ -37,7 +37,7 @@ tags:
 > [!abstract] Metadata Rencana (PLAN) & Tautan Obsidian
 > - **Tanggal & Waktu:** 2026-12-28, 18:32 WIB
 > - **Topik Sesi:** Highlight 44 PDF Referensi via PdfCraft
-> - **Status:** Selesai dengan 1 temuan sumber salah (`40_` = `wrong_source_pdf`, `21_` = `archived_skip`)
+> - **Status:** Selesai (`50/50` PDF aktif lulus highlight; `40_` diganti naskah resmi & di-highlight ulang 30 Des 2026; `21_` = `archived_skip`)
 > - **Sumber Artefak:** `c272900f-0006-463c-8938-abb96569cc6d/plan_highlight_referensi_pdfcraft.md`
 > - **Log Harian:** Daily Log: [[2026-12-28]] | Prompt History: [[Prompt-2026-12-28]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[17-PLAN-FIX-REFERENCES]]
@@ -359,7 +359,7 @@ Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
 - [ ] Seluruh field `contents` memakai format `[KATEGORI | Step X] ... -> Kaitan: ...`.
 
 ### Kriteria Lolos Keseluruhan
-- [x] **49/50 PDF aktif** lulus highlight (`40_` = `wrong_source_pdf` ditandai forensik; `21_Synthesizrr` tercatat `archived_skip`).
+- [x] **50/50 PDF aktif** lulus highlight (`40_` sudah diganti naskah resmi UU 27/2022 & di-highlight ulang `pass`, 30 Des 2026; `21_Synthesizrr` tercatat `archived_skip`).
 - [x] `03_Russell1980` dan `42_Logan2000` berhasil di-OCR dengan `ocrs` sehingga teks pentingnya *searchable* dan ter-highlight.
 - [x] Seluruh **50 file `Ringkasan_<No>_<PenulisTahun>.pdf`** tersedia di `referensi/highlighted/_ringkasan/`.
 - [ ] Tidak ada peringatan *faux redaction* yang muncul akibat highlight baru saat dicek dengan `doc_audit_redactions` (sample check).
