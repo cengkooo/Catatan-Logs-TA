@@ -13,6 +13,8 @@ tags:
   - toolchain
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/36_artikel_2010_Data Structures for Statistical Computing in Python_BONGKAR.pdf"
 ---
 
 # Data Structures for Statistical Computing in Python (McKinney, 2010)

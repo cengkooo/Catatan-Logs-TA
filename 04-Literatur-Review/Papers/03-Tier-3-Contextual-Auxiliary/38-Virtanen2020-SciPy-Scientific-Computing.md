@@ -13,6 +13,8 @@ tags:
   - toolchain
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/38_artikel_2020_SciPy 1.0 Fundamental Algorithms for Scientific Computing in Python_BONGKAR.pdf"
 ---
 
 # SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python (Virtanen et al., 2020)

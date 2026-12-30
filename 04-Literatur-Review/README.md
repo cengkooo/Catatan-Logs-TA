@@ -48,12 +48,12 @@ Direktori ini disinkronkan dengan folder `referensi/` (**51 berkas PDF**: `01_` 
 ### Tier 1 — Core Foundation & Baseline Acuan (8 PDF + `00a`/`00b`)
 Inti teori, dataset DEAM, model acuan KNN, audit kebocoran data, koherensi playlist, dan *reaction lag* anotator:
 - `01` Gaur (2023) · `02` Aljanaki et al. (2017) · `03` Russell (1980) · `04` (`08_` PDF) Wen et al. (2026) · `05` (`15_` PDF) Schweiger et al. (2025) · `06` (`05_` PDF) Bontempelli et al. (2022)
-- **Baru disinkronkan:** `26` Mariooryad & Busso (2015, *belum masuk `.bib`*) · `41` Soleymani et al. (2013, *belum masuk `.bib`*)
+- **Sudah aktif di `.bib`:** `26` Mariooryad & Busso (2015, `mariooryad2015correcting`) · `41` Soleymani et al. (2013, `soleymani20131000songs`)
 
 ### Tier 2 — Methodological Benchmarks, Standards & Core Books (18 PDF)
 Metodologi evaluasi, *foundation model*, *soft transition*, uji ablasi, standar *listening test*, regulasi etika, dan buku teks fitur audio:
 - `07` (`06_` PDF) Eerola & Anderson (2026) · `08` (`07_` PDF) Li et al. / MERT (2024) · `09` Kang & Herremans (2025) · `10` (`12_` PDF) Thomé et al. (2022) · `11` (`13_` PDF) Daikoku et al. (2022) · `12` (`14_` PDF) Tomasi et al. (2023) · `13` (`16_` PDF) Cardoso et al. (2011) · `22` Wang et al. / REMAST (2024) · `23` Belaref et al. (2026) · `24` Meyes et al. (2019) · `25` Bendada et al. (2023)
-- **Baru disinkronkan:** `27` Jolliffe & Cadima (2016) · `29` ITU-R BS.1116-3 (2015) · `31` Lee et al. (2021) · `33` Liyanarachchi et al. (2025) · `34` Montecchio et al. (2020) · `40` UU RI No. 27 Tahun 2022 · `44` Lerch (2012, *edisi ke-1, belum masuk `.bib`*)
+- **Sudah aktif di `.bib` / Pendamping:** `27` Jolliffe & Cadima (2016) · `29` ITU-R BS.1116-3 (2015) · `31` Lee et al. (2021) · `33` Liyanarachchi et al. (2025) · `34` Montecchio et al. (2020) · `40` UU RI No. 27 Tahun 2022 (**⚠️ `wrong_source_pdf`: berkas lokal berisi peraturan cuti Bakamla RI, wajib ganti dari JDIH**) · `44` Lerch (2012, *edisi ke-1, belum masuk `.bib`*)
 - **Batch 9 (`2024 sampai 2026`, sudah aktif di `.bib`):** `45` Wilkins et al. (2025) · `46` Zeng et al. (2026) · `47` Zhang et al. (2025) · `48` Dai et al. (2026) · `49` Deldjoo et al. (2024) · `50` Tran et al. (2025) · `51` Delcluze et al. (2025)
 
 ### Tier 3 — Contextual, Auxiliary & Toolchain (18 PDF)

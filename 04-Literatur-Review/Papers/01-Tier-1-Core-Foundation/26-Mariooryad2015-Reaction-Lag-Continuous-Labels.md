@@ -15,6 +15,8 @@ tags:
   - reaction-lag
   - continuous-annotation
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/26_artikel_2015_Correcting Time-Continuous Emotional Labels by Modeling the Reaction Lag of Evaluators_BONGKAR.pdf"
 ---
 
 # Correcting Time-Continuous Emotional Labels by Modeling the Reaction Lag of Evaluators (Mariooryad & Busso, 2015)

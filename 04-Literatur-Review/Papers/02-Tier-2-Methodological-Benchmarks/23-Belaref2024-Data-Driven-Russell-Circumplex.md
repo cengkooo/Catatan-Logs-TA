@@ -21,6 +21,8 @@ status: "audited"
 aliases:
   - Belaref2024-Data-Driven-Russell-Circumplex
   - Decoding Russell Circumplex Belaref
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/23_artikel_2024_Data-Driven Decoding of Russells Circumplex Model of Affect_BONGKAR.pdf"
 ---
 
 # 📖 Bedah Kritis: Data-Driven Decoding Model Sirkumpleks Russell (Belaref et al., 2024)

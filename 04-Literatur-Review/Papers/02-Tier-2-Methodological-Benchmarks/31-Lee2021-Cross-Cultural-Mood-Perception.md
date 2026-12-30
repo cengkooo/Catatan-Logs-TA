@@ -14,6 +14,8 @@ tags:
   - cross-cultural
   - mood-perception
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/31_artikel_2021_Cross-Cultural Mood Perception in Pop Songs and Its Alignment with Mood Detection Algorithms_BONGKAR.pdf"
 ---
 
 # Cross-Cultural Mood Perception in Pop Songs and Its Alignment with Mood Detection Algorithms (Lee et al., 2021)

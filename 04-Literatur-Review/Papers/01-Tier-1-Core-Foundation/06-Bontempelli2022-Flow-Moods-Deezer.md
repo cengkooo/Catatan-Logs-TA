@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Bontempelli2022-Flow-Moods-Deezer
   - Deezer Flow Moods
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/05_artikel_2022_Flow Moods Recommending Music by Moods on Deezer_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Deezer Flow Moods (Bontempelli et al., 2022)
 ## *Recommending Music by Moods on Deezer*

@@ -3,7 +3,7 @@ title: "Rencana Induk Highlight 44 PDF Referensi dengan MCP PdfCraft dan Framewo
 type: plan
 date: 2026-12-28
 time_wib: "18:32"
-status: partial
+status: completed
 category: referensi-audit
 topic: "Highlight 44 PDF Referensi via PdfCraft"
 conversation_id: c272900f-0006-463c-8938-abb96569cc6d
@@ -31,18 +31,18 @@ tags:
   - todolist
   - plan-artifact
   - referensi-audit
-  - status/partial
+  - status/completed
 ---
 
 > [!abstract] Metadata Rencana (PLAN) & Tautan Obsidian
 > - **Tanggal & Waktu:** 2026-12-28, 18:32 WIB
 > - **Topik Sesi:** Highlight 44 PDF Referensi via PdfCraft
-> - **Status:** Parsial (partial)
+> - **Status:** Selesai dengan 1 temuan sumber salah (`40_` = `wrong_source_pdf`, `21_` = `archived_skip`)
 > - **Sumber Artefak:** `c272900f-0006-463c-8938-abb96569cc6d/plan_highlight_referensi_pdfcraft.md`
 > - **Log Harian:** Daily Log: [[2026-12-28]] | Prompt History: [[Prompt-2026-12-28]]
 > - **Catatan 09-todolist Terkait:** [[11-Task-Bedah-Paper-Referensi-Riset]], [[17-PLAN-FIX-REFERENCES]]
-> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/`, `Eksperimen/`, `referensi/`, `referensi/XX_/`, `referensi/highlighted_bongkar/`, `referensi/jurnal/`
-> - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/09-todolist/17-PLAN-FIX-REFERENCES.md`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/07-Tutorial-Bedah-Paper.md`, `referensi/XX_`, `referensi/highlighted_bongkar/_ringkasan/Ringkasan_Batch_`, `referensi/jurnal`
+> - **Folder Terkait:** `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/`, `Eksperimen/`, `referensi/`, `referensi/XX_/`, `referensi/highlighted/`, `referensi/jurnal as md/`
+> - **Berkas Terkait:** `Catatan-Memori/Catatan-Memori-Logs/09-todolist/17-PLAN-FIX-REFERENCES.md`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/07-Tutorial-Bedah-Paper.md`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/08-SOP-Peraturan-Workflow-Bedah-Paper-dan-Highlight.md`, `referensi/highlighted/_ringkasan/Ringkasan_<No>_<PenulisTahun>.pdf`, `scripts/validate_paper_highlights.py`
 > - **Navigasi:** [[00-Index-PLAN]] | [[00-Index-BRIEF-LOG]] | [[00-Index-Todolist]]
 
 ---
@@ -359,9 +359,9 @@ Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
 - [ ] Seluruh field `contents` memakai format `[KATEGORI | Step X] ... -> Kaitan: ...`.
 
 ### Kriteria Lolos Keseluruhan
-- [ ] **50/50 PDF aktif** selesai di-highlight (`21_Synthesizrr` tercatat `archived_skip`).
-- [ ] `03_Russell1980` berhasil di-OCR dengan `ocrs` dan seluruh teks pentingnya sudah *searchable* + ter-highlight.
-- [ ] Seluruh **50 file `Ringkasan_<No>_<PenulisTahun>.pdf`** tersedia di `referensi/highlighted/_ringkasan/`.
+- [x] **49/50 PDF aktif** lulus highlight (`40_` = `wrong_source_pdf` ditandai forensik; `21_Synthesizrr` tercatat `archived_skip`).
+- [x] `03_Russell1980` dan `42_Logan2000` berhasil di-OCR dengan `ocrs` sehingga teks pentingnya *searchable* dan ter-highlight.
+- [x] Seluruh **50 file `Ringkasan_<No>_<PenulisTahun>.pdf`** tersedia di `referensi/highlighted/_ringkasan/`.
 - [ ] Tidak ada peringatan *faux redaction* yang muncul akibat highlight baru saat dicek dengan `doc_audit_redactions` (sample check).
 - [ ] Indeks progres (tabel status 44 berkas) selesai terisi 100% dan temuan baru tersinkron ke `04-Literatur-Review/Papers/`.
 
@@ -383,7 +383,7 @@ Jalankan urutan 7 langkah berikut untuk setiap berkas di dalam batch:
 
 Sebelum saya mengeksekusi **Batch 0 (`05_Bontempelli2022` dan `02_Aljanaki2017`)**, mohon konfirmasi 4 poin singkat berikut (jika cocok dengan default saya, cukup balas "lanjut default" atau sebut perubahannya):
 
-1. **Lokasi & penamaan output:** default simpan ke `referensi/highlighted_bongkar/<nama>_BONGKAR.pdf` (non-destruktif; PDF asli dan folder `audit_highlighted/` tetap utuh). Setuju?
+1. **Lokasi & penamaan output (terkunci):** simpan ke `referensi/highlighted/<nama>_BONGKAR.pdf` (non-destruktif; PDF asli dan folder `audit_highlighted/` tetap utuh).
 2. **Arsip `21_Synthesizrr`:** default dilewati (tidak di-highlight), atau mau diberi 1 tanda `void`/`note` arsip saja?
 3. **Buku `44_Lerch 2012` (259 hal.):** default hanya **Bab 3, 5, 6, dan 8** (bukan seluruh buku). Setuju?
 4. **Target langkah awal:** langsung eksekusi **Batch 0 (Pilot 2 PDF)** lalu saya tampilkan hasil ringkasan + preview visualnya untuk Anda cek sebelum lanjut ke Batch 1 sampai 8?

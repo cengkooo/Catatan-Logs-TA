@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Delbouys2018-Music-Mood-Audio-Lyrics
   - DMDD Delbouys
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/04_artikel_2018_Music Mood Detection Based on Audio and Lyrics with Deep Neural Net_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Deteksi Mood Audio & Lirik (Delbouys et al., 2018)
 ## *Music Mood Detection Based on Audio and Lyrics with Deep Neural Net*

@@ -14,6 +14,8 @@ tags:
   - dataset
   - deam
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/41_artikel_2013_1000 Songs for Emotional Analysis of Music_BONGKAR.pdf"
 ---
 
 # 1000 Songs for Emotional Analysis of Music (Soleymani et al., 2013)

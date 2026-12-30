@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Yang2007-MER-Role-of-Individuality
   - Individuality MER Yang
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/18_artikel_2007_Music Emotion Recognition The Role of Individuality_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Peran Individualitas dalam MER (Yang et al., 2007)
 ## *Music Emotion Recognition: The Role of Individuality*

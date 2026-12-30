@@ -9,6 +9,8 @@ tags:
 year: 2023
 citekey: bendada2023scalable
 pdf: "proposal-penelitian-andryano-123140205/referensi/25_Bendada2023_Scalable_Playlist_Continuation.pdf"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/25_artikel_2023_A Scalable Framework for Automatic Playlist Continuation on Music Streaming Services_BONGKAR.pdf"
 ---
 
 # Bendada et al. (2023): A Scalable Framework for Automatic Playlist Continuation

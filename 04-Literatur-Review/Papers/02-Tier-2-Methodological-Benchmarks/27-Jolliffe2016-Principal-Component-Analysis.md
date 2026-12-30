@@ -15,6 +15,8 @@ tags:
   - pca
   - methodology
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/27_artikel_2016_Principal Component Analysis A Review and Recent Developments_BONGKAR.pdf"
 ---
 
 # Principal Component Analysis: A Review and Recent Developments (Jolliffe & Cadima, 2016)

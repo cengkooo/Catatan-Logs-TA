@@ -14,6 +14,8 @@ tags:
   - tempo
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/43_artikel_1998_Tempo and Beat Analysis of Acoustic Musical Signals_BONGKAR.pdf"
 ---
 
 # Tempo and Beat Analysis of Acoustic Musical Signals (Scheirer, 1998)

@@ -13,6 +13,8 @@ tags:
   - tier-3
   - auxiliary
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/30_standar_2015_Recommendation ITU-R BS.1534-3 Method for the Subjective Assessment of Intermediate Quality Level of Audio Systems_BONGKAR.pdf"
 ---
 
 # Recommendation ITU-R BS.1534-3 / MUSHRA (2015)

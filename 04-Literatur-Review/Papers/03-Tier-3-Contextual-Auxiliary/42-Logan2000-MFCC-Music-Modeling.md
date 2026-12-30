@@ -13,6 +13,8 @@ tags:
   - mfcc
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/42_artikel_2000_Mel Frequency Cepstral Coefficients for Music Modeling_BONGKAR.pdf"
 ---
 
 # Mel Frequency Cepstral Coefficients for Music Modeling (Logan, 2000)

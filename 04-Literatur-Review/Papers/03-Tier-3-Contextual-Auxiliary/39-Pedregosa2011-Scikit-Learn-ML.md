@@ -12,6 +12,8 @@ tags:
   - toolchain
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/39_artikel_2011_Scikit-learn Machine Learning in Python_BONGKAR.pdf"
 ---
 
 # Scikit-learn: Machine Learning in Python (Pedregosa et al., 2011)

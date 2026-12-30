@@ -15,6 +15,8 @@ tags:
   - skip-behavior
   - music-structure
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/34_artikel_2020_The Skipping Behavior of Users of Music Streaming Services and Its Relation to Musical Structure_BONGKAR.pdf"
 ---
 
 # The Skipping Behavior of Users of Music Streaming Services and Its Relation to Musical Structure (Montecchio et al., 2020)

@@ -13,6 +13,8 @@ tags:
   - tier-2
   - audio-features
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/44_buku_2012_An Introduction to Audio Content Analysis Applications in Signal Processing and Music Informatics_BONGKAR.pdf"
 ---
 
 # An Introduction to Audio Content Analysis (Lerch, 2012 — Edisi ke-1)

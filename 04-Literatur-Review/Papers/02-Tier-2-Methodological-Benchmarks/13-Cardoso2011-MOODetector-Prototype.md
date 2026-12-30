@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Cardoso2011-MOODetector-Prototype
   - MOODetector Cardoso
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/16_artikel_2011_MOODetector A Prototype Software Tool for Mood-based Playlist Generation_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Prototipe MOODetector (Cardoso & Voigt, 2011)
 ## *MOODetector: A Prototype Software Tool for Mood-based Playlist Generation*

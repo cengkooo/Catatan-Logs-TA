@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Eerola2026-Meta-Analysis-MER
   - Meta-Analysis Eerola
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/06_artikel_2025_A Meta-Analysis of Music Emotion Recognition Studies_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Meta-Analisis MER (Eerola et al., 2026)
 ## *A Meta-Analysis of Music Emotion Recognition Studies*

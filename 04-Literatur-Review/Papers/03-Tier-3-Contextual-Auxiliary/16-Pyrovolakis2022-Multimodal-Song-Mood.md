@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Pyrovolakis2022-Multimodal-Song-Mood
   - Multimodal Pyrovolakis
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/11_artikel_2022_Multi Modal Song Mood Detection with Deep Learning_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Multimodal Deep Learning MER (Pyrovolakis et al., 2022)
 ## *Multi Modal Song Mood Detection with Deep Learning*

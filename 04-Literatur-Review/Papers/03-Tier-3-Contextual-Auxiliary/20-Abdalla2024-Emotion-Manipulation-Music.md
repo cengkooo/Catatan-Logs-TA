@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Abdalla2024-Emotion-Manipulation-Music
   - Emotion Manipulation Abdalla
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/20_artikel_2024_Emotion Manipulation Through Music A Deep Learning Interactive Visual Approach_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Manipulasi Emosi Interaktif (Abdalla et al., 2024)
 ## *Emotion Manipulation Through Music: A Deep Learning Interactive Visual Approach*

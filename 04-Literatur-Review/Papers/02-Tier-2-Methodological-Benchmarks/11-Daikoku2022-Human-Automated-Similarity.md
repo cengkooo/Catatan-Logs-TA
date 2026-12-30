@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Daikoku2022-Human-Automated-Similarity
   - Human Automated Similarity Daikoku
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/13_artikel_2022_Agreement Among Human and Automated Estimates of Similarity in a Global Music Sample_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Konsensus Manusia vs Algoritma (Daikoku et al., 2022)
 ## *Agreement Among Human and Automated Estimates of Similarity in a Global Music Sample*

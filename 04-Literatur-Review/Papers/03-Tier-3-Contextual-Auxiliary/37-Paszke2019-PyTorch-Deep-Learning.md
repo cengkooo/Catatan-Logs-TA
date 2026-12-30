@@ -12,6 +12,8 @@ tags:
   - toolchain
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/37_artikel_2019_PyTorch An Imperative Style High-Performance Deep Learning Library_BONGKAR.pdf"
 ---
 
 # PyTorch: An Imperative Style, High-Performance Deep Learning Library (Paszke et al., 2019)

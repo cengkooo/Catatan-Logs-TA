@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Tomasi2023-Automatic-Playlist-RL
   - Spotify RL Playlist Tomasi
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/14_artikel_2023_Automatic Music Playlist Generation via Simulation-based Reinforcement Learning_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Playlist Berbasis RL Spotify (Tomasi et al., 2023)
 ## *Automatic Music Playlist Generation via Simulation-based Reinforcement Learning*

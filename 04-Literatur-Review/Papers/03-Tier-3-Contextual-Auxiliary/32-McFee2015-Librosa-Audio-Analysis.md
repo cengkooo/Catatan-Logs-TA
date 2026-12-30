@@ -13,6 +13,8 @@ tags:
   - toolchain
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/32_artikel_2015_librosa Audio and Music Signal Analysis in Python_BONGKAR.pdf"
 ---
 
 # librosa: Audio and Music Signal Analysis in Python (McFee et al., 2015)

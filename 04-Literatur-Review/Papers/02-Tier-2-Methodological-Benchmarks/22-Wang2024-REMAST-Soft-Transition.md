@@ -21,6 +21,8 @@ status: "audited"
 aliases:
   - Wang2024-REMAST-Soft-Transition
   - REMAST Soft Transition
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/22_artikel_2024_REMAST Real-Time Emotion-Based Music Arrangement With Soft Transition_BONGKAR.pdf"
 ---
 
 # 📖 Bedah Kritis: REMAST — Soft Emotion Transition (Wang et al., 2024)

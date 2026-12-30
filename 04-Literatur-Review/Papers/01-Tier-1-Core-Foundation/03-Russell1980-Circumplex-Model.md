@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Russell1980-Circumplex-Model
   - Circumplex Model Russell
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/03_artikel_1980_A Circumplex Model of Affect_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Model Emosi Sirkumpleks (Russell, 1980)
 ## *A Circumplex Model of Affect*

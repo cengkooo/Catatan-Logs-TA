@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Schweiger2025-Playlist-Coherence
   - Playlist Coherence Schweiger
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/15_artikel_2025_The Impact of Playlist Characteristics on Coherence in User-Curated Music Playlists_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Koherensi Playlist Musik (Schweiger et al., 2025)
 ## *The Impact of Playlist Characteristics on Coherence in User-Curated Music Playlists*

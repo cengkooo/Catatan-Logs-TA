@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Divekar2023-Synthesizrr-Diverse-Datasets
   - Synthesizrr Divekar
+highlight_status: "archived_skip"
+highlight_pdf: ""
 ---
 # 📖 Bedah Kritis: Synthesizrr Retrieval Diversity (Divekar et al., 2023)
 ## *Synthesizrr: Generating Diverse Datasets with Retrieval Augmentation*

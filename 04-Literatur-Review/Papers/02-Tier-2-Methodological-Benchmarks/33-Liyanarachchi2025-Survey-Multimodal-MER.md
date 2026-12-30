@@ -13,6 +13,8 @@ tags:
   - tier-2
   - multimodal-mer
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/33_artikel_2025_A Survey on Multimodal Music Emotion Recognition_BONGKAR.pdf"
 ---
 
 # A Survey on Multimodal Music Emotion Recognition (Liyanarachchi et al., 2025)

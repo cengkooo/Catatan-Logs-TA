@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Aljanaki2017-Developing-Benchmark-DEAM
   - Benchmark DEAM Aljanaki
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/02_artikel_2017_Developing a Benchmark for Emotional Analysis of Music_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Dataset Benchmark DEAM (Aljanaki et al., 2017)
 ## *Developing a Benchmark for Emotional Analysis of Music*

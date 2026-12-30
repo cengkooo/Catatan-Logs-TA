@@ -8,6 +8,8 @@ tags:
 year: 2019
 citekey: meyes2019ablation
 pdf: "proposal-penelitian-andryano-123140205/referensi/24_Meyes2019_Ablation_Studies.pdf"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/24_artikel_2019_Ablation Studies in Artificial Neural Networks_BONGKAR.pdf"
 ---
 
 # Meyes et al. (2019): Ablation Studies in Artificial Neural Networks

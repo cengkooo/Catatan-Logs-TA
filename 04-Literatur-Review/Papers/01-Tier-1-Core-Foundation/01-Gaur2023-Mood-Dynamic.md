@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Gaur2023-Mood-Dynamic
   - Mood-Dynamic Playlist Gaur
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/01_artikel_2023_Mood-Dynamic Playlist Interpolating a Path of Emotions Using a KNN Algorithm_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Mood-Dynamic Playlist (Gaur & Donnelly, 2023)
 ## *Interpolating a Path of Emotions Using a KNN Algorithm*

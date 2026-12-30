@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Li2024-MERT-Acoustic-Understanding
   - MERT Audio Model
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/07_artikel_2024_MERT Acoustic Music Understanding Model with Large-Scale Self-Supervised Training_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Model Audio MERT (Li et al., 2024)
 ## *MERT: Acoustic Music Understanding Model with Large-Scale Self-Supervised Training*

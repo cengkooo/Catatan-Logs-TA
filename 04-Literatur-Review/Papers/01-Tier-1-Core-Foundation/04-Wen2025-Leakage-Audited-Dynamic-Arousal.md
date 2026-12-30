@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Wen2025-Leakage-Audited-Dynamic-Arousal
   - Leakage-Audited Wen
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/08_artikel_2025_Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Leakage-Audited Dynamic Arousal (Wen et al., 2025)
 ## *Known Music, Unknown Response: Leakage-Audited Dynamic Arousal Forecasting*

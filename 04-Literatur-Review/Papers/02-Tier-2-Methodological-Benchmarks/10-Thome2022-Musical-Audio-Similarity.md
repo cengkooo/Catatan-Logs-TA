@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Thome2022-Musical-Audio-Similarity
   - Audio Similarity Thome
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/12_artikel_2022_Musical Audio Similarity with Self-supervised Convolutional Neural Networks_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Kemiripan Audio Musik (Thome et al., 2022)
 ## *Musical Audio Similarity with Self-supervised Convolutional Neural Networks*

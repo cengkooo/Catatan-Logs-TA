@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Defferrard2017-FMA-Dataset
   - FMA Dataset Defferrard
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/17_artikel_2017_FMA A Dataset for Music Analysis_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Dataset FMA (Defferrard et al., 2017)
 ## *FMA: A Dataset for Music Analysis*

@@ -13,6 +13,8 @@ tags:
   - tier-2
   - listening-test
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/29_standar_2015_Recommendation ITU-R BS.1116-3 Methods for the Subjective Assessment of Small Impairments in Audio Systems_BONGKAR.pdf"
 ---
 
 # Recommendation ITU-R BS.1116-3 (2015)

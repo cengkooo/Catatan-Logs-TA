@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Kang2025-Unified-MER-Dimensional-Categorical
   - Unified MER Kang
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/09_artikel_2025_Towards Unified Music Emotion Recognition across Dimensional and Categorical Models_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Unifikasi Model Emosi Musik (Kang et al., 2025)
 ## *Towards Unified Music Emotion Recognition across Dimensional and Categorical Models*

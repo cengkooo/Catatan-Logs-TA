@@ -19,6 +19,8 @@ status: "audited"
 aliases:
   - Liu2024-LLM-Embeddings-Cross-Dataset
   - LLM Embeddings Liu
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/10_artikel_2024_Leveraging LLM Embeddings for Cross Dataset Label Alignment and Zero Shot Music Emotion Prediction_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: Penyelarasan Label Lintas Dataset LLM (Liu et al., 2024)
 ## *Leveraging LLM Embeddings for Cross Dataset Label Alignment*

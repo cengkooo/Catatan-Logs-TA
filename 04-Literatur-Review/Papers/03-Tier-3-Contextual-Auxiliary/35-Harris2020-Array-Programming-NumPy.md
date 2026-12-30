@@ -13,6 +13,8 @@ tags:
   - toolchain
   - tier-3
 status: "synced"
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/35_artikel_2020_Array Programming with NumPy_BONGKAR.pdf"
 ---
 
 # Array Programming with NumPy (Harris et al., 2020)

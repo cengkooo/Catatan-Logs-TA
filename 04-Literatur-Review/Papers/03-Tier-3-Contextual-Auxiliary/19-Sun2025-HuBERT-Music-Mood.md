@@ -20,6 +20,8 @@ status: "audited"
 aliases:
   - Sun2025-HuBERT-Music-Mood
   - HuBERT Sun
+highlight_status: "pass"
+highlight_pdf: "referensi/highlighted/19_artikel_2025_Feature Centric Based Deep Learning Approach for Music Mood Recognition with HuBERT Transformer Model_BONGKAR.pdf"
 ---
 # 📖 Bedah Kritis: HuBERT Transformer untuk MER (Sun et al., 2025)
 ## *Feature Centric Deep Learning Approach with HuBERT Transformer Model*

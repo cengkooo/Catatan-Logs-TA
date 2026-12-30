@@ -115,7 +115,7 @@ SORT file.name ASC
 | **31** | **Lee et al. (2021)** (`lee2021crosscultural`) | Sumber primer korelasi lintas budaya persepsi mood pop manusia vs otomatis (`r = 0,49 sampai 0,63`). |
 | **33** | **Liyanarachchi et al. (2025)** (`liyanarachchi2025survey`) | Survei *multimodal MER* 2025 (taksonomi fitur, dataset, tantangan terbuka). |
 | **34** | **Montecchio et al. (2020)** (`montecchio2020skipping`) | Bukti primer hubungan perilaku *skip* dengan struktur musik pada layanan streaming. |
-| **40** | **UU RI No. 27 Tahun 2022** (`uu272022pdp`) | Dasar hukum pelindungan data pribadi, *informed consent*, dan anonimisasi *user listening study*. |
+| **40** | **UU RI No. 27 Tahun 2022** (`uu272022pdp`) | **⚠️ `wrong_source_pdf`:** PDF lokal 42 hal. ternyata *Peraturan Kepala Bakamla RI tentang Pedoman Pemberian Cuti Personel* (0 pasal PDP). Wajib diunduh ulang dari JDIH sebelum disitasi/highlight penuh. |
 | **44** | **Lerch (2012)** *(belum di `.bib`)* | Buku teks *Audio Content Analysis* edisi 1 (highlight selektif Bab 3, 5, 6, 8). |
 | **45** | **Wilkins et al. (2025)** (`wilkins2025controllable`, `arXiv:2510.20759v3`) | Transformasi *embedding* terkendali untuk *mood-guided retrieval* (`P@1 = 0,83` MTG-Jamendo, `0,96` korpus besar). |
 | **46** | **Zeng et al. (2026)** (`zeng2026moodaware`, `arXiv:2606.13858v1`) | Rekomendasi musik sadar-mood; studi buta menaikkan rerata skor `2,67 -> 3,59` (`27` pasangan, `p ≈ 0,01`). |
@@ -145,8 +145,8 @@ SORT file.name ASC
 * **[[16-Pyrovolakis2022-Multimodal-Song-Mood]]** (`pyrovolakis2022multimodal`) — Klasifikasi 4 kelas diskrit *MoodyLyrics* (klip 10 s dengan *arithmetic mean*; klaim lama variansi 15% sampai 35% dan klaim atensi intro-outro telah dihapus).
 * **[[17-Defferrard2017-FMA-Dataset]]** (`defferrard2017fma`) — Korpus terbuka FMA (sumber audio mentah DEAM).
 * **[[18-Yang2007-MER-Role-of-Individuality]]** (`yang2007music`) — Subjektivitas dan individualitas persepsi emosi musik antar pendengar.
-* **[[19-Sun2025-HuBERT-Music-Mood]]** (`sun2025feature`, DOI `10.1038/s41598-025-29200-1`) — Benchmark MER dengan fitur HuBERT transformer.
+* **[[19-Sun2025-HuBERT-Music-Mood]]** (`sun2025feature`, DOI `10.1038/s41598-025-29200-1`) — Benchmark MER dengan fitur HuBERT transformer (catatan audit: naskah *unedited Article in Press*, dataset 5 kelas statis Kaggle, p-value perbandingan antar model `> 0,05`).
 * **[[20-Abdalla2024-Emotion-Manipulation-Music]]** (`abdalla2024emotion`, `arXiv:2406.08623`, penulis ke-3 `Răzvan Andonie`) — Visualisasi interaktif manipulasi emosi melalui musik.
 * **Arsip (dilewati dari highlight aktif):** `21` Divekar & Durrett (2023) (`SynthesizRR`, **dihapus dari `references.bib`** karena di luar domain MER/playlist; lihat [[21-Divekar2023-Synthesizrr-Diverse-Datasets]]).
-* **Pendamping belum disitasi di `.bib`:** `28` Brost et al. (2019, MSSD), `30` ITU-R BS.1534-3 (MUSHRA), `42` Logan (2000, MFCC), `43` Scheirer (1998, tempo/beat).
+* **Pendamping belum disitasi di `.bib`:** `28` Brost et al. (2019, MSSD), `30` ITU-R BS.1534-3 (MUSHRA), `42` Logan (2000, MFCC; `ocr_used: true`), `43` Scheirer (1998, tempo/beat).
 * **Paper primer *toolchain* Python (aktif di Bab 3.4):** `32` `mcfee2015librosa`, `35` `harris2020array`, `36` `mckinney2010data`, `37` `paszke2019pytorch`, `38` `virtanen2020scipy`, `39` `pedregosa2011scikit`.
