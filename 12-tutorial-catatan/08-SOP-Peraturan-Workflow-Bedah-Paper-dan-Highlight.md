@@ -9,7 +9,7 @@ tags:
   - pdfcraft
   - anti-halusinasi
 date: 2026-12-30
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 status: active
 ssot_dir: "referensi/"
 output_dir: "referensi/highlighted/"
@@ -26,7 +26,7 @@ Dokumen ini menjadi acuan tunggal (*single source of truth*) untuk setiap proses
 
 | Direktori / berkas | Peran | Izin ubah |
 | :--- | :--- | :--- |
-| `referensi/*.pdf` | Korpus sumber PDF asli (**51 berkas**: `01_` sampai `51_`, 50 aktif + `21_` arsip) | **Baca saja** (dilarang ditimpa) |
+| `referensi/*.pdf` | Korpus sumber PDF asli (**71 berkas**: `01_` sampai `71_`, **70 aktif** + `21_` arsip; bertambah seiring batch baru) | **Baca saja** (dilarang ditimpa) |
 | `referensi/highlighted/*_BONGKAR.pdf` | Hasil highlight 5 warna dan *sticky note* (output resmi tunggal) | **Tulis** |
 | `referensi/highlighted/_ringkasan/Ringkasan_<No>_<PenulisTahun>.pdf` | Ringkasan komentar per PDF hasil `comments_summarize` | **Tulis** |
 | `referensi/highlighted/_logs/batch_<N>_summary.json` | Log progres dan metadata skema JSON v2 per batch | **Tulis** |
@@ -35,7 +35,7 @@ Dokumen ini menjadi acuan tunggal (*single source of truth*) untuk setiap proses
 | `proposal-penelitian-andryano-123140205/referensi/` | Salinan terpisah di repositori LaTeX | **Di luar cakupan SOP ini** (tidak disinkronkan otomatis oleh workflow highlight) |
 
 > [!IMPORTANT] Perlakuan berkas arsip `21_`
-> Berkas `21_artikel_2023_Synthesizrr...pdf` (28 hal.) sudah dihapus dari `references.bib` karena berada di luar topik MER dan *playlist generation*. Statusnya adalah `archived_skip`: dilewati dari `referensi/highlighted/` agar statistik korpus aktif tetap bersih (**50 PDF aktif = 1.061 halaman**).
+> Berkas `21_artikel_2023_Synthesizrr...pdf` (28 hal.) sudah dihapus dari `references.bib` karena berada di luar topik MER dan *playlist generation*. Statusnya adalah `archived_skip`: dilewati dari `referensi/highlighted/` agar statistik korpus aktif tetap bersih (**70 PDF aktif** per 31 Desember 2026; **60 `pass`** dan **10 belum di-highlight**: `55, 56, 58` sampai `65`).
 
 ---
 
@@ -189,12 +189,12 @@ Setiap laporan status literatur di Obsidian **wajib menyebutkan keduanya secara 
 
 ## 10. Checklist Definition of Done (DoD)
 
-- [ ] `python scripts/validate_paper_highlights.py --strict --markdown-report` menghasilkan `0` galat untuk seluruh 50 PDF aktif (`21_` tercatat `archived_skip`).
+- [ ] `python scripts/validate_paper_highlights.py --strict --markdown-report` menghasilkan `0` galat untuk seluruh PDF aktif yang sudah masuk batch (`60` `pass` per 31 Desember 2026; `21_` tercatat `archived_skip`; `10` PDF `55, 56, 58` sampai `65` menunggu batch berikutnya).
 - [ ] Seluruh `*_BONGKAR.pdf` dan `Ringkasan_*.pdf` berada di `referensi/highlighted/` (PDF asli di `referensi/` tidak berubah).
 - [ ] Seluruh batch JSON memakai `schema_version: 2` dengan kunci warna kanonis.
 - [ ] *Spot-check* `render_preview` minimal 3 halaman per PDF lulus tanpa blok meleset atau teks tertutup.
 - [ ] Uji sampel `doc_audit_redactions` tidak melaporkan *faux redaction* akibat highlight baru.
-- [ ] Seluruh 50 PDF aktif terhubung ke catatan `04-Literatur-Review/Papers/` tanpa klaim lama bertentangan dengan PDF asli.
+- [ ] Seluruh PDF aktif yang berstatus `pass` (`60` per 31 Desember 2026) terhubung ke catatan `04-Literatur-Review/Papers/` tanpa klaim lama bertentangan dengan PDF asli.
 
 ---
 

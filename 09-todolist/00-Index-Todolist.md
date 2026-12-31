@@ -55,12 +55,12 @@ flowchart TD
 
 ## 📌 Arsip Rencana (`PLAN`) & Brief Implementasi (`BRIEF-LOG`)
 
-Seluruh artefak perencanaan fase per fase serta walkthrough/brief hasil eksekusi (18 November sampai 30 Desember 2026) telah dilacak ulang dan dipisahkan ke dua subfolder agar mudah ditelusuri di Obsidian:
+Seluruh artefak perencanaan fase per fase serta walkthrough/brief hasil eksekusi (18 November sampai 31 Desember 2026) telah dilacak ulang dan dipisahkan ke dua subfolder agar mudah ditelusuri di Obsidian:
 
 | Subfolder | Indeks Master | Cakupan |
 | :--- | :--- | :--- |
-| `09-todolist/PLAN/` | **[[00-Index-PLAN]]** | **90 dokumen rencana** (`implementation_plan`, `plan_*`, `daily_plan_*`) lengkap dengan tanggal, status, file/folder terkait, dan tautan ke log harian |
-| `09-todolist/BRIEF-LOG/` | **[[00-Index-BRIEF-LOG]]** | **30 dokumen brief & walkthrough** (ringkasan eksekusi, evaluasi alat, analisis paradigma, dan penjelasan teknis) |
+| `09-todolist/PLAN/` | **[[00-Index-PLAN]]** | **98 dokumen rencana** (`implementation_plan`, `plan_*`, `daily_plan_*`) lengkap dengan tanggal, status, file/folder terkait, dan tautan ke log harian |
+| `09-todolist/BRIEF-LOG/` | **[[00-Index-BRIEF-LOG]]** | **33 dokumen brief & walkthrough** (ringkasan eksekusi, evaluasi alat, analisis paradigma, dan penjelasan teknis) |
 
 ---
 

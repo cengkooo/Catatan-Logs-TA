@@ -1,8 +1,8 @@
 ---
 title: "Indeks Arsip Rencana (PLAN) Tugas Akhir"
 type: index
-updated: 2026-12-30
-total_plans: 90
+updated: 2026-12-31
+total_plans: 98
 tags:
   - todolist
   - plan-artifact
@@ -12,11 +12,12 @@ tags:
 
 # Indeks Arsip Rencana (PLAN) Tugas Akhir
 
-Direktori ini menyimpan **90 dokumen rencana** hasil pelacakan ulang seluruh artefak perencanaan (`implementation_plan`, `plan_*`, `daily_plan_*`, dan dokumen rancangan fase per fase) sejak **18 November 2026 sampai 30 Desember 2026**. Seluruh berkas disalin utuh beserta metadata tanggal, ID sesi, status eksekusi faktual, berkas dan folder terkait, serta tautan dua arah ke [[00-Index-BRIEF-LOG|BRIEF-LOG]], `02-Daily-Logs`, dan `08-Prompt-History`.
+Direktori ini menyimpan **98 dokumen rencana** hasil pelacakan ulang seluruh artefak perencanaan (`implementation_plan`, `plan_*`, `daily_plan_*`, dan dokumen rancangan fase per fase) sejak **18 November 2026 sampai 31 Desember 2026**. Seluruh berkas disalin utuh beserta metadata tanggal, ID sesi, status eksekusi faktual, berkas dan folder terkait, serta tautan dua arah ke [[00-Index-BRIEF-LOG|BRIEF-LOG]], `02-Daily-Logs`, dan `08-Prompt-History`.
 
-> [!abstract] Ringkasan Status (90 Rencana)
-> - **Selesai (`implemented`):** 80 dokumen
-> - **Parsial (`partial`):** 2 dokumen
+> [!abstract] Ringkasan Status (98 Rencana)
+> - **Selesai (`implemented`):** 87 dokumen
+> - **Tuntas (`completed`):** 1 dokumen (`PLAN-2026-12-28-02`)
+> - **Parsial (`partial`):** 2 dokumen (`PLAN-2026-12-28-03`, `PLAN-2026-12-29-06`)
 > - **Analisis/Kajian (`analysis`):** 6 dokumen
 > - **Rencana Menunggu Eksekusi (`planned`):** 1 dokumen
 > - **Ditolak (`rejected`):** 1 dokumen
@@ -24,7 +25,7 @@ Direktori ini menyimpan **90 dokumen rencana** hasil pelacakan ulang seluruh art
 
 ---
 
-## Peta Kronologis Rencana (18 November sampai 29 Desember 2026)
+## Peta Kronologis Rencana (18 November sampai 31 Desember 2026)
 
 ```mermaid
 flowchart LR
@@ -32,7 +33,8 @@ flowchart LR
     B --> C["26-28 Nov: Diagram Alur, Slide M01, Out LaTeX & Bimbingan"]
     C --> D["1-12 Des: Sisa Phase 00, Kalender S8 & Persiapan Bimbingan"]
     D --> E["27-28 Des: Reschedule, Env CPU, Audit Halusinasi & PdfCraft"]
-    E --> F["29 Des: Replikasi Murni Gaur, Konsistensi v2 & Audit Naskah"]
+    E --> F["29 Des: Replikasi Murni Gaur, Konsistensi v2, Audit Naskah & Plan 30 Des"]
+    F --> G["30-31 Des: Padat-2B, SOP 51 PDF, Bab I/Biber, Metadata & Sync SPS"]
 ```
 
 ---
@@ -52,7 +54,7 @@ Dokumen rencana berikut sudah berada lebih dulu di lokasi aktif vault dan tetap 
 
 ---
 
-## Daftar Kronologis Lengkap (87 Berkas)
+## Daftar Kronologis Lengkap (98 Berkas)
 
 | # | Tanggal (WIB) | Dokumen Rencana | Status | Folder Terkait | Brief-Log | Log Harian |
 | :-: | :---: | :--- | :---: | :--- | :--- | :--- |
@@ -136,16 +138,24 @@ Dokumen rencana berikut sudah berada lebih dulu di lokasi aktif vault dan tetap 
 | 78 | 2026-12-27 23:00 | [[PLAN-2026-12-27-05-implementation-plan-prep-tomorrow\|Rencana persiapan akhir agar kerja besok langsung jalan]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `EXPERIMENT/` (+8) | [[BRIEF-2026-12-27-01-setup-env-redmibook-cpu-dan-eksperimen\|Brief]] | [[2026-12-27\|Log]] / [[Prompt-2026-12-27\|Prompt]] |
 | 79 | 2026-12-27 23:03 | [[PLAN-2026-12-27-06-implementation-plan-notebooks-readme\|Rencana pengisian `Eksperimen/src/notebooks/README.md`]] | `implemented` | `Eksperimen/`, `Eksperimen/src/`, `referensi/` | [[BRIEF-2026-12-27-01-setup-env-redmibook-cpu-dan-eksperimen\|Brief]] | [[2026-12-27\|Log]] / [[Prompt-2026-12-27\|Prompt]] |
 | 80 | 2026-12-28 16:25 | [[PLAN-2026-12-28-01-plan-perbaikan-halusinasi\|Rencana Perbaikan Halusinasi Sitasi & Integritas Data Proposa...]] | `implemented` | `Eksperimen/`, `Eksperimen/code/`, `Eksperimen/docs/` (+7) | - | [[2026-12-28\|Log]] / [[Prompt-2026-12-28\|Prompt]] |
-| 81 | 2026-12-28 18:32 | [[PLAN-2026-12-28-02-plan-highlight-referensi-pdfcraft\|Rencana Induk Highlight 44 PDF Referensi dengan MCP PdfCraft...]] | `partial` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/` (+5) | - | [[2026-12-28\|Log]] / [[Prompt-2026-12-28\|Prompt]] |
+| 81 | 2026-12-28 18:32 | [[PLAN-2026-12-28-02-plan-highlight-referensi-pdfcraft\|Rencana Induk Highlight 44 PDF Referensi dengan MCP PdfCraft...]] | `completed` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `Catatan-Memori/Catatan-Memori-Logs/12-tutorial-catatan/` (+5) | [[BRIEF-2026-12-30-02-eksekusi-bedah-paper-51-pdf\|Brief]] | [[2026-12-28\|Log]] / [[Prompt-2026-12-28\|Prompt]] |
 | 82 | 2026-12-28 18:57 | [[PLAN-2026-12-28-03-perbaikan-dan-rerun-baseline-gaur-colab\|Implementation Plan : Perbaikan & Re-Run Baseline Gaur (2023)...]] | `partial` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `Eksperimen/` (+2) | [[BRIEF-2026-12-28-01-fase1-2-perbaikan-baseline-gaur\|Brief]] | [[2026-12-28\|Log]] / [[Prompt-2026-12-28\|Prompt]] |
 | 83 | 2026-12-29 16:21 | [[PLAN-2026-12-29-01-perbaikan-setup-env-wandb-colab-runner\|Rencana Perbaikan Setup Environment, W&B, dan `colab_runner.i...]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/02-Daily-Logs/`, `Eksperimen/` (+3) | [[BRIEF-2026-12-29-01-replikasi-murni-gaur-dmdd-msd224\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 84 | 2026-12-29 17:32 | [[PLAN-2026-12-29-02-gaur-parity-audit-and-plan\|Rencana Final Replikasi Murni 100% Baseline Shaurya Gaur (2023)]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `EXPERIMENT/` (+4) | [[BRIEF-2026-12-29-01-replikasi-murni-gaur-dmdd-msd224\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 85 | 2026-12-29 18:27 | [[PLAN-2026-12-29-03-gaur-results-breakdown-plan\|Rencana Bedah Hasil Replikasi Baseline Gaur dan Donnelly (2023)]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/`, `EXPERIMENT/` (+4) | [[BRIEF-2026-12-29-01-replikasi-murni-gaur-dmdd-msd224\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 86 | 2026-12-29 20:27 | [[PLAN-2026-12-29-04-perbaikan-konsistensi-gaur-vs-deam-v2\|Rencana Perbaikan Konsistensi (Revisi v2: Audit Strategi Base...]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/`, `Catatan-Memori/Catatan-Memori-Logs/01-Sprints/`, `Catatan-Memori/Catatan-Memori-Logs/05-Eksperimen/` (+9) | [[BRIEF-2026-12-29-02-perbaikan-konsistensi-gaur-vs-deam-v2\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
 | 87 | 2026-12-29 21:24 | [[PLAN-2026-12-29-05-perbaikan-audit-naskah-dan-kode\|Rencana Implementasi Komprehensif: Perbaikan Audit Naskah Pro...]] | `implemented` | `Eksperimen/`, `Eksperimen/docs/`, `Eksperimen/src/` (+3) | [[BRIEF-2026-12-29-03-perbaikan-audit-naskah-dan-kode\|Brief]] | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
-| 88 | 2026-12-30 00:33 | [[PLAN-2026-12-30-01-padat-2b-audit-sitasi-dan-references-bib\|Rencana Komprehensif [TA S2] Padat-2B: Audit Sitasi & Perbai...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | - |
-| 89 | 2026-12-30 01:03 | [[PLAN-2026-12-30-02-audit-kecukupan-48-pdf-bab1-bab3-gaur-dmdd\|Audit Kecukupan 48 PDF (55 Entri Aktif) untuk Bab I sampai...]] | `analysis` | `proposal-penelitian-andryano-123140205/referensi/`, `chapters/`, `Eksperimen/results/` | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | - |
-| 90 | 2026-12-30 01:11 | [[PLAN-2026-12-30-03-opsi-2-tutup-celah-sitasi-bab2-bab3\|Rencana Final Opsi 2: Tutup Celah Sitasi Bab II & Bab III (...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | - |
+| 88 | 2026-12-29 21:59 | [[PLAN-2026-12-29-06-plan-rabu-2026-12-30\|Rencana Kerja Rabu, 30 Desember 2026 (Padat-3A dan Padat-3B)]] | `partial` | `proposal-penelitian-andryano-123140205/`, `Eksperimen/`, `Slides/` (+1) | - | [[2026-12-29\|Log]] / [[Prompt-2026-12-29\|Prompt]] |
+| 89 | 2026-12-30 00:33 | [[PLAN-2026-12-30-01-padat-2b-audit-sitasi-dan-references-bib\|Rencana Komprehensif [TA S2] Padat-2B: Audit Sitasi & Perbai...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 90 | 2026-12-30 01:03 | [[PLAN-2026-12-30-02-audit-kecukupan-48-pdf-bab1-bab3-gaur-dmdd\|Audit Kecukupan 48 PDF (55 Entri Aktif) untuk Bab I sampai...]] | `analysis` | `proposal-penelitian-andryano-123140205/referensi/`, `chapters/`, `Eksperimen/results/` | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 91 | 2026-12-30 01:11 | [[PLAN-2026-12-30-03-opsi-2-tutup-celah-sitasi-bab2-bab3\|Rencana Final Opsi 2: Tutup Celah Sitasi Bab II & Bab III (...]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `referensi/`, `Catatan-Memori/Catatan-Memori-Logs/04-Literatur-Review/` (+3) | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 92 | 2026-12-30 01:23 | [[PLAN-2026-12-30-04-catat-plan-walkthrough-obsidian\|Rencana Pengarsipan Plan dan Walkthrough Sesi e2313357 ke 09...]] | `implemented` | `Catatan-Memori/Catatan-Memori-Logs/09-todolist/`, `PLAN/`, `BRIEF-LOG/` | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 93 | 2026-12-30 01:40 | [[PLAN-2026-12-30-05-workflow-bedah-paper-swot\|Workflow Bedah Paper, Aturan Highlight 5 Warna, Analisis SWO...]] | `implemented` | `referensi/`, `referensi/highlighted/`, `12-tutorial-catatan/` (+1) | [[BRIEF-2026-12-30-02-eksekusi-bedah-paper-51-pdf\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 94 | 2026-12-30 01:46 | [[PLAN-2026-12-30-06-eksekusi-bedah-paper-51-pdf\|Rencana Implementasi: Standarisasi SOP Bedah Paper & 51 PDF]] | `implemented` | `referensi/`, `referensi/highlighted/`, `scripts/` (+2) | [[BRIEF-2026-12-30-02-eksekusi-bedah-paper-51-pdf\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 95 | 2026-12-30 18:51 | [[PLAN-2026-12-30-07-perbaikan-bab1-dan-sinkronisasi-bab2-bab3\|Rencana Perbaikan Bab I (Pendahuluan) dan Sinkronisasi Linta...]] | `implemented` | `proposal-penelitian-andryano-123140205/chapters/`, `Eksperimen/code/`, `Eksperimen/results/tables/` | [[BRIEF-2026-12-30-03-perbaikan-bab1-dan-sinkronisasi-bab2-bab3\|Brief]] | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 96 | 2026-12-30 19:11 | [[PLAN-2026-12-30-08-unifikasi-metadata-latex\|Rencana Satu Berkas Metadata untuk Template LaTeX TA]] | `implemented` | `proposal-penelitian-andryano-123140205/`, `config/`, `chapters/` | - | [[2026-12-30\|Log]] / [[Prompt-2026-12-30\|Prompt]] |
+| 97 | 2026-12-31 01:37 | [[PLAN-2026-12-31-01-sinkronisasi-referensi-dan-sps\|Rencana Sinkronisasi Folder referensi/ dengan Spreadsheet ST...]] | `implemented` | `referensi/`, `referensi/highlighted/`, `04-Literatur-Review/` (+1) | - | [[2026-12-31\|Log]] / [[Prompt-2026-12-31\|Prompt]] |
+| 98 | 2026-12-31 20:13 | [[PLAN-2026-12-31-02-perbaikan-sedang-bab1-qa-sidang\|Rencana Perbaikan 9 Temuan Sedang (#11 sampai #19) Bab I...]] | `implemented` | `proposal-penelitian-andryano-123140205/chapters/`, `11-Catatan-Belajar/` (+2) | [[BRIEF-2026-12-31-01-perbaikan-sedang-bab1-qa-sidang\|Brief]] | [[2026-12-31\|Log]] / [[Prompt-2026-12-31\|Prompt]] |
 
 ---
 
