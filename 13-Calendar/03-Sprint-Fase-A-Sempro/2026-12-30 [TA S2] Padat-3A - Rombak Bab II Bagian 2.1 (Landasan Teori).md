@@ -12,61 +12,77 @@ gcal_summary: "[TA S2] Padat-3A: Rombak Bab II Bagian 2.1 (Landasan Teori)"
 
 # [TA S2] Padat-3A: Rombak Bab II Bagian 2.1 (Landasan Teori)
 
-- **Tanggal Jadwal:** `2026-12-30` | **Jam Asli:** `08:30 - 11:00 WIB` *(slot terlewat; dikemas ulang sebagai 1 blok kerja padat ~150 menit / 2,5 jam)*
-- **Tautan Sprint:** [[Sprint-2-Bab2-Baseline]] | [[Kalender-Blok-Semester-8]] | [[Roadmap-Sempro]] | [[BRIEF-2026-12-30-01-padat-2b-dan-opsi-2-audit-sitasi]] | [[Matriks-Sintesis]] | [[02-Bank-Pertanyaan-Dosen]]
+- **Tanggal Jadwal:** `2026-12-30` *(tertunggak; direvisi ulang 2027-01-01 WIB mengikuti log 30–31 Des 2026)* | **Jam Asli:** `08:30 - 11:00 WIB` *(dikemas ulang sebagai 1 blok kerja padat ~160 menit / ±2,7 jam)*
+- **Tautan Sprint:** [[Sprint-2-Bab2-Baseline]] | [[Kalender-Blok-Semester-8]] | [[Roadmap-Sempro]] | [[QA-Simulasi-Sidang-Bab-1]] | [[BRIEF-2026-12-30-03-perbaikan-bab1-dan-sinkronisasi-bab2-bab3]] | [[PLAN-2026-12-31-01-sinkronisasi-referensi-dan-sps]] | [[PLAN-2026-12-31-02-perbaikan-sedang-bab1-qa-sidang]] | [[BRIEF-2026-12-31-01-perbaikan-sedang-bab1-qa-sidang]] | [[Matriks-Sintesis]] | [[02-Bank-Pertanyaan-Dosen]]
 - **Google Event ID:** `j8mi52lqrcm26m6gnoqlnfe0hc`
-- **Status Eksekusi:** **PLANNED (belum dieksekusi)** | **Berkas Target:** `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex` (`L1-L51`, Subbab `2.1.1-2.1.6`; commit acuan saat ini: `3260e3e`)
+- **Status Eksekusi:** **PLANNED — SIAP EKSEKUSI PASCA PUSH/PULL LAPTOP** | **Berkas Target:** `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex` (Subbab `2.1.1-2.1.6`; commit acuan terbaru menurut log: **`42475a8`** setelah *checkpoint* `0272a0f`; *remote* `origin/TA-123140205-Latex` per `2027-01-01 03:05 WIB` masih di **`871f0d1`**)
 
 ## Catatan / Deliverable
-Perdalam Russell + validasi modern, inersia temporal, fitur Librosa vs MERT/HuBERT, REMAST, dan dasar psikoakustik Blind A/B dengan sitasi terbaru.
+Perdalam Russell + revalidasi modern (dengan batas domain jelas), dinamika temporal + audit kebocoran, fitur Librosa vs MERT/HuBERT (termasuk `panda2023audio`), inersia transisi REMAST, dasar psikoakustik & protokol *Blind A/B* (pakai rujukan `batch_10` terbaru, selaras Bab III `3.6.3-3.6.5`), serta alur *mood-arc* + alasan/batas KNN (`halder2024enhancing`) + definisi *Boundary Jump*. Seluruhnya wajib mengikuti **glosarium 8 istilah baku** dan **5 aturan audit `-nya`** dari [[QA-Simulasi-Sidang-Bab-1]].
 
 ---
 
 ## 1. GOALS yang Ingin Dicapai
 
-1. **Alur teori `2.1.1-2.1.6` menjadi satu argumen utuh menuju `2.2` dan Bab III**, bukan kumpulan ringkasan paper terpisah: *geometri emosi Russell -> dinamika temporal & risiko kebocoran -> pemilihan fitur audio -> inersia transisi -> batas metrik otomatis & kebutuhan uji dengar manusia -> definisi formal The Boundary Jump Problem*.
-2. **Kedalaman seimbang antar subbab dan tanpa klaim menggantung:** setiap subbab memiliki justifikasi metodologis yang menopang keputusan desain Bab III—terutama menebalkan `2.1.3` (`170` kata) dan `2.1.4` (`155` kata, saat ini hanya `1` sitasi) serta merapikan `2.1.6` (`423` kata) agar tidak tumpang tindih dengan Tabel `2.1`.
-3. **Selaras penuh dengan PDF sumber teraudit & bebas angka usang:** seluruh klaim angka mengacu ke `Matriks-Sintesis.md` / PDF `_BONGKAR` / `_ringkasan`, bukan catatan lama yang belum sinkron (`19-Sun2025`, `11-Daikoku2022`, `Spreadsheet-Studi-Literatur.md`).
-4. **Rasio kebaruan pustaka terjaga aman (`Q4`):** tidak menurunkan rasio `2022-2026` di `references.bib` yang saat ini berada pada **`33/64 (51,6%)`** (buffer `+2` sumber di atas ambang `50%` Tabel 5.9).
-5. **Kepatuhan naskah & etika akademik ITERA:**
-   - Bahasa Indonesia baku (EYD V), bebas diksi absolut/slop (hapus kata `"selalu"` di `chapter-2.tex:33`), seluruh teks diparafrasa agar Turnitin `<= 25%` dan kutipan langsung `<= 10%`.
-   - Format UNESCO (`15,5 x 23 cm`, TNR 11 pt, spasi 1,5, koma desimal `0{,}xx`, `\textit{}` istilah asing, sitasi IEEE `\cite{}`) terkompilasi bersih via `xelatex` + `bibtex` (`0` error, `0` citation undefined, cek posisi `2.1` di `thesis.pdf`).
-   - Kepemilikan substansi mahasiswa terjaga: kerangka & parafrasa akhir ditinjau manual oleh mahasiswa (kebijakan AI Tingkat 2-3).
-6. **Exit gate `Padat-3A` tuntas & siap handoff ke `Padat-3B`:** revisi Bagian `2.1` selesai, todolist kalender `Padat-3A` siap ditandai `completed: true`, dan daftar utang teknis non-`2.1` diserahkan bersih ke `Padat-3B` / `P6-A`.
+1. **Alur teori `2.1.1-2.1.6` menjadi satu argumen utuh menuju `2.2` dan Bab III**, bukan ringkasan paper terpisah: *geometri emosi Russell (dan pembeda emosi/mood/afektif) -> dinamika temporal, proksi klip DEAM & risiko kebocoran -> pemilihan fitur audio & komparasi CPU vs model fondasi -> inersia transisi -> batas metrik otomatis & protokol uji persepsi pendengar -> evolusi playlist mood-arc, alasan KNN & definisi formal The Boundary Jump Problem*.
+2. **Selaras penuh dengan `chapter-1.tex` terbaru (`0272a0f` + `42475a8`, QA Bab I 23/23 selesai):** angka EDA DEAM + catatan *near-axis*, nama resmi **model ke-3** (untuk `540` run), status rute **`Q1->Q2`** pada *Blind A/B*, label *target operasional awal* `15%`, dan **zero salah klaim `PyTorch`/`GPU`** (modul `proposed_trajectory/` murni NumPy/SciPy/Pandas di CPU).
+3. **Selaras penuh dengan modernisasi pustaka 31 Des 2026 (`batch_10` + 2 buku penuh + `Biber 2.22`):** **zero** sisa 6 *citekey* klasik lama maupun *citekey* *stub* buku lama (`muller2021fundamentals`, `ricci2022recommender`); patuhi **batas atribusi** `ji2026assumption` (khusus audit data hilang, **bukan** sumber ambang `0,70`) dan `halder2024enhancing` (selektif: taksonomi & kompleksitas *brute-force* $O(nd)$).
+4. **Akurat terhadap PDF sumber teraudit & bebas angka usang:** klaim angka mengacu ke [[Matriks-Sintesis]] / PDF `_BONGKAR` / `_ringkasan`, bukan catatan lama yang belum sinkron ([[19-Sun2025-HuBERT-Music-Mood]] dan [[11-Daikoku2022-Human-Automated-Similarity]]). Catatan: [[Spreadsheet-Studi-Literatur]] dan `40_UU-27-2022` **sudah disinkronkan/diperbaiki (`pass`)** pada 30–31 Des 2026.
+5. **Rasio kebaruan pustaka terjaga aman (`Q4`):** tidak menurunkan rasio ganda di `references.bib` (`64` entri aktif; **Tabel 5.9 (`2022-2026`, min. 50%): `38/64 (59,4%, LULUS)`**; **Subbab 8.7 (`2024-2026`, min. 70%): `28/64 (43,8%, Q4)`**; **DOI: `55/64 (85,9%)`**).
+6. **Kepatuhan kebahasaan, glosarium 8 istilah baku, & audit `-nya`:**
+   - Satu konsep = satu istilah baku lintas Bab I–V (lihat tabel glosarium di [[QA-Simulasi-Sidang-Bab-1]]).
+   - Lulus **5 aturan audit `-nya`** (`sifatnya`, `Sejalan dengannya`, `aslinya`, populasi angka eksplisit) dan hapus `di mana`, kata slop/absolut (`selalu`, `pasti`, `mutlak`, `menjamin`, `krusial`, `lanskap`, `menyoroti`, `menyelami`, `belum pernah`), serta ejaan non-baku.
+   - Format UNESCO (`15,5 x 23 cm`, TNR 11 pt, spasi 1,5, koma desimal `0{,}xx`, `\textit{}` istilah asing, sitasi IEEE `\cite{}`), terkompilasi bersih via **`xelatex -> biber -> xelatex -> xelatex` (`Biber 2.22`)** (`0` error, `0` citation/reference undefined, `0` WARN/ERROR di `thesis.blg`).
+7. **Exit gate `Padat-3A` tuntas & siap handoff ke `Padat-3B`:** revisi Bagian `2.1` selesai (termasuk **tabel Librosa vs MERT vs HuBERT** di `2.1.3` dan **ilustrasi hipotetis *Boundary Jump*** di `2.1.6`), todolist `Padat-3A` siap ditandai `completed: true`, dan handoff non-`2.1` diserahkan bersih ke `Padat-3B`.
 
 ---
 
 ## 2. Brief Singkat Plan
 
-### Diagnosis Kondisi Saat Ini (`chapter-2.tex`, commit `3260e3e`)
+### Diagnosis Kondisi Saat Ini (Lokal `871f0d1` vs Log Terbaru `42475a8`)
 
-Pada `thesis.pdf` (`73` halaman), Bagian `2.1` berada di halaman `10-15` (`2.2` mulai hal. `16`, `2.3` mulai hal. `21`). Dari sisi kuantitas sumber, Bagian `2.1` sudah kuat: **`~1.595` kata**, **`29` token `\cite{}`**, dan **`32` sitasi unik** (`24/32 = 75,0%` terbit `2022-2026`; `19/32 = 59,4%` terbit `2024-2026`). Oleh karena itu, perombakan difokuskan pada **sintesis, keseimbangan bobot subbab, akurasi fakta terhadap PDF teraudit, dan jembatan logika ke Bab III**—bukan perburuan paper baru.
+Pada log terbaru [[BRIEF-2026-12-31-01-perbaikan-sedang-bab1-qa-sidang]], `thesis.pdf` kini **`78` halaman** (naik dari `73` halaman pada `3260e3e`) dan Bab I–III sudah melewati `f344de3`, `7c43d62`, `871f0d1`, `0272a0f`, serta **`42475a8`**. **Peringatan sinkronisasi:** pada pemeriksaan `2027-01-01 03:05 WIB`, branch remote `origin/TA-123140205-Latex` masih berhenti di **`871f0d1`** (commit 31 Des masih berada lokal di laptop). Nomor baris dan halaman `2.1` **wajib diverifikasi ulang** setelah repo lokal ter-sync ke `42475a8`.
 
-| Subbab `2.1` | Ukuran Saat Ini | Sitasi Unik | Celah Utama yang Harus Dibenahi |
-| :--- | :---: | :---: | :--- |
-| **`2.1.1` Russell & Revalidasi** | `273` kata | `3` | Pertegas batas domain `belaref2026datadriven` (wicara/teks LLM, belum musik polifonik); tunda pembahasan rinci MERT ke `2.1.3`; tambah jembatan ke `2.1.2`. |
-| **`2.1.2` Dinamika Temporal & Lag** | `268` kata | `4` | `wen2026leakage` baru disebut di pembuka tanpa isi temuan (*full-song encoding* `0,350-0,445`, *song-disjoint split*, CCC *response gap* `2 s`); kaitkan protokol `15 s` DEAM (`aljanaki2017developing`, `soleymani20131000songs`) dan rasional *moving average* `1,5 s` vs *reaction lag* `1-3 s`. |
-| **`2.1.3` Fitur Librosa vs MERT/HuBERT** | `170` kata | `6` | Terlalu pendek. Belum menyitasi primer `mcfee2015librosa` (aktif di `.bib`). Komparasi **Librosa vs MERT vs HuBERT** baru 2 kalimat—perlu diperdalam menurut *explainability*, latensi/CPU, dan batasan domain. Verifikasi ulang `sun2025feature` agar bebas angka usang. |
-| **`2.1.4` Transisi Halus & Inersia** | `155` kata | `1` | Paling tipis. Memuat kata absolut `"selalu"` (`L33`). Perkuat dengan `schweiger2025impact` dan `montecchio2020skipping`; jelaskan variabel `eq:remast-fusion`, tegaskan sifatnya sebagai ilustrasi konseptual, dan bedakan MIDI generatif vs kurasi audio utuh. |
-| **`2.1.5` Psikoakustik & Evaluasi** | `296` kata | `8` | Belum menautkan pembanding `lee2021crosscultural` (`r = 0,49-0,63`) di samping `daikoku2022agreement` (`r < 0,2`, Kappa `0,29`). Paragraf *Blind A/B* belum menyitasi `itur2015bs1116`, `likert1932technique`, `wilcoxon1945individual`, dan `spearman1904proof` yang sudah aktif di `.bib`. |
-| **`2.1.6` Playlist Mood-Arc & Boundary Jump** | `423` kata | `10` | Menumpuk dan tumpang tindih dengan Tabel `2.1`. `cardoso2011moodetector`, `bontempelli2022flowmoods`, dan `tomasi2023automatic` belum disitasi. Perlu diurutkan: *evolusi paradigma -> akar struktural DMDD -> definisi + ilustrasi konseptual Boundary Jump (label hipotetis) -> posisi studi 2024-2026*. |
+| Subbab `2.1` | Fokus Pembenahan (Terintegrasi QA Bab I + `batch_10`) |
+| :--- | :--- |
+| **`2.1.1` Russell & Revalidasi** | Tetapkan **pembeda *emosi* vs *mood* vs *afektif*** sejak awal; jelaskan konteks **`Task 1` & `Task 2`**, 8 emosi primer, indikator *zero cyclic mismatches*, dan **batas domain non-musik** `belaref2026datadriven` (wicara/teks LLM); perbaiki `sifatnya` (`L13` versi `871f0d1`); tunda detail MERT ke `2.1.3`; jembatan ke `2.1.2`. |
+| **`2.1.2` Dinamika Temporal, Proksi DEAM & Kebocoran** | Tegaskan **klip 45 detik DEAM (`15,0-44,5 s`) sebagai proksi lagu** (`15,0-17,5 s` dan `42,0-44,5 s` proksi *intro/outro*); tambahkan substansi audit `wen2026leakage` (*full-song encoding* `0,350-0,445`, *song-disjoint split*, CCC *response gap* `2 s`), protokol `15 s` awal DEAM (`aljanaki2017developing`, `soleymani20131000songs`), dan rasional *moving average* `1,5 s` vs *reaction lag* `1-3 s` (`mariooryad2015correcting`). |
+| **`2.1.3` Fitur Librosa vs MERT/HuBERT & Survei Panda** | Ganti `muller2021fundamentals` -> **`muller2015fundamentals`** (`64_`); tambah primer `mcfee2015librosa` dan **`panda2023audio`** (`53_`: 85 deskriptor, ketimpangan *tone color* `29,4%` vs *texture* `3,5%` / *form* `4,7%` / *expressivity* `7,1%`, stagnasi MIREX `69,8%`, sulitnya Q3 vs Q4; catat status lokal *Early Access* 2020 & eksklusi *deep learning*/*librosa*); **pertahankan tabel komparasi Librosa vs MERT vs HuBERT** (jelaskan *explainability*, latensi/CPU `NumPy/SciPy/Pandas` vs beban model fondasi, domain latih); pakai fakta terverifikasi `sun2025feature`. |
+| **`2.1.4` Transisi Halus & Inersia Afektif** | Hapus `"selalu"` (`L33` versi `871f0d1`) & audit `aslinya`; perkuat dengan `schweiger2025impact` dan `montecchio2020skipping` (**tarik angka riil dari `_ringkasan/`/`_BONGKAR`**, hindari klaim tanpa angka atau *skip rate* fiktif); definisikan semua variabel `eq:remast-fusion`, tegaskan sifat ilustratif konseptual, dan bedakan MIDI generatif vs kurasi rekaman audio utuh. |
+| **`2.1.5` Psikoakustik & Protokol Evaluasi Pengguna** | Ganti `ricci2022recommender` -> **`ricci2011recommender`** (`63_`); **hapus `di mana` (`L41`) dan `Sejalan dengannya` (`L43`)**; satukan `daikoku2022agreement` (`r < 0,2`, Kappa `0,29` *cukup/fair*) dengan pembanding `lee2021crosscultural` (`r = 0,49-0,63`); selaraskan dengan Bab `3.6.3-3.6.5` memakai sitasi `batch_10`: `itur2015bs1116`, **`ferrando2025likert`**, **`kwak2017central` + `aziz2025sample`**, **`peres2026effect`**, **`elmawazini2026spearman`**, dan **`ji2026assumption` (khusus audit data hilang, bukan ambang `0,70`)**; selaraskan *pilot* `N = 30` + MDES, **status rute `Q1->Q2`**, dan **analisis 2 tingkat Likert**. |
+| **`2.1.6` Playlist *Mood-Arc*, Alasan KNN & *Boundary Jump*** | Urutkan evolusi `cardoso2011moodetector` -> `bontempelli2022flowmoods` -> `tomasi2023automatic` -> `gaur2023mooddynamic`/`gaur2024smooth`; tambahkan **landasan kelebihan/batas KNN** (`halder2024enhancing` selektif + `pedregosa2011scikit`, kompleksitas $O(nd)$, alasan dikunci *apple-to-apple*) dan **nama resmi model ke-3** sesuai Bab I; jelaskan akurat **`deldjoo2024content`** (55 studi hibrida CF+CB, cakupan utama `<=2020-2022`, **jangan implisikan memetakan `Text2Playlist` 2025**) dan **`wilkins2025controllable`** (*audio-only seed-to-target*, vektor statis); cantumkan angka EDA DEAM **persis sesuai `chapter-1.tex` commit `42475a8`** (+ populasi, *near-axis caveat*, dan proksi klip 45 detik); **pertahankan ilustrasi hipotetis *The Boundary Jump Problem*** (berlabel jelas hipotetis); seragamkan `\textit{mood-arc}`. |
+
+### Peta Sitasi `batch_10` & Penggantian Klasik (Wajib Dipakai, Jangan Pakai Key Lama)
+
+| Citekey Lama (Dihapus / Usang) | Citekey Baru (Aktif) | Peran Tepat di Bab II |
+| :--- | :--- | :--- |
+| `wilcoxon1945individual` | **`peres2026effect`** (`67_`) | Ukuran efek non-parametrik pendamping *Wilcoxon Signed-Rank* (`r`, `rc`, `PSdep`) di `2.1.5` |
+| `likert1932technique` | **`ferrando2025likert`** (`68_`) | Panduan skala Likert `5-7` kategori berlabel verbal penuh & konstruk bipolar *mood* di `2.1.5` |
+| `spearman1904proof` | **`elmawazini2026spearman`** (`69_`) | Korelasi peringkat Spearman + *bootstrap* 95% CI + cek *ties*/monotonisitas di `2.1.5` |
+| `cronbach1951coefficient` | **`ji2026assumption`** (`71_`) | **Khusus audit data hilang / kelengkapan kuesioner**, **BUKAN** sumber ambang konvensi `0,70`! |
+| `cover1967nearest` | **`halder2024enhancing`** (`70_`) | Taksonomi KNN, kompleksitas *brute-force* $O(nd)$, & sensitivitas `k` di `2.1.6` *(selektif + `pedregosa2011scikit`)* |
+| `tukey1977exploratory` | **`lin2025tukey`** (`66_`) | Dipakai di Bab III (`3.2` *outlier clipping*), pastikan tidak muncul key lama di Bab II |
+| `muller2021fundamentals` | **`muller2015fundamentals`** (`64_`) | Buku teks MIR edisi penuh di `2.1.3` |
+| `ricci2022recommender` | **`ricci2011recommender`** (`63_`) | *Recommender Systems Handbook* edisi penuh di `2.1.5` |
+| *(belum dipakai di `2.1.3`)* | **`panda2023audio`** (`53_`) | Survei 85 deskriptor audio MER di `2.1.3` *(catat PDF lokal Early Access 2020)* |
+| *(pendamping CLT)* | **`kwak2017central`** (`54_`) + **`aziz2025sample`** (`52_`) | Batas aturan praktis `N >= 30` pada data ordinal miring di `2.1.5` |
 
 ### Batas Ruang Lingkup & Pagar Pengaman
-
-- **Masuk `Padat-3A`:** hanya `chapter-2.tex` baris `1-51` (Subbab `2.1.1-2.1.6`) + verifikasi kompilasi dan sinkronisasi status todolist `Padat-3A`.
-- **Di luar `Padat-3A` (serahkan ke `Padat-3B` / `P6-A`):** Tabel `2.1`, narasi `2.2.1`, diagram `fig:kerangka-pemikiran` (termasuk kata `"krusial"` di `chapter-2.tex:123`), pembersihan placeholder `thesis.equ` (`Rumus 2.1-2.4`), dan pengunduhan ulang PDF `40_UU-27-2022` (`wrong_source_pdf`).
-- **Jangan menambah entri `< 2022` baru** dari PDF pendamping (`42_Logan2000`, `43_Scheirer1998`, `44_Lerch2012`); gunakan dulu sitasi yang sudah aktif di `references.bib`.
+- **Masuk `Padat-3A`:** `Fase 0` sinkronisasi Git/kontrak Bab I + `chapter-2.tex` Subbab `2.1.1-2.1.6` (termasuk tabel *Librosa vs MERT vs HuBERT* dan ilustrasi hipotetis *Boundary Jump*) + verifikasi `Biber 2.22` & sinkronisasi status todolist `Padat-3A`.
+- **Di luar `Padat-3A` (serahkan ke `Padat-3B` / `P6-A` / batch vault):** `2.2`, `Tabel 2.1`, `2.2.1`, `2.3` / `fig:kerangka-pemikiran` (termasuk kata `"krusial"` dan label mentah `Task 2`), pembersihan `thesis.equ` sisa template, perbaikan catatan lama [[19-Sun2025-HuBERT-Music-Mood]] & [[11-Daikoku2022-Human-Automated-Similarity]], serta mirror opsional PDF `52_-71_` dan perapian nama `40_` di `proposal-.../referensi/`.
+- **Jangan menambah entri `< 2022` baru** dan jangan mencantumkan klaim `GPU`/`PyTorch` untuk `proposed_trajectory/`.
 
 ---
 
-## 3. Peta Alur Eksekusi (~150 Menit)
+## 3. Peta Alur Eksekusi (~160 Menit)
 
 ```mermaid
 flowchart TD
-    F1["Fase 1: Audit Sumber &<br/>Kunci Fakta (25 mnt)"] --> F2["Fase 2: Blueprint Alur &<br/>Struktur Ulang 2.1 (20 mnt)"]
+    F0["Fase 0: Push/Pull Laptop<br/>& Kunci Kontrak Bab I (10 mnt)"] --> F1["Fase 1: Audit Sumber &<br/>Kunci Fakta batch_10 (25 mnt)"]
+    F1 --> F2["Fase 2: Blueprint 2.1 + Tabel<br/>& Ilustrasi Hipotetis (20 mnt)"]
     F2 --> F3["Fase 3: Rewrite Batch A<br/>2.1.1 - 2.1.3 (35 mnt)"]
     F3 --> F4["Fase 4: Rewrite Batch B<br/>2.1.4 - 2.1.6 (35 mnt)"]
-    F4 --> F5["Fase 5: Audit Gaya, Rasio,<br/>& Kompilasi LaTeX (20 mnt)"]
+    F4 --> F5["Fase 5: Audit Istilah, -nya,<br/>& Compile Biber 2.22 (20 mnt)"]
     F5 --> F6["Fase 6: Review Mandiri,<br/>Sync Vault & Handoff 3B (15 mnt)"]
 ```
 
@@ -74,61 +90,63 @@ flowchart TD
 
 ## 4. Rincian Pengerjaan Fase per Fase
 
-### Fase 1 - Audit Sumber & Penguncian Fakta Terverifikasi *(25 menit)*
+### Fase 0 - Sinkronisasi Git & Penguncian Kontrak Bab I *(10 menit — WAJIB)*
+- [ ] **Push commit 31 Des dari laptop** (`0272a0f`, `42475a8`, plus pembaruan `references.bib` `batch_10` & `muller2015`/`ricci2011`), lalu jalankan `git pull` di perangkat kerja ini dan pastikan `git log -n 5 --oneline` memuat **`42475a8`**.
+- [ ] **Catat 4 nilai terkunci langsung dari `chapter-1.tex` & `chapter-3.tex` (`42475a8`):**
+  1. Pilihan angka EDA DEAM final: `338/1.802 (18,76%) / Δ = 0,1261` (Opsi B + *near-axis* `62 klip / 3,44%`) **atau** `317/1.802 (17,59%) / Δ = 0,1155` (Opsi A `trajectory_extractor.py`).
+  2. **Nama resmi model ke-3** yang masuk hitungan `540` run benchmark (`4 x 3 x 3 x 15`).
+  3. **Status rute `Q1->Q2`** di *Blind A/B Listening Test* (dikecualikan pada 6 pasang demi durasi 15–20 mnt **atau** masuk 8 pasang).
+  4. **Glosarium 8 istilah baku** yang terkunci di Bab I (`uji persepsi pendengar`, `trajektori dinamis mood`, pemisahan `emosi/mood/afektif`, `Boundary Jump Cost`/`CBJC`, `penelusuran kandidat KNN`, `klip 45 s sebagai proksi lagu`, `metrik komputasional objektif`, dan `model acuan (static-point matching)`).
+- [ ] **Cek rentang baris & halaman aktual `2.1` pada `thesis.pdf` (`78` hal.)** sebelum menyunting.
+- **Exit Gate Fase 0:** repo lokal sudah berada di `>= 42475a8`, tidak ada sisa *citekey* klasik lama di `references.bib`, dan 4 nilai kontrak Bab I tercatat rapi.
 
-- [ ] **Verifikasi silang 3 titik rawan langsung dari `referensi/highlighted/_ringkasan/` dan PDF `_BONGKAR`:**
-  - `19_Sun2025` (`sun2025feature`): selaraskan konflik antara `Matriks-Sintesis.md` (*unedited Article in Press*, dataset 5 kelas statis Kaggle, `p > 0,05`) dengan catatan lama `19-Sun2025-HuBERT-Music-Mood.md` & `Spreadsheet-Studi-Literatur.md` (`r = 0,742 / 0,518` di DEAM).
-  - `13_Daikoku2022` (`daikoku2022agreement`) & `31_Lee2021` (`lee2021crosscultural`): kunci pemisahan `r < 0,2` (Kappa `0,29`, Daikoku) vs `r = 0,49-0,63` (Lee); abaikan angka usang `r = 0,42-0,58` pada catatan lama `11-Daikoku2022`.
-  - `22_Wang2025` (`wang2025remast`) & `08_Wen2026` (`wen2026leakage`): konfirmasi detail 3 variasi pengkondisian REMAST (*Median Emotion*, *Emotion Concat*, *Features Concat*), penurunan CEC `7,51 -> 3,71` (`50,6%` vs `TG-Muhamed`), *softness* `3,79/5,00`, serta selisih L2 relatif `0,350-0,445` dan CCC *response gap* `2 s` pada `wen2026leakage`.
-- [ ] **Kunci daftar sitasi aktif `.bib` untuk disuntikkan ke `2.1` (tanpa mengubah rasio `2022-2026`):** `mcfee2015librosa`, `aljanaki2017developing`, `soleymani20131000songs`, `schweiger2025impact`, `montecchio2020skipping`, `lee2021crosscultural`, `itur2015bs1116`, `likert1932technique`, `wilcoxon1945individual`, `spearman1904proof`, `cardoso2011moodetector`, `bontempelli2022flowmoods`, `tomasi2023automatic`.
-- **Deliverable:** matriks fakta terkunci `2.1.1-2.1.6`.
-- **Exit Gate Fase 1:** tidak ada klaim/angka di `2.1` yang berstatus meragukan atau merujuk catatan lama yang konflik.
+### Fase 1 - Audit Sumber & Penguncian Fakta Terverifikasi *(25 menit)*
+- [ ] **Verifikasi silang titik rawan langsung dari `referensi/highlighted/_ringkasan/` dan PDF `_BONGKAR`:**
+  - `19_Sun2025` (`sun2025feature`): selaraskan konflik [[Matriks-Sintesis]] (*unedited Article in Press*, dataset 5 kelas Kaggle, `p > 0,05`) vs catatan lama [[19-Sun2025-HuBERT-Music-Mood]] (`r = 0,742/0,518`).
+  - `13_Daikoku2022` (`daikoku2022agreement`) & `31_Lee2021` (`lee2021crosscultural`): kunci `r < 0,2` (Kappa `0,29` *fair*) vs `r = 0,49-0,63`; abaikan angka usang `r = 0,42-0,58` di [[11-Daikoku2022-Human-Automated-Similarity]].
+  - `22_Wang2025` (`wang2025remast`) & `08_Wen2026` (`wen2026leakage`): konfirmasi 3 pengkondisian REMAST, CEC `7,51 -> 3,71` (`50,6%` vs `TG-Muhamed`), *softness* `3,79/5,00`, serta L2 relatif `0,350-0,445` dan CCC *response gap* `2 s`.
+  - **`34_Montecchio2020` (`montecchio2020skipping`):** cek angka empiris yang benar-benar ada di PDF untuk mendukung klaim hubungan struktur temporal dan *skipping behavior* (atau turunkan nada klaim sesuai QA #8).
+  - **`53_Panda2023`, `67_Peres2026`, `68_Ferrando2025`, `69_Elmawazini2026`, `70_Halder2024`, `71_Ji2026`:** pastikan seluruh kutipan mengikuti catatan audit [[53-Panda2023-Audio-Features-MER-Survey]], [[67-Peres2026-Effect-Sizes-Nonparametric]], [[68-Ferrando2025-Likert-Scales-Guide]], [[69-Elmawazini2026-Spearman-Correlation-Guide]], [[70-Halder2024-Enhancing-KNN-Survey]], dan [[71-Ji2026-Cronbach-Alpha-Bounds]] (waspadai *red flags* masing-masing!).
+- [ ] **Kunci daftar sitasi aktif `.bib` untuk disuntikkan ke `2.1` (tanpa menambah entri `< 2022`):** `mcfee2015librosa`, `panda2023audio`, `muller2015fundamentals`, `ricci2011recommender`, `aljanaki2017developing`, `soleymani20131000songs`, `schweiger2025impact`, `montecchio2020skipping`, `lee2021crosscultural`, `itur2015bs1116`, `ferrando2025likert`, `peres2026effect`, `elmawazini2026spearman`, `ji2026assumption` *(audit data hilang)*, `kwak2017central`, `aziz2025sample`, `halder2024enhancing` *(selektif)*, `pedregosa2011scikit`, `cardoso2011moodetector`, `bontempelli2022flowmoods`, `tomasi2023automatic`.
+- **Exit Gate Fase 1:** nol klaim/angka di `2.1` yang berstatus meragukan atau melanggar catatan audit Forensik.
 
 ### Fase 2 - Perancangan Blueprint Alur & Struktur Ulang `2.1` *(20 menit)*
-
-- [ ] Susun *outline* kalimat inti per paragraf `2.1.1-2.1.6` dengan kalimat transisi antar subbab yang eksplisit.
-- [ ] Pisahkan fungsi `2.1` (*teori, konsep, mekanisme, komparasi pendekatan*) dari `2.2` (*matriks kronologis Tabel `2.1` dan angka hasil per studi*) untuk menghindari pengulangan dengan Tabel `2.1`.
-- [ ] Putuskan penambahan:
-  - 1 tabel perbandingan ringkas di `2.1.3` (**Librosa vs MERT vs HuBERT**: sifat representasi, kebutuhan komputasi, keterjelasan, kesesuaian tugas *playlist*).
-  - 1 ilustrasi konseptual *The Boundary Jump Problem* di `2.1.6` (diberi label jelas sebagai ilustrasi hipotetis agar tidak tercampur dengan hasil EDA DEAM `18,76%`).
-- **Deliverable:** *blueprint* paragraf per subbab (target panjang ~7-8 halaman UNESCO agar seimbang terhadap `2.2` dan `2.3`).
-- **Exit Gate Fase 2:** *blueprint* disetujui singkat oleh mahasiswa sebelum pengeditan `chapter-2.tex`.
+- [ ] Susun *outline* kalimat inti + kalimat jembatan antar subbab `2.1.1-2.1.6`.
+- [ ] Pisahkan fungsi `2.1` (*teori, konsep, mekanisme, batas metode*) dari `2.2` (*matriks kronologis/klaster `Tabel 2.1` dan hasil tiap studi*).
+- [ ] **Rancang 2 elemen visual yang dipertahankan:**
+  1. **Tabel komparasi ringkas di `2.1.3` (`Librosa vs MERT vs HuBERT`):** sifat representasi, kebutuhan komputasi (CPU vs GPU/memori), keterjelasan (*explainability*), domain pelatihan, dan kesesuaian untuk perankingan transisi daftar putar (muat rapi di `\textwidth = 11,00 cm`).
+  2. **Ilustrasi konseptual *The Boundary Jump Problem* di `2.1.6`:** kurva V-A hipotetis dua klip yang rata-rata statisnya berdekatan tetapi ujung *outro* lagu $i$ melompat jauh ke *intro* lagu $i+1$; **beri label tegas "ilustrasi konseptual (data hipotetis)"** agar tidak tercampur dengan hasil EDA DEAM.
+- **Exit Gate Fase 2:** *blueprint* paragraf + sketsa 2 elemen visual disetujui singkat sebelum pengeditan `chapter-2.tex`.
 
 ### Fase 3 - Penulisan Ulang Terarah Batch A (`2.1.1-2.1.3`) *(35 menit)*
-
-**Target berkas:** `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex`
-
-- [ ] **`2.1.1` (Russell & Revalidasi Modern):** pertajam keunggulan geometris kontinu $\mathbf{p} = (v, a)$, pertegas batas domain `belaref2026datadriven` (wicara/teks LLM), tunda pembahasan detail MERT hingga `2.1.3`, lalu jembatan ke sifat temporal musik.
-- [ ] **`2.1.2` (Dinamika Temporal, Kebocoran & *Reaction Lag*):** tambahkan substansi audit `wen2026leakage` (*full-song encoding* `0,350-0,445`, *song-disjoint split*) sebagai landasan langsung Bab `3.2`; jelaskan protokol `15 s` awal DEAM (`aljanaki2017developing`, `soleymani20131000songs`); perjelas rasional *moving average* `3 timestamp` (`1,5 s`) vs *reaction lag* `1-3 s` (`mariooryad2015correcting`).
-- [ ] **`2.1.3` (Fitur Librosa vs MERT vs HuBERT):** tambahkan sitasi `mcfee2015librosa`; bangun perbandingan terstruktur (*explainability*, kebutuhan CPU vs GPU, domain pelatihan, relevansi perankingan transisi); pakai hanya fakta terverifikasi Fase 1 untuk `sun2025feature`.
-- **Exit Gate Fase 3:** `2.1.1-2.1.3` tersambung mulus, sitasi primer lengkap, dan tanpa istilah absolut.
+- [ ] **`2.1.1` (Russell, Pembeda Konsep & Revalidasi Modern):** tetapkan definisi **`emosi`**, **`mood`**, dan **`afektif`** sesuai glosarium Bab I; jelaskan jelas konteks **`Task 1`** (fusi audio-teks wicara, 8 emosi primer, *zero cyclic mismatches*) dan **`Task 2`** (RoBERTa-base + frasa sintetis LLM, `21/28 = 75%`, $\Delta\theta < 30^\circ$) serta **batas domain non-musik** `belaref2026datadriven`; perbaiki `sifatnya` sesuai aturan `-nya`; tunda detail MERT ke `2.1.3`; tambahkan kalimat jembatan ke `2.1.2`.
+- [ ] **`2.1.2` (Dinamika Temporal, Proksi DEAM, Kebocoran & *Reaction Lag*):** tegaskan bahwa **klip DEAM 45 s (`15,0-44,5 s`) dipakai sebagai proksi lagu** (`15,0-17,5 s` awal, `42,0-44,5 s` akhir); masukkan substansi audit `wen2026leakage` (`0,350-0,445`, *song-disjoint*, CCC *response gap* `2 s`); jelaskan protokol `15 s` DEAM (`aljanaki2017developing`, `soleymani20131000songs`) dan rasional *moving average* `3 timestamp` (`1,5 s`) vs *reaction lag* `1-3 s` (`mariooryad2015correcting`).
+- [ ] **`2.1.3` (Fitur Librosa vs MERT/HuBERT + `panda2023audio`):** pakai **`muller2015fundamentals`**, tambah `mcfee2015librosa` dan **`panda2023audio`** (85 deskriptor, *tone color* `29,4%` vs *texture* `3,5%` / *form* `4,7%` / *expressivity* `7,1%`, MIREX `69,8%`, Q3 vs Q4; catat status *Early Access* 2020 & eksklusi *deep learning*/*librosa*); **sisipkan tabel perbandingan Librosa vs MERT vs HuBERT** (eksplisit sebut implementasi *pipeline* usulan berbasis CPU `NumPy/SciPy/Pandas`); pakai fakta terverifikasi `sun2025feature`.
+- **Exit Gate Fase 3:** `2.1.1-2.1.3` tersambung mulus, sitasi terbaru lengkap, tabel `2.1.3` pas margin UNESCO `11,00 cm`, dan bebas `sifatnya`/slop.
 
 ### Fase 4 - Penulisan Ulang Terarah Batch B (`2.1.4-2.1.6`) *(35 menit)*
+- [ ] **`2.1.4` (Teori Transisi Halus & Inersia Afektif):** hapus `"selalu"` dan periksa `aslinya`; tambahkan dukungan `schweiger2025impact` dan `montecchio2020skipping` (hanya angka terverifikasi Fase 1); definisikan seluruh variabel Persamaan `\eqref{eq:remast-fusion}`, tegaskan sifat ilustratif konseptual, dan bedakan MIDI generatif vs kurasi rekaman audio utuh.
+- [ ] **`2.1.5` (Psikoakustik & Protokol Evaluasi Pengguna):** pakai **`ricci2011recommender`**; **hapus `di mana` dan `Sejalan dengannya`**; sandarkan `daikoku2022agreement` (`r < 0,2`, Kappa `0,29` *cukup/fair*) dengan `lee2021crosscultural` (`r = 0,49-0,63`); ganti sebutan `"MOS"` untuk `thome2022musical` menjadi *skor kemiripan perseptual rata-rata `7,8/10`*; tautkan metodologi *Blind A/B* selaras Bab `3.6.3-3.6.5`: `itur2015bs1116`, **`ferrando2025likert`** (`5-7` label verbal penuh, konstruk bipolar), **`kwak2017central` + `aziz2025sample`** (batas `N >= 30` pada data miring), **`peres2026effect`** (Wilcoxon median $\mathrm{Med}$ + ukuran efek), **`elmawazini2026spearman`** (arah + kategori kekuatan + *bootstrap* 95% CI), **`ji2026assumption`** (**khusus audit kelengkapan/data hilang**, tegaskan `0,70` sebagai ambang operasional eksploratif!), status *pilot* `N = 30` + MDES, **status rute `Q1->Q2`**, dan **analisis 2 tingkat Likert**.
+- [ ] **`2.1.6` (*Mood-Arc Playlist*, Alasan KNN & *The Boundary Jump Problem*):**
+  1. Evolusi paradigma (`cardoso2011moodetector` -> `bontempelli2022flowmoods` -> `tomasi2023automatic` -> `gaur2023mooddynamic`/`gaur2024smooth`).
+  2. **Landasan KNN** (`halder2024enhancing` selektif + `pedregosa2011scikit`): kelebihan (*deterministik, interpretabel, $O(nd)$ ringan di `1.802` klip*), kelemahan (*peka skala/kepadatan/`k`, tidak memodelkan urutan*), alasan dikunci *apple-to-apple* vs model acuan (*static-point matching*), serta **nama resmi model ke-3**.
+  3. Akar struktural DMDD (`delbouys2018mood`) + definisi tegas *The Boundary Jump Problem* + **pembeda dari *Boundary Jump Cost*/$\mathcal{CBJC}$** + **ilustrasi konseptual hipotetis (TikZ)** + angka EDA DEAM **persis sesuai `chapter-1.tex` (`42475a8`)** lengkap dengan penyebut populasi (`seluruh 1.802 klip`), *near-axis caveat*, dan atribusi *analisis eksploratori mandiri* (bukan `aljanaki2017developing`).
+  4. Pemetaan kolektif `2024-2026` dengan cakupan akurat: **`deldjoo2024content`** (55 studi hibrida CF+CB, utama `<=2020-2022`, **jangan implisikan memetakan `Text2Playlist` 2025**), **`wilkins2025controllable`** (*audio-only seed-to-target*, vektor statis tunggal, bukan *mood-arc*), `zeng2026moodaware`, `tran2025beyond`, `delcluze2025text2playlist`, `liu2024leveraging`, `abdalla2024emotion`. Seragamkan `\textit{mood-arc}`.
+- **Exit Gate Fase 4:** `2.1.4` tidak lagi berdiri di `1` sitasi, `2.1.5` sinkron 100% dengan Bab `3.6.3-3.6.5`, `2.1.6` memuat ilustrasi hipotetis + alasan KNN + cakupan Deldjoo/Wilkins akurat tanpa duplikasi `Tabel 2.1`.
 
-**Target berkas:** `proposal-penelitian-andryano-123140205/chapters/chapter-2.tex`
+### Fase 5 - Audit Glosarium, `-nya`, Rasio & Kompilasi `Biber 2.22` *(20 menit)*
+- [ ] **Pindaian otomatis `chapter-2.tex` (`2.1`):**
+  - `0` sisa *citekey* klasik/lama: `wilcoxon1945individual`, `likert1932technique`, `spearman1904proof`, `cronbach1951coefficient`, `tukey1977exploratory`, `cover1967nearest`, `muller2021fundamentals`, `ricci2022recommender`.
+  - `0` salah klaim `GPU`/`PyTorch` untuk `proposed_trajectory/`; `0` salah atribusi `ji2026assumption` sebagai sumber `0,70`.
+  - `0` kata terlarang/slop (`selalu`, `pasti`, `mutlak`, `menjamin`, `krusial`, `lanskap`, `menyoroti`, `menyelami`, `belum pernah`, `di mana`, `Sejalan dengannya`, `—`).
+  - Lulus **5 aturan audit `-nya`** & **8 istilah baku** selaras `chapter-1.tex`.
+- [ ] **Cek rasio kebaruan `.bib`/`.bbl`:** `0` *orphan*, `0` *missing*, `Tabel 5.9 (2022-2026)` tetap `>= 50%` (`38/64 = 59,4%`).
+- [ ] **Kompilasi penuh LaTeX + Biber:** jalankan **`xelatex -> biber -> xelatex -> xelatex`**; cek `thesis.blg` (`0` WARN/ERROR), `thesis.log` (`0` error, `0` undefined reference/citation, pantau `Overfull/Underfull`), dan inspeksi visual halaman `2.1` (termasuk **tabel `2.1.3`** dan **gambar hipotetis `2.1.6`**) dalam margin UNESCO `15,5 x 23 cm`.
+- **Exit Gate Fase 5:** `thesis.pdf` terkompilasi bersih (`0` error/warning Biber) dan visualisasi `2.1` rapi.
 
-- [ ] **`2.1.4` (Teori Transisi Halus & Inersia Afektif):** hapus kata `"selalu"` (`L33`); tambahkan dukungan `schweiger2025impact` (koherensi urutan MPD) dan `montecchio2020skipping` (struktur segmen & *skip*); definisikan seluruh variabel Persamaan `\eqref{eq:remast-fusion}` secara eksplisit, tegaskan sifatnya sebagai ilustrasi konseptual, dan bedakan MIDI generatif vs kurasi rekaman audio utuh.
-- [ ] **`2.1.5` (Psikoakustik & Evaluasi Pengguna):** satukan bukti `daikoku2022agreement` (`r < 0,2`, Kappa `0,29`) dan pembanding `lee2021crosscultural` (`r = 0,49-0,63`); tautkan sitasi metodologi *Blind A/B Test* yang sudah aktif di `.bib` (`itur2015bs1116`, `likert1932technique`, `wilcoxon1945individual`, `spearman1904proof`, serta catatan pengingat `uu272022pdp` bahwa PDF lokal `40_` masih berstatus `wrong_source_pdf`).
-- [ ] **`2.1.6` (*Mood-Arc Playlist* & *The Boundary Jump Problem*):** restrukturisasi kronologis-tematik:
-  1. Evolusi pendekatan (`cardoso2011moodetector` -> `bontempelli2022flowmoods` -> `tomasi2023automatic` -> `gaur2023mooddynamic`/`gaur2024smooth`).
-  2. Akar struktural keterbatasan DMDD (`delbouys2018mood`).
-  3. Definisi tegas *The Boundary Jump Problem* + ilustrasi hipotetis + tautan angka EDA DEAM (`18,76%`, `338/1.802`, $\Delta = 0{,}1261$, rentang *Arousal* maks. `0,5950`).
-  4. Pemetaan kolektif studi `2024-2026` (`deldjoo2024content`, `wilkins2025controllable`, `zeng2026moodaware`, `tran2025beyond`, `delcluze2025text2playlist`, `liu2024leveraging`, `abdalla2024emotion`) dengan fokus pada apa yang belum diselesaikan, bukan mengulang metrik Tabel `2.1`.
-- **Exit Gate Fase 4:** `2.1.4` tidak lagi berdiri di `1` sitasi, `2.1.5` sinkron dengan Bab `3.6`, dan `2.1.6` bebas duplikasi Tabel `2.1`.
-
-### Fase 5 - Audit Gaya, Konsistensi Lintas-Bab & Kompilasi LaTeX *(20 menit)*
-
-- [ ] **Audit diksi & parafrasa:** cek ulang kata terlarang/slop menurut `PANDUAN-GAYA-BAHASA-PENELITI.md` (`selalu`, `pasti`, `mutlak`, `menjamin`, `krusial`, `lanskap`, `menyoroti`, `menyelami`, `resiko`, `praktek`, `sekedar`, `merubah`, `analisa`, `metoda`, `hipotesa`).
-- [ ] **Audit konsistensi ke Bab I & III:** seragamkan istilah (`Boundary Smoothness`, `Boundary Jump Cost`, `moving average` 3 *timestamp*, segmen stabil `15,0s-44,5s`, `DMDD` vs `DEAM`).
-- [ ] **Audit rasio kebaruan:** jalankan skrip cek `.bib`/`.bbl` (`0` *orphan*, `0` *missing*, `2022-2026` tetap `>= 50%`).
-- [ ] **Kompilasi & inspeksi `thesis.pdf`:** jalankan `xelatex -> bibtex -> xelatex -> xelatex`; cek `thesis.log` (pastikan tidak ada error baru, catat sumber `LaTeX Warning: There were undefined references.`, pantau `Overfull/Underfull` di `2.1`); inspeksi visual halaman `2.1` (margin UNESCO `15,5 x 23 cm`, persamaan, dan tabel baru bila ada).
-- **Exit Gate Fase 5:** `thesis.pdf` terkompilasi tanpa error dan seluruh sitasi di `2.1` terpetakan nomor IEEE dengan benar.
-
-### Fase 6 - Review Mandiri Mahasiswa, Sinkronisasi Vault & Handoff `Padat-3B` *(15 menit)*
-
-- [ ] **Checkpoint mahasiswa:** baca ulang cepat `2.1` untuk memastikan seluruh argumen dikuasai untuk tanya jawab Sempro dan sesuai gaya penulisan sendiri.
-- [ ] **Sinkronisasi catatan/todolist:**
-  - Ubah `completed: true` pada berkas kalender ini (`Padat-3A`) dan centang `P3-A` di [[Sprint-2-Bab2-Baseline]].
-  - Catat *technical debt* di luar `2.1` ke handoff **`Padat-3B`**: bersihkan kata `"krusial"` di `fig:kerangka-pemikiran` (`chapter-2.tex:123`), cek sinkronisasi Tabel `2.1` terhadap revisi `2.1.6`, bersihkan placeholder `thesis.equ`, koreksi catatan lama (`19-Sun2025`, `11-Daikoku2022`, `Spreadsheet-Studi-Literatur.md`), serta unduh ulang `40_UU-27-2022` dari JDIH.
+### Fase 6 - Review Mandiri, Sinkronisasi Vault & Handoff `Padat-3B` *(15 menit)*
+- [ ] **Checkpoint mahasiswa:** baca ulang cepat `2.1` untuk memastikan seluruh argumen (termasuk pembeda *emosi/mood*, alasan KNN, dan batas `ji2026`/`halder2024`/`panda2023`) siap dipertahankan saat Sempro.
+- [ ] **Sinkronisasi catatan/todolist:** ubah `completed: true` pada berkas kalender ini (`Padat-3A`) dan centang **`P3-A`** di [[Sprint-2-Bab2-Baseline]].
+- [ ] **Handoff bersih ke `Padat-3B`:** catat hasil penyesuaian `2.1.6` (angka EDA DEAM, nama model ke-3, dan cakupan `deldjoo`/`wilkins`) serta utang teknis di luar `2.1` (`2.2`, `Tabel 2.1`, `2.2.1`, `2.3`/`Gambar 2.1`, `"krusial"`, `menurunkannya`, `Task 2` mentah, `thesis.equ`, koreksi [[19-Sun2025-HuBERT-Music-Mood]] & [[11-Daikoku2022-Human-Automated-Similarity]], serta mirror opsional `52_-71_` & rename `40_` di `proposal-.../referensi/`). *Catatan: `40_UU-27-2022` sumber utama & [[Spreadsheet-Studi-Literatur]] sudah beres.*
 - [ ] **Git checkpoint:** periksa `git status` dan commit bersih perubahan `chapter-2.tex` (+ `thesis.pdf` bila sudah final).
-- **Exit Gate Fase 6:** `Padat-3A` tuntas bersih dan siap masuk ke [[2026-12-30 [TA S2] Padat-3B - Sintesis Kritis Tabel 2.1 & Kerangka Pemikiran Bab II]].
+- **Exit Gate Final:** `Padat-3A` tuntas bersih dan siap lanjut ke [[2026-12-30 [TA S2] Padat-3B - Sintesis Kritis Tabel 2.1 & Kerangka Pemikiran Bab II]].

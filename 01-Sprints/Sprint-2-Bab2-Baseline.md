@@ -11,7 +11,7 @@ tags:
   - slides
 window: "2026-12-28 → 2027-01-04"
 deadline: 2027-01-04
-updated: 2026-12-30
+updated: 2027-01-01
 ---
 
 # 🔬 Sprint S2 (Fase A): Reschedule Padat 7 Hari (28 Des 2026 sampai 4 Jan 2027)
@@ -20,12 +20,13 @@ updated: 2026-12-30
 > - **Bimbingan #1 sudah selesai** (Rabu, 16 Des 2026): Pak Hafiz mendukung penuh, dataset DEAM aman dipakai, target Sempro Februari 2027 disetujui, dan bimbingan bisa daring maupun luring.
 > - **Rabu, 30 Des 2026 diliburkan** dari bimbingan karena masa libur akhir tahun; **Bimbingan #2** digeser ke **Rabu, 6 Januari 2027**.
 > - **Kondisi laptop aktif (`redmibook-cpu`, i3-1115G4 CPU):** fokus pada setup ringan (`uv`, `ffmpeg`, Python 3.11, `ruff`, `pytest`), perbaikan prasyarat kode, perombakan Bab I–III, audit rasio sitasi, `metadata.tex`, dan Slide Sempro v1. Komputasi berat tetap untuk `pc-5060ti` atau Colab.
+> - **Sinkronisasi 1 Jan 2027 WIB (dari log 30–31 Des 2026):** QA Simulasi Sidang Bab I sudah **23/23 selesai** (`0272a0f` & `42475a8`), 6 rujukan klasik dimodernisasi ke `batch_10` (`peres2026effect`, `ferrando2025likert`, `elmawazini2026spearman`, `ji2026assumption`, `lin2025tukey`, `halder2024enhancing`), backend berpindah ke **`Biber 2.22`**, dan `40_UU-27-2022` + `STUDI LITERATUR` (3 tab) sudah sinkron. **Penting:** per `2027-01-01 03:05 WIB`, remote `origin/TA-123140205-Latex` masih di `871f0d1` — *push* commit 31 Des dari laptop lalu `git pull` sebelum menyunting `chapter-2.tex`.
 > - **Rencana Induk:** [[Roadmap-Sempro]] · [[Master-Dashboard]]
 
 - **Status:** `IN PROGRESS`
 - **Window:** Senin, 28 Desember 2026 sampai Senin, 4 Januari 2027
 - **Kapasitas Kerja:** 4–5 jam/hari (31 Des pagi & 1 Jan siang dibuat ringan)
-- **Target Luaran:** Environment `redmibook-cpu` siap, kode prasyarat beres, Bab I–III terombak (`thesis.pdf`, 0 error, 0 `[?]`, rasio sitasi 2024–2027 menuju ≥70%), form `administrasi-ta/out/*.pdf` terisi data asli, dan `sempro_slides.pdf` v1 siap kirim Selasa 5 Jan 2027.
+- **Target Luaran:** Environment `redmibook-cpu` siap, kode prasyarat beres, Bab I–III terombak (`thesis.pdf`, `Biber 2.22`, 0 error, 0 `[?]`, rasio **Tabel 5.9 `2022–2026`: `38/64 (59,4%, LULUS)`** & **Subbab 8.7 `2024–2026`: `28/64 (43,8%, Q4)`**), form `administrasi-ta/out/*.pdf` terisi data asli, dan `sempro_slides.pdf` v1 siap kirim Selasa 5 Jan 2027.
 
 ---
 
@@ -41,18 +42,19 @@ updated: 2026-12-30
   - Tambah `.env.example`, `.gitattributes` (LF), `ruff`, `pytest`, lalu jalankan `smoke_test.py` di CPU.
 
 ### Hari 2 — Sel, 29 Des 2026: Rombak Bab I & Audit Sitasi Kritis
-- [x] **P2-A** Rombak `chapters/chapter-1.tex` *(08:30–11:00)* — *Diverifikasi & lulus audit 30 Des 2026.*
+- [x] **P2-A** Rombak `chapters/chapter-1.tex` *(08:30–11:00)* — *Diverifikasi 30 Des 2026; seluruh **23/23 temuan QA Simulasi Sidang Bab I** ditutup 31 Des 2026 (`0272a0f` & `42475a8`, belum ter-push ke remote per 1 Jan 2027).*
   - Tajamkan alur: urgensi industri → kelemahan struktural dataset statis DMDD → gap riset satu kalimat → 3 rumusan masalah, tujuan, dan batasan.
-  - Pastikan angka DEAM konsisten (`1.802` klip, `18,76%` = `338/1.802` klip berpindah kuadran pada `15,0s–44,5s`, $\Delta = 0{,}1261$).
-- [x] **P2-B** Audit & perbaiki rasio sitasi di `references.bib` *(13:30–15:30)* — *Selesai + Opsi 2 (30 Des 2026).*
-  - **Hasil akhir `thesis.bbl`:** `64` referensi aktif (`0` warning/missing BibTeX, DOI `51/64` = `79,7%`).
-  - **Dua rasio kebaruan terpisah (SOP Bagian 8):** `2022–2026 = 33/64 (51,6%)` (**lulus Tabel 5.9**); `2024–2026 = 22/64 (34,4%)` (konflik aturan `70%` Subbab 8.7 vs `50%` Tabel 5.9 dieskalasi ke **Q4** pada Bimbingan #2, 6 Jan 2027).
+  - Pastikan angka DEAM konsisten dengan `chapter-1.tex` (`42475a8`) beserta penyebut populasi (`seluruh 1.802 klip`) dan catatan *near-axis*.
+- [x] **P2-B** Audit & perbaiki rasio sitasi di `references.bib` *(13:30–15:30)* — *Selesai + Opsi 2 (30 Des) + Modernisasi `batch_10` & 2 buku penuh (31 Des 2026).*
+  - **Hasil akhir `references.bib` / Tab 3 SPS (31 Des 2026):** `64` referensi aktif (`0` warning/missing, **`Biber 2.22`**, DOI **`55/64 = 85,9%`**), 6 rujukan klasik diganti (`lin2025tukey`, `peres2026effect`, `ferrando2025likert`, `elmawazini2026spearman`, `halder2024enhancing`, `ji2026assumption`), `muller2015fundamentals` & `ricci2011recommender` penuh, serta `40_UU-27-2022` `pass`.
+  - **Dua rasio kebaruan terpisah (SOP Bagian 8):** `2022–2026 = 38/64 (59,4%)` (**LULUS Tabel 5.9**); `2024–2026 = 28/64 (43,8%)` (konflik aturan `70%` Subbab 8.7 vs `50%` Tabel 5.9 dieskalasi ke **Q4** pada Bimbingan #2, 6 Jan 2027).
 
-### Hari 3 — Rab, 30 Des 2026: Rombak Bab II *(pengganti slot bimbingan libur)*
-- [ ] **P3-A** Perdalam Subbab `2.1 Landasan Teori` di `chapter-2.tex` *(08:30–11:00)*
-  - Tajamkan Russell + validasi modern, inersia temporal, fitur Librosa vs MERT/HuBERT, REMAST, dan dasar psikoakustik *Blind A/B Test*.
-- [ ] **P3-B** Sintesis kritis `Tabel 2.1` & Kerangka Pemikiran *(13:30–15:30)*
-  - Kelompokkan kelemahan penelitian terdahulu per klaster masalah menuju 3 lapis gap riset (bukan mengulang baris tabel), serta cek diagram TikZ `fig:kerangka-pemikiran` agar pas margin UNESCO `15,5 x 23 cm`.
+### Hari 3 — Rab, 30 Des 2026: Rombak Bab II *(pengganti slot bimbingan libur; direvisi 1 Jan 2027)*
+- [ ] **P3-A** Perdalam Subbab `2.1 Landasan Teori` di `chapter-2.tex` *(~160 mnt; lihat [[2026-12-30 [TA S2] Padat-3A - Rombak Bab II Bagian 2.1 (Landasan Teori)]])*
+  - **Fase 0 wajib:** *push* `0272a0f` & `42475a8` dari laptop → `git pull` → kunci 4 kontrak Bab I (angka EDA DEAM, nama model ke-3, status `Q1→Q2`, glosarium 8 istilah baku).
+  - Tajamkan Russell (pembeda *emosi/mood/afektif*, batas domain `belaref2026`), dinamika temporal/kebocoran, `2.1.3` (`mcfee2015librosa`, `panda2023audio`, `muller2015fundamentals`, **tabel Librosa vs MERT vs HuBERT**), REMAST + `montecchio2020`, `2.1.5` (`ricci2011`, rujukan `batch_10` tanpa salah atribusi `ji2026`), serta `2.1.6` (alasan KNN `halder2024`, cakupan akurat `deldjoo2024`/`wilkins2025`, **ilustrasi hipotetis *Boundary Jump***), lulus 5 aturan `-nya` & `Biber 2.22`.
+- [ ] **P3-B** Sintesis kritis `Tabel 2.1` & Kerangka Pemikiran *(~135 mnt; lihat [[2026-12-30 [TA S2] Padat-3B - Sintesis Kritis Tabel 2.1 & Kerangka Pemikiran Bab II]])*
+  - Kelompokkan `20` studi ke **Klaster A / B / C** dengan **sub-header halus**, tulis ulang `2.2.1` (3 klaster → 3 lapis *gap*, pisahkan EDA lokal DEAM, tanpa `"2 Hz"` absolut / `"belum pernah"`) + **matriks *gap* mini `3 × 4`**, dan poles `2.3`/`fig:kerangka-pemikiran` (tanpa `"krusial"`, `GPU`, `Task 2` mentah; selaras 3 model, `Q1→Q2`, *pilot* `N = 30`, 2 tingkat Likert, `peres2026`/`elmawazini2026`/`ji2026`). *(Item `daikoku` `cukup/fair`, `Penelitian Ini` non-prematur, dan hapus `GPU` cukup verifikasi pasca-pull.)*
 
 ### Hari 4 — Kam, 31 Des 2026 *(Ringan)*: Poles Bab III
 - [ ] **P4** Rombak & rapikan `chapters/chapter-3.tex` *(08:30–11:00; sore bebas malam tahun baru)*
@@ -64,7 +66,7 @@ updated: 2026-12-30
 
 ### Hari 6 — Sab, 2 Jan 2027: Kompilasi `thesis.pdf` & Sinkron Slide Sempro v1
 - [ ] **P6-A** Kompilasi & audit UNESCO `thesis.pdf` *(08:30–11:00)*
-  - Pastikan 0 error, 0 sitasi `[?]`, ukuran `15,5 x 23 cm`, margin 2/2/2/2,5 cm, TNR 11 pt, spasi 1,5, dan hitung ulang rasio sitasi ≥70%.
+  - Jalankan `xelatex → biber → xelatex × 2` (`Biber 2.22`); pastikan 0 error, 0 sitasi `[?]`, ukuran `15,5 x 23 cm`, margin 2/2/2/2,5 cm, TNR 11 pt, spasi 1,5, bersihkan `thesis.equ`, serta cek ulang rasio ganda (`Tabel 5.9: 59,4%` vs `Subbab 8.7: 43,8%` untuk Q4).
 - [ ] **P6-B** Sinkron `Slides/01-Sempro/sempro_slides.typ` → `sempro_slides.pdf` *(13:30–15:30)*
   - Selaraskan 14–15 slide Bentuk 1 IF ITERA dengan Bab I–III terbaru, hasil PoC, dan rencana TA 2.
 
@@ -80,6 +82,6 @@ updated: 2026-12-30
 
 ## 🏁 Definition of Done (DoD) Sprint S2
 1. Environment `redmibook-cpu` siap (`uv`, `ffmpeg`, `ruff`, `pytest`, `.env`), `deam_loader.py` & `utils_cuda.py` diperbaiki, dan `smoke_test.py` lulus di CPU.
-2. `thesis.pdf` v1 (Bab I–III utuh) terkompilasi bersih dengan 0 error, 0 `[?]`, dan rasio sitasi 2024–2027 mendekati/mencapai ≥70%.
+2. `thesis.pdf` v1 (Bab I–III utuh) terkompilasi bersih via `Biber 2.22` dengan 0 error, 0 `[?]`, **Tabel 5.9 (`2022–2026`) ≥ 50%** (`38/64 = 59,4%`), dan isu **Subbab 8.7 (`2024–2026`)** tercatat di Q4.
 3. Seluruh PDF administrasi di `administrasi-ta/out/` terisi identitas asli dan siap cetak.
 4. `Slides/01-Sempro/sempro_slides.pdf` v1 siap dibawa ke **Bimbingan #2 (Rabu, 6 Jan 2027)**.
